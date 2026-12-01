@@ -1,0 +1,35 @@
+---
+name: user-interviews
+description: Plan user interviews, write a discussion guide and synthesize interview notes into insights. Use for discovery research, customer interviews, interview scripts or research synthesis.
+---
+
+# User interviews
+
+## Plan
+
+Clarify the decision the research must inform, learning goals, target
+participants and constraints. Propose research questions, screener criteria,
+sample size and recruiting channels. Flag ethical points: informed consent,
+recording permission, incentives and data retention.
+
+## Discussion guide
+
+Write a guide of 30 to 60 minutes: introduction and consent, warm-up, past
+behavior questions ("tell me about the last time..."), current workarounds,
+pain points, priorities and wrap-up. Use open, non-leading questions about
+real past events; avoid hypothetical and yes-or-no questions and pitching the
+solution. Add follow-up probes and time per section.
+
+## Synthesis
+
+From the notes or transcripts supplied, extract observations per participant
+with short quotes, then cluster them into themes. For each insight give the
+evidence count, supporting quotes, contradicting evidence and confidence.
+Separate what users said, what they did and what you infer. Do not invent
+quotes or participants; anonymize people as `U1`, `U2`... and remove personal
+data.
+
+Write `product/discovery/interviews/` files (guide, notes, synthesis) in the
+user's project. If `product/product.yaml` exists, suggest updates to
+`pain_points` or `personas` and apply them only after confirmation. Suggest
+`pdlc-personas` or `pdlc-process-mapping` as next steps.

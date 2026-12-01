@@ -1,0 +1,29 @@
+---
+name: kpi-definition
+description: Define a north star metric and KPIs with precise formulas, data sources, baselines and targets, or review existing metric definitions. Use when choosing metrics, writing a metrics spec or setting up success measurement.
+---
+
+# KPI definition
+
+Start from the product goal, user journeys and decisions the metrics must
+inform. Propose one north star metric that reflects value delivered to users,
+then a small set of supporting KPIs across adoption, engagement, quality,
+efficiency and business outcome, plus guardrail metrics that must not degrade.
+
+For each metric write a specification:
+
+- ID (`K1`...), name and the question it answers
+- Exact formula, numerator and denominator, unit
+- Population and segments, time window, inclusions and exclusions
+- Event or data source, with the events or tables needed and their owner
+- Baseline (or how to obtain it), target and the reasoning for the target
+- Leading or lagging, frequency, dashboard location
+- Known biases and ways the metric could be gamed
+
+Never invent baselines or targets; mark them as to be confirmed. List the
+tracking or instrumentation work needed. Check that the set is small,
+non-overlapping and linked to goals.
+
+Write `product/definition/kpis.md` in the user's project. If
+`product/product.yaml` exists, update only the `metrics` entries after
+confirmation, preserving existing IDs.

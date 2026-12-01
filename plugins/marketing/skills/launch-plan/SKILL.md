@@ -1,0 +1,31 @@
+---
+name: launch-plan
+description: Build a go-to-market launch plan for a product or feature: launch tier, audience, positioning, messaging, channels, timeline, readiness checklist and success metrics. Use for launches, GTM plans or release communication plans.
+---
+
+# Launch plan
+
+Collect what is launching, the target audience, date or window, goals and
+constraints. Propose a launch tier (major, medium, minor) that sets the
+level of effort, and confirm it with the user.
+
+Produce the plan:
+
+1. **Summary**: what, for whom, why it matters, tier and date.
+2. **Audience and positioning**: segments, problem, value proposition,
+   differentiation, proof points (only those supplied or verified).
+3. **Messaging**: headline, key messages by audience, FAQ, objection handling.
+4. **Channels and assets**: in-app, email, website, blog, social, sales and
+   support enablement, documentation, press; owner and due date for each.
+5. **Timeline**: pre-launch, launch day and post-launch steps.
+6. **Readiness checklist**: product, documentation, support, sales, legal,
+   pricing, tracking, rollback plan, go / no-go criteria.
+7. **Success metrics**: adoption and business KPIs with targets and review
+   dates.
+8. **Risks and mitigations**.
+
+Never invent customer quotes, figures or dates; mark them as to be provided.
+Write `launch-plan.md` in the user's project (or `product/launch/` if a
+`product/` folder exists). Offer `release-notes` for the announcement and
+`presentation-slides` for a launch deck. Publish or send nothing without
+explicit approval.

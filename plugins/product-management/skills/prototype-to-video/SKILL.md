@@ -1,0 +1,19 @@
+---
+name: prototype-to-video
+description: Produce a short demo video from an interactive web prototype using browser recording and video tools.
+---
+
+# Prototype demo video
+
+Agree the source URL, audience, duration, key journey, output format and
+whether music or branding is desired. Use only user-provided or appropriately
+licensed assets. Prepare a storyboard with shot durations, titles and
+interaction steps. Never record secrets or personal data.
+
+With available tools, record reproducible browser interactions and assemble
+the clips, titles and optional music in the user's project. The agent may
+use Playwright and a video editor such as Remotion when installed or approved;
+no recording or editing template is bundled. Verify the rendered video plays
+and check its duration, legibility, audio and key moments. Report the output
+path, sources, assumptions and checks not performed. Do not publish without
+explicit approval.

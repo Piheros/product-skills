@@ -1,0 +1,27 @@
+---
+name: rice-prioritization
+description: Score and rank a backlog or list of initiatives with RICE (Reach, Impact, Confidence, Effort) and explain the trade-offs. Use for prioritization, backlog ranking or deciding what to build next.
+---
+
+# RICE prioritization
+
+Collect the candidate items and, for each, the evidence available. Agree the
+scoring rules with the user before scoring:
+
+- **Reach**: people or events affected per period (state the period and unit).
+- **Impact**: 3 massive, 2 high, 1 medium, 0.5 low, 0.25 minimal, against one
+  named goal.
+- **Confidence**: 100% high, 80% medium, 50% low, based on evidence quality.
+- **Effort**: person-months (or the team's unit) across all disciplines.
+
+Score = Reach x Impact x Confidence / Effort.
+
+Present a table with each input, its source or assumption, the score and the
+rank. Never invent reach or effort figures: ask, or use a clearly labeled
+estimate with low confidence. Highlight items whose rank changes under
+plausible alternative estimates, dependencies, strategic bets and must-dos
+(legal, security) that RICE does not capture. Recommend a ranked list with
+the reasoning and what would change it.
+
+Save `product/definition/prioritization.md` (or a CSV if requested) in the
+user's project. Suggest `roadmap` as the next step.

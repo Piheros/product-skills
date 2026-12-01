@@ -1,0 +1,25 @@
+---
+name: figma-to-prototype
+description: Build, synchronize or test an interactive prototype from user-provided Figma screens, with optional deployment.
+---
+
+# Figma to prototype
+
+Identify the target Figma page or frames, project folder and desired
+behaviors. Read Figma without modifying the source. Inventory screens, links,
+styles and supplied assets, and create a mapping from frames to routes.
+Generate an accessible interactive app in the user's project using its
+existing stack, or a suitable React and TypeScript setup if requested. No
+template is bundled. Use only authorized assets and mark mock data.
+
+Implement navigation, relevant interactions, a frame gallery and guided
+journeys when requested. Do not invent business behavior. For sync or
+modification, preserve unrelated code and identify changed frames.
+Test builds and representative interactions; compare screenshots with source
+frames where tooling permits and report measurements, skipped frames and
+differences. Do not claim pixel fidelity without visual comparison.
+
+Deploy only on explicit approval after showing destination and cost-impacting
+resources. Never request tokens in chat or commit them. A client-side
+password is not access control; use hosting authentication for private data.
+Report local paths, tested routes, mocks, failures and any deployment URL.

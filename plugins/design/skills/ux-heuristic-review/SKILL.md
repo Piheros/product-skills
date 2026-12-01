@@ -1,0 +1,35 @@
+---
+name: ux-heuristic-review
+description: Run a heuristic UX review of screens, a prototype or a live product using Nielsen's 10 usability heuristics and basic accessibility checks. Use for UX audits, usability reviews or design critiques.
+---
+
+# UX heuristic review
+
+Agree the scope: product or prototype URL, Figma frames or screenshots, the
+target users and the key tasks to review. Use the available browser or Figma
+tools to inspect the real screens; the user signs in personally and
+credentials are never requested. Do not change anything.
+
+Walk through each key task step by step and evaluate against:
+
+1. Visibility of system status
+2. Match between the system and the real world
+3. User control and freedom
+4. Consistency and standards
+5. Error prevention
+6. Recognition rather than recall
+7. Flexibility and efficiency of use
+8. Aesthetic and minimalist design
+9. Help users recognize, diagnose and recover from errors
+10. Help and documentation
+
+Add basic accessibility checks (contrast, focus order, keyboard access,
+labels, text alternatives, target size) and flag that a full WCAG audit needs
+specialized testing.
+
+For each finding record ID (`UX1`...), screen or step, heuristic, evidence
+(screenshot reference or description), severity (0 cosmetic to 4
+blocker), affected users and a concrete recommendation. Separate observed
+problems from hypotheses that need user testing. Summarize the top issues and
+quick wins. Write `ux-review.md` in the user's project (or
+`product/design/ux-review.md` if a `product/` folder exists).

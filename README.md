@@ -103,9 +103,12 @@ Every skill ships a `references/` folder with the standards it applies:
 - **Quality checklist**: the criteria the output is checked against before
   it is presented (for example INVEST for user stories, sourcing rules for
   competitive analysis, severity scale for UX reviews).
-- **Worked example** for the main skills, built on one fictional product
-  ("Fieldnote", a field-technician app) so you can see the expected level of
-  detail end to end.
+- **Worked example**, built on one fictional product ("Fieldnote", a
+  field-technician app) so you can follow the same case from discovery to
+  launch.
+- **Sources**: the established frameworks and public references behind the
+  method (INVEST, Gherkin, RICE, Nielsen's heuristics, HEART, Keep a
+  Changelog, The Mom Test...).
 
 Fork the repo and edit these files to apply your own team's standards.
 

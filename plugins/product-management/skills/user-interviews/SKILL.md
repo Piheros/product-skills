@@ -36,3 +36,15 @@ Write `product/discovery/interviews/` files (guide, notes, synthesis) in the
 user's project. If `product/product.yaml` exists, suggest updates to
 `pain_points` or `personas` and apply them only after confirmation. Suggest
 `personas` or `process-mapping` as next steps.
+
+## References
+
+- `references/discussion-guide-template.md`: structure of the output
+- `references/example.md`: worked example on a fictional product, showing the expected level of detail
+- `references/quality-checklist.md`: criteria to check the output against before presenting it
+- `references/sources.md`: established frameworks and public references behind this skill
+- `references/synthesis-template.md`: structure of the output
+
+Follow the template, match the example's level of detail, and run the
+quality checklist before presenting results; list any unchecked item as an
+open point. Use `sources.md` when the user asks why a method is used.

@@ -27,3 +27,14 @@ the reasoning and what would change it.
 
 Save `product/definition/prioritization.md` (or a CSV if requested) in the
 user's project. Suggest `roadmap` as the next step.
+
+## References
+
+- `references/example.md`: worked example on a fictional product, showing the expected level of detail
+- `references/quality-checklist.md`: criteria to check the output against before presenting it
+- `references/sources.md`: established frameworks and public references behind this skill
+- `references/template.md`: structure of the output
+
+Follow the template, match the example's level of detail, and run the
+quality checklist before presenting results; list any unchecked item as an
+open point. Use `sources.md` when the user asks why a method is used.

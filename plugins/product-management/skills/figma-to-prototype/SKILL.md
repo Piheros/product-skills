@@ -26,3 +26,15 @@ Deploy only on explicit approval after showing destination and cost-impacting
 resources. Never request tokens in chat or commit them. A client-side
 password is not access control; use hosting authentication for private data.
 Report local paths, tested routes, mocks, failures and any deployment URL.
+
+## References
+
+- `references/example.md`: worked example on a fictional product, showing the expected level of detail
+- `references/frame-mapping-template.md`: structure of the output
+- `references/quality-checklist.md`: criteria to check the output against before presenting it
+- `references/sources.md`: established frameworks and public references behind this skill
+- `references/test-report-template.md`: structure of the output
+
+Follow the template, match the example's level of detail, and run the
+quality checklist before presenting results; list any unchecked item as an
+open point. Use `sources.md` when the user asks why a method is used.

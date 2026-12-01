@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Product Skills for Claude: my product process in four phases, with the Claude skill used at each step" width="100%">
+<img src="assets/banner.png?v=4" alt="Product Skills for Claude: my product process in four phases, with the Claude skill used at each step" width="100%">
 
 # Product Skills for Claude
 

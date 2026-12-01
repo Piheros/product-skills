@@ -17,3 +17,11 @@ summary and the proposed comment and transition before writing to Jira; get
 approval. Transition only after all required criteria pass, unless the user
 explicitly decides otherwise. Discover permitted transitions instead of
 assuming a status name. Report failures, untested criteria and issue links.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

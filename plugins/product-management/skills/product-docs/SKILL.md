@@ -19,3 +19,11 @@ reveal restricted content in a more public destination without approval.
 Show the exact page operations and get explicit confirmation. Create or
 update only approved pages, preserving unrelated content. Verify page links
 and report permission errors and partial results.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

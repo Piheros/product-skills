@@ -16,3 +16,11 @@ evidence and trade-offs. Write `product/iteration/measurement-report.md`;
 update relevant metric actuals in `product/product.yaml` only with user
 confirmation. Do not reset gates or change lifecycle stage; propose
 `product-lifecycle` loop as the next step.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

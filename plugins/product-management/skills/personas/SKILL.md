@@ -16,3 +16,11 @@ details. Identify secondary personas separately.
 Write `product/discovery/personas.md`; if `product/product.yaml` exists, update
 only `personas`, preserving IDs and other fields. Report open questions and
 the next discovery or definition step.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

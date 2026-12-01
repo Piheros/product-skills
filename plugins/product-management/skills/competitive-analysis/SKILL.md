@@ -25,3 +25,11 @@ customers, gaps and opportunities, threats, and recommendations for
 positioning, differentiation and what to watch. Write
 `product/discovery/competitive-analysis.md` in the user's project. Suggest
 `feature-benchmark` for features worth a deeper comparison.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

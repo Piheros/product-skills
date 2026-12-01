@@ -29,3 +29,12 @@ Write `launch-plan.md` in the user's project (or `product/launch/` if a
 `product/` folder exists). Offer `release-notes` for the announcement and
 `presentation-slides` for a launch deck. Publish or send nothing without
 explicit approval.
+
+## References
+
+- `references/example.md`: worked example showing the expected level of detail (fictional)
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

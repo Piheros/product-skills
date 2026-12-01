@@ -16,7 +16,8 @@ dependencies and owner when known. Keep commitments in "Now" and keep
 "Later" deliberately loose. Never invent dates or commitments; mark estimates
 and their confidence.
 
-Check consistency: every item links to a goal, capacity is not exceeded, and
+Use `references/template.md` (see `references/example.md`) and check the
+result with `references/quality-checklist.md`. Check consistency: every item links to a goal, capacity is not exceeded, and
 dependencies are ordered. List what was deliberately left out and why.
 Adapt detail to the audience; external versions exclude internal estimates
 and confidential items unless the user approves.

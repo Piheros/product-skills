@@ -18,17 +18,20 @@ Write a guide of 30 to 60 minutes: introduction and consent, warm-up, past
 behavior questions ("tell me about the last time..."), current workarounds,
 pain points, priorities and wrap-up. Use open, non-leading questions about
 real past events; avoid hypothetical and yes-or-no questions and pitching the
-solution. Add follow-up probes and time per section.
+solution. Add follow-up probes and time per section. Start from
+`references/discussion-guide-template.md`.
 
 ## Synthesis
 
-From the notes or transcripts supplied, extract observations per participant
+Use `references/synthesis-template.md`; `references/example.md` shows the
+expected level of evidence. From the notes or transcripts supplied, extract observations per participant
 with short quotes, then cluster them into themes. For each insight give the
 evidence count, supporting quotes, contradicting evidence and confidence.
 Separate what users said, what they did and what you infer. Do not invent
 quotes or participants; anonymize people as `U1`, `U2`... and remove personal
 data.
 
+Check the guide and synthesis against `references/quality-checklist.md`.
 Write `product/discovery/interviews/` files (guide, notes, synthesis) in the
 user's project. If `product/product.yaml` exists, suggest updates to
 `pain_points` or `personas` and apply them only after confirmation. Suggest

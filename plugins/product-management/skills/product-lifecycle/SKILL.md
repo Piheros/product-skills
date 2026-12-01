@@ -48,3 +48,11 @@ plugins; suggest them only if installed, otherwise mention they exist.
   cycle or gates only after confirmation.
 
 Validate YAML before and after updates. Stop and report parsing or write errors.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

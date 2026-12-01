@@ -14,3 +14,11 @@ KPI when possible; flag missing definitions rather than inventing them.
 Write `product/design/journeys.md` with stable `J` IDs. If product context
 exists, update only relevant `journeys` entries, preserving existing IDs.
 Report assumptions, unresolved edge cases and inputs for screens and stories.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

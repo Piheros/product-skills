@@ -17,3 +17,11 @@ no recording or editing template is bundled. Verify the rendered video plays
 and check its duration, legibility, audio and key moments. Report the output
 path, sources, assumptions and checks not performed. Do not publish without
 explicit approval.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

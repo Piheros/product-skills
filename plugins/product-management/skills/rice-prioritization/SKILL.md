@@ -16,7 +16,9 @@ scoring rules with the user before scoring:
 
 Score = Reach x Impact x Confidence / Effort.
 
-Present a table with each input, its source or assumption, the score and the
+Use `references/template.md` for the output, `references/example.md` for
+the expected sourcing of each input, and `references/quality-checklist.md`
+before presenting. Present a table with each input, its source or assumption, the score and the
 rank. Never invent reach or effort figures: ask, or use a clearly labeled
 estimate with low confidence. Highlight items whose rank changes under
 plausible alternative estimates, dependencies, strategic bets and must-dos

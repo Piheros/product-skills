@@ -21,3 +21,11 @@ Create or update only approved frames. For audit, compare against explicit
 criteria and report evidence, unknowns and deviations without making changes.
 Inspect rendered screens, report links and limitations; do not claim visual
 fidelity or compliance if not verified.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

@@ -15,3 +15,11 @@ Write `product/discovery/processes.md`, with stable `PP` IDs and an optional
 Mermaid flow. If product context exists, update only relevant `pain_points`
 entries without renumbering. Report assumptions, missing evidence and next
 steps. Stop and report invalid YAML or write errors.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

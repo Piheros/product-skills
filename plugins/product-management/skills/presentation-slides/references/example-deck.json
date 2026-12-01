@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"type": "cover", "title": "Offline visit reports", "subtitle": "Scoping, Fieldnote (fictional example)"},
+    {"type": "bullets", "title": "Objective", "items": ["Late reports from 9% to under 1% of visits", "Technicians finish admin on site"]},
+    {"type": "bullets", "title": "Current workflow and pain points", "items": ["No network in about 30% of locations", "Paper notes re-typed in the evening", "Lost reports delay invoicing (hypothesis)"]},
+    {"type": "two-column", "title": "MVP scope", "left": ["Offline save", "Automatic sync", "Offline photos"], "right": ["Offline customer history", "Editing submitted reports"]},
+    {"type": "bullets", "title": "KPIs", "items": ["K2 late report rate: 9.2% to < 1%", "K3 median time to submit: 4h10 to < 15 min"]},
+    {"type": "bullets", "title": "Decisions needed", "items": ["Confirm Q1 priority", "Storage limit on low-end devices"]}
+  ]
+}

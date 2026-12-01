@@ -94,6 +94,21 @@ Four plugins, one per function. Install only the ones you need.
 |---|---|
 | `launch-plan` | Go-to-market launch plan, messaging, channels and readiness |
 
+## Templates and quality criteria
+
+Every skill ships a `references/` folder with the standards it applies:
+
+- **Template**: the structure of the output (PRD, user story, interview
+  guide, roadmap, metric spec, launch plan...).
+- **Quality checklist**: the criteria the output is checked against before
+  it is presented (for example INVEST for user stories, sourcing rules for
+  competitive analysis, severity scale for UX reviews).
+- **Worked example** for the main skills, built on one fictional product
+  ("Fieldnote", a field-technician app) so you can see the expected level of
+  detail end to end.
+
+Fork the repo and edit these files to apply your own team's standards.
+
 ## How the lifecycle skills fit together
 
 Start with `product-lifecycle`. It creates `product/product.yaml` in your project

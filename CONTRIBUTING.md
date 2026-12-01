@@ -10,9 +10,12 @@ Issues and pull requests are welcome.
 2. Keep the folder self-contained: put scripts in `scripts/` and reference
    material in `references/` inside the skill folder, and refer to them with
    relative paths. Someone must be able to copy just this folder.
-3. Never include company names, client names, people, private URLs, internal
+3. Add `references/template.md` and `references/quality-checklist.md`
+   (and ideally `references/example.md`, using the fictional "Fieldnote"
+   product), and point to them from `SKILL.md`.
+4. Never include company names, client names, people, private URLs, internal
    IDs or proprietary assets.
-4. Add the skill to the table in `README.md`.
+5. Add the skill to the table in `README.md`.
 
 ## Add a new function (engineering, sales, support...)
 

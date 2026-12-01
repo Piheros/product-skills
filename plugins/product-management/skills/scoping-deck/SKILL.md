@@ -17,3 +17,12 @@ this skill's `scripts/build_deck.py` and report its path, assumptions and
 unresolved facts. The neutral generator supports basic layouts, not a branded
 template; do not promise a specific visual identity. Review the rendered
 result when a presentation viewer is available.
+
+## References
+
+- `references/deck-format.md`: JSON format for the slide generator
+- `references/example-deck.json`: example input for the slide generator
+- `references/quality-checklist.md`: check the output against it before presenting
+
+Run the quality checklist before presenting results and list any
+unchecked item as an open point.

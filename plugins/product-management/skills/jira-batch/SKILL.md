@@ -16,3 +16,11 @@ batch before any writes. Execute parents before children; stop and report
 failures, skipped items and partial changes. Verify issue links and fields.
 For audit mode, compare with user-supplied rules, report evidence and propose
 fixes; do not make changes without approval.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

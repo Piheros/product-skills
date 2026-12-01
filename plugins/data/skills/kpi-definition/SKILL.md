@@ -27,3 +27,12 @@ non-overlapping and linked to goals.
 Write `product/definition/kpis.md` in the user's project. If
 `product/product.yaml` exists, update only the `metrics` entries after
 confirmation, preserving existing IDs.
+
+## References
+
+- `references/example.md`: worked example showing the expected level of detail (fictional)
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

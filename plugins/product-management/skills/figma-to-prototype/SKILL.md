@@ -7,7 +7,8 @@ description: Build, synchronize or test an interactive prototype from user-provi
 
 Identify the target Figma page or frames, project folder and desired
 behaviors. Read Figma without modifying the source. Inventory screens, links,
-styles and supplied assets, and create a mapping from frames to routes.
+styles and supplied assets, and create a mapping from frames to routes with
+`references/frame-mapping-template.md` (see `references/example.md`).
 Generate an accessible interactive app in the user's project using its
 existing stack, or a suitable React and TypeScript setup if requested. No
 template is bundled. Use only authorized assets and mark mock data.
@@ -17,7 +18,9 @@ journeys when requested. Do not invent business behavior. For sync or
 modification, preserve unrelated code and identify changed frames.
 Test builds and representative interactions; compare screenshots with source
 frames where tooling permits and report measurements, skipped frames and
-differences. Do not claim pixel fidelity without visual comparison.
+differences. Do not claim pixel fidelity without visual comparison. Write results with
+`references/test-report-template.md` and check
+`references/quality-checklist.md` before reporting.
 
 Deploy only on explicit approval after showing destination and cost-impacting
 resources. Never request tokens in chat or commit them. A client-side

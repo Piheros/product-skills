@@ -9,7 +9,9 @@ Read the brief and any existing product context (`product/product.yaml`,
 personas, journeys, KPIs, research). Ask for the audience, decision the PRD
 supports and expected depth. Do not invent facts, figures, owners or dates.
 
-Draft these sections, adapting to the request:
+Use `references/template.md` as the structure, `references/example.md` as
+the expected level of detail, and check the result against
+`references/quality-checklist.md` before presenting it. The sections are:
 
 1. **Summary**: problem, proposed solution, why now, in five lines.
 2. **Problem and evidence**: who is affected, current workaround, sourced data.

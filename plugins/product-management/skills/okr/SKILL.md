@@ -30,3 +30,12 @@ not zero. Summarize learnings and what to carry over.
 Never invent baselines or actuals. Write `product/definition/okrs-<period>.md`
 in the user's project. Link key results to KPI IDs in `product/product.yaml`
 when present, and suggest `kpi-definition` for unclear metrics.
+
+## References
+
+- `references/example.md`: worked example showing the expected level of detail (fictional)
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

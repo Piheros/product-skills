@@ -17,3 +17,11 @@ the source library. Preserve content, information architecture and behavior
 unless the user approves changes. Test build, interactions, accessibility and
 responsive layouts as available. Report deviations, missing assets and
 unverified checks; never claim compliance without evidence.
+
+## References
+
+- `references/quality-checklist.md`: check the output against it before presenting
+- `references/template.md`: structure to follow
+
+Use the template for the output and run the quality checklist before
+presenting results; list any unchecked item as an open point.

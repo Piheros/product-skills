@@ -1,5 +1,5 @@
 ---
-name: pdlc-user-journeys
+name: user-journeys
 description: Define target user journeys with AI moments, human checks, exceptions and measurable success events.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: pdlc-measurement-report
+name: measurement-report
 description: Compare product KPI actuals with baselines and targets, summarize feedback and recommend the next iteration.
 ---
 
@@ -15,4 +15,4 @@ learnings and hypotheses. Recommend continue, fix, extend or retire, with
 evidence and trade-offs. Write `product/iteration/measurement-report.md`;
 update relevant metric actuals in `product/product.yaml` only with user
 confirmation. Do not reset gates or change lifecycle stage; propose
-`product-pdlc` loop as the next step.
+`product-lifecycle` loop as the next step.

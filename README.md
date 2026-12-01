@@ -51,17 +51,17 @@ Four plugins, one per function. Install only the ones you need.
 
 | Skill | What it does |
 |---|---|
-| `product-pdlc` | Product context, lifecycle stages, gates and next steps (start here) |
+| `product-lifecycle` | Product context, lifecycle stages, gates and next steps (start here) |
 | `user-interviews` | Plan interviews, write a discussion guide, synthesize insights |
-| `pdlc-process-mapping` | Map current processes and pain points |
-| `pdlc-personas` | Evidence-based personas |
+| `process-mapping` | Map current processes and pain points |
+| `personas` | Evidence-based personas |
 | `competitive-analysis` | Market-level competitor landscape and positioning |
 | `feature-benchmark` | Compare how competitors implement one feature |
 | `prd` | Write or review a product requirements document |
 | `rice-prioritization` | Score and rank a backlog with RICE |
 | `roadmap` | Outcome-based Now / Next / Later roadmap |
 | `okr` | Draft, review or score OKRs |
-| `pdlc-user-journeys` | Target journeys, AI moments and success events |
+| `user-journeys` | Target journeys, AI moments and success events |
 | `scoping-deck` | Product scoping presentation (PPTX) |
 | `presentation-slides` | General presentation creation and restyling (PPTX) |
 | `product-docs` | Product documentation in Confluence |
@@ -74,7 +74,7 @@ Four plugins, one per function. Install only the ones you need.
 | `prototype-to-design` | Align a prototype with your design system |
 | `prototype-to-video` | Produce a short demo video of a prototype |
 | `release-notes` | Release notes and changelogs for users or internal teams |
-| `pdlc-measurement-report` | KPI results vs targets and next iteration |
+| `measurement-report` | KPI results vs targets and next iteration |
 
 ### `design`
 
@@ -94,9 +94,9 @@ Four plugins, one per function. Install only the ones you need.
 |---|---|
 | `launch-plan` | Go-to-market launch plan, messaging, channels and readiness |
 
-## How the PDLC skills fit together
+## How the lifecycle skills fit together
 
-Start with `product-pdlc`. It creates `product/product.yaml` in your project
+Start with `product-lifecycle`. It creates `product/product.yaml` in your project
 and tracks stages (discovery, definition, design, development, launch,
 iteration), gates and stable IDs (`P1` personas, `PP1` pain points, `J1`
 journeys, `K1` KPIs). The other skills read and update only the fields that

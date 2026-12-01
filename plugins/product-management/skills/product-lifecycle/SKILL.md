@@ -1,5 +1,5 @@
 ---
-name: product-pdlc
+name: product-lifecycle
 description: Run a product development lifecycle with shared product context, stage gates, metrics and next steps. Use to start a product, check status, close a gate or plan an iteration.
 ---
 
@@ -24,12 +24,12 @@ fields, and do not renumber existing IDs.
 
 | Stage | Evidence | Suggested skills |
 |---|---|---|
-| discovery | problem, current processes, evidence-based personas, landscape | `user-interviews`, `pdlc-process-mapping`, `pdlc-personas`, `competitive-analysis` |
+| discovery | problem, current processes, evidence-based personas, landscape | `user-interviews`, `process-mapping`, `personas`, `competitive-analysis` |
 | definition | vision, MVP scope, requirements, priorities, north star and KPI definitions | `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`*, `scoping-deck`, `product-docs` |
-| design | target journeys, screens, usability and human checks | `pdlc-user-journeys`, `feature-benchmark`, `figma-screen-builder`, `ux-heuristic-review`* |
+| design | target journeys, screens, usability and human checks | `user-journeys`, `feature-benchmark`, `figma-screen-builder`, `ux-heuristic-review`* |
 | development | stories, testable prototype | `jira-epic`, `jira-user-story`, `figma-to-prototype` |
 | launch | acceptance results, launch plan and decision | `jira-uat-tester`, `launch-plan`*, `release-notes`, `prototype-to-video` |
-| iteration | KPI actuals, feedback, learnings | `pdlc-measurement-report` |
+| iteration | KPI actuals, feedback, learnings | `measurement-report` |
 
 Skills marked * belong to the separate `data`, `design` or `marketing`
 plugins; suggest them only if installed, otherwise mention they exist.

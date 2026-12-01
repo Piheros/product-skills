@@ -1,5 +1,5 @@
 ---
-name: pdlc-personas
+name: personas
 description: Create or challenge evidence-based product personas from interviews, workshops and discovery notes.
 ---
 

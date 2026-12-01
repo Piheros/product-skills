@@ -32,4 +32,4 @@ data.
 Write `product/discovery/interviews/` files (guide, notes, synthesis) in the
 user's project. If `product/product.yaml` exists, suggest updates to
 `pain_points` or `personas` and apply them only after confirmation. Suggest
-`pdlc-personas` or `pdlc-process-mapping` as next steps.
+`personas` or `process-mapping` as next steps.

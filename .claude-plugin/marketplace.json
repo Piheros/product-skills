@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Open-source Claude skills for product teams, organized by function: product management, design, data and marketing.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "product-management",
       "source": "./plugins/product-management",
       "description": "Product lifecycle (PDLC), discovery, PRDs, prioritization, roadmaps, OKRs, Jira, Figma, prototyping, decks, docs and competitive research skills for product managers.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "product-management",
@@ -29,7 +29,7 @@
       "name": "design",
       "source": "./plugins/design",
       "description": "UX design skills for product teams, starting with a heuristic UX review.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "design",
       "keywords": [
         "design",
@@ -42,7 +42,7 @@
       "name": "data",
       "source": "./plugins/data",
       "description": "Product analytics skills, starting with north star and KPI definition.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "data",
@@ -55,7 +55,7 @@
       "name": "marketing",
       "source": "./plugins/marketing",
       "description": "Go-to-market skills for product launches, starting with a launch plan.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "marketing",

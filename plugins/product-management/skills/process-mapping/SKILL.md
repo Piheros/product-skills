@@ -1,5 +1,5 @@
 ---
-name: pdlc-process-mapping
+name: process-mapping
 description: Map an existing business process as it is today, including actors, handoffs, data, tools and pain points.
 ---
 

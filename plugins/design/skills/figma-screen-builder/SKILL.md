@@ -22,6 +22,22 @@ criteria and report evidence, unknowns and deviations without making changes.
 Inspect rendered screens, report links and limitations; do not claim visual
 fidelity or compliance if not verified.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `journeys`, `requirements`, `backlog.stories`, `links.designs`.
+- **Writes:** Figma frames (after approval).
+- **Updates in `product.yaml`:** `designs` (screen, frame link, journey step, status); and adds its output under `artifacts.figma-screen-builder`.
+- **Feeds:** `figma-to-prototype`, `ux-heuristic-review`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

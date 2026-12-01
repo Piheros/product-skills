@@ -18,6 +18,22 @@ unless the user approves changes. Test build, interactions, accessibility and
 responsive layouts as available. Report deviations, missing assets and
 unverified checks; never claim compliance without evidence.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `prototype`, `designs`, `links.designs`.
+- **Writes:** `product/design/design-alignment.md`.
+- **Updates in `product.yaml`:** `prototype.alignment` (status, open gaps); and adds its output under `artifacts.prototype-to-design`.
+- **Feeds:** `ux-heuristic-review`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

@@ -20,6 +20,22 @@ Show the exact page operations and get explicit confirmation. Create or
 update only approved pages, preserving unrelated content. Verify page links
 and report permission errors and partial results.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** every key and the files under `artifacts`.
+- **Writes:** Confluence pages (after approval).
+- **Updates in `product.yaml`:** `links.docs`, `docs` (page title, URL, source IDs); and adds its output under `artifacts.product-docs`.
+- **Feeds:** `release-notes`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

@@ -18,6 +18,22 @@ unresolved facts. The neutral generator supports basic layouts, not a branded
 template; do not promise a specific visual identity. Review the rendered
 result when a presentation viewer is available.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `product`, `pain_points`, `personas`, `use_cases`, `requirements`, `metrics`, `roadmap`.
+- **Writes:** `product/definition/scoping-deck.pptx` and its JSON.
+- **Updates in `product.yaml`:** `artifacts`; and adds its output under `artifacts.scoping-deck`.
+- **Feeds:** `product-docs`, `jira-epic`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/deck-format.md`: JSON format for the slide generator

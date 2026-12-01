@@ -153,14 +153,75 @@ Every skill ships a `references/` folder with the standards it applies:
 
 Fork the repo and edit these files to apply your own team's standards.
 
-## How the lifecycle skills fit together
+## How the skills work together
 
-Start with `product-lifecycle`. It creates `product/product.yaml` in your project
-and tracks stages (discovery, definition, design, development, launch,
-iteration), gates and stable IDs (`P1` personas, `PP1` pain points, `J1`
-journeys, `K1` KPIs). The other skills read and update only the fields that
-concern them. Every skill also works on its own. Missing information is
-flagged for confirmation, never invented.
+All 28 skills share one file in your project, `product/product.yaml`. Each
+skill reads what earlier skills produced, writes its deliverable under
+`product/`, and records stable IDs (`I` insights, `PP` pain points, `P`
+personas, `J` journeys, `UC` use cases, `R` requirements, `K` KPIs, `UX`
+findings, Jira keys) so the next skill picks them up without asking again.
+A Jira story links back to its requirement, the requirement to its journey,
+the journey to its persona and KPI.
+
+```mermaid
+flowchart LR
+  LC([product-lifecycle<br/>stages & gates]):::pm
+
+  subgraph D[1 · Discover]
+    UI[user-interviews]:::pm --> PE[personas]:::pm
+    UI --> PM[process-mapping]:::pm --> PE
+    CA[competitive-analysis]:::pm --> FB[feature-benchmark]:::pm
+    PE --> UJ[user-journeys]:::pm
+  end
+
+  subgraph F[2 · Define]
+    BRD[brd]:::pm --> PRD[prd]:::pm --> RICE[rice-prioritization]:::pm --> RM[roadmap]:::pm --> OKR[okr]:::pm
+    KPI[kpi-definition]:::data
+    RM --> DECK[scoping-deck / presentation-slides]:::pm
+  end
+
+  subgraph V[3 · Deliver]
+    EP[jira-epic / jira-batch]:::pm --> US[jira-user-story]:::pm
+    FS[figma-screen-builder]:::des --> FP[figma-to-prototype]:::des --> PD[prototype-to-design]:::des
+    FP --> UX[ux-heuristic-review]:::des
+    US --> UAT[jira-uat-tester]:::pm
+    FP --> UAT
+    DOC[product-docs]:::pm
+  end
+
+  subgraph M[4 · Launch & measure]
+    LP[launch-plan]:::mkt --> RN[release-notes]:::pm --> MR[measurement-report]:::pm
+    VID[prototype-to-video]:::des --> LP
+  end
+
+  LC --> UI
+  UJ --> BRD
+  UJ --> KPI
+  FB --> PRD
+  KPI --> PRD
+  OKR --> KPI
+  PRD --> EP
+  PRD --> FS
+  FP --> VID
+  UAT --> LP
+  UX --> US
+  MR -. next cycle .-> LC
+
+  classDef pm fill:#e8edff,stroke:#3b5bdb,color:#1b1b1f
+  classDef des fill:#fff0e6,stroke:#d9480f,color:#1b1b1f
+  classDef data fill:#e6fcf5,stroke:#0ca678,color:#1b1b1f
+  classDef mkt fill:#fff9db,stroke:#f08c00,color:#1b1b1f
+```
+
+**Colors = plugins:** blue `product-management`, orange `design`, green
+`data`, yellow `marketing`. **The full chain needs all four plugins**
+(`kpi-definition` is in `data`, `launch-plan` in `marketing`, Figma and
+prototype skills in `design`). With fewer plugins installed, the chain skips
+the missing links and the skills tell you which one would come next.
+
+Every skill also works on its own: without `product.yaml` it runs standalone
+and offers to create the file at the end. Missing information is flagged for
+confirmation, never invented.
 
 ## Requirements
 
@@ -204,7 +265,7 @@ plugins/
   design/
   data/
   marketing/
-tests/                              # tests for bundled scripts
+tests/                              # tests for bundled scripts and the skill chain
 ```
 
 More functions (engineering, sales, support...) can be added as new folders

@@ -30,6 +30,22 @@ Write `launch-plan.md` in the user's project (or `product/launch/` if a
 `presentation-slides` for a launch deck. Publish or send nothing without
 explicit approval.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `product`, `personas`, `metrics`, `roadmap`, `backlog`, `ux_findings`, `competitors`.
+- **Writes:** `product/launch/launch-plan.md`.
+- **Updates in `product.yaml`:** `launch` (date, tier, go / no-go criteria, status); and adds its output under `artifacts.launch-plan`.
+- **Feeds:** `release-notes`, `presentation-slides`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

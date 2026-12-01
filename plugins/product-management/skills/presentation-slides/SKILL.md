@@ -19,6 +19,22 @@ otherwise explain the limitation and offer a neutral reconstruction after
 approval. Preserve the source and verify the resulting slides visually when
 possible. Use only fonts, logos and images supplied or authorized by the user.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** any key relevant to the deck's topic.
+- **Writes:** `product/presentations/<name>.pptx` and its JSON.
+- **Updates in `product.yaml`:** `artifacts`; and adds its output under `artifacts.presentation-slides`.
+- **Feeds:** none by default.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/deck-format.md`: JSON format for the slide generator

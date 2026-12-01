@@ -16,6 +16,22 @@ explicit approval, create or update using the available Jira integration.
 Verify the returned issue, link and fields; report errors and partial writes.
 Do not silently assign a sprint or create a parent.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `requirements`, `use_cases`, `metrics`, `roadmap`.
+- **Writes:** Jira epics (after approval).
+- **Updates in `product.yaml`:** `backlog.epics` (key, title, requirement IDs); and adds its output under `artifacts.jira-epic`.
+- **Feeds:** `jira-user-story`, `jira-batch`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

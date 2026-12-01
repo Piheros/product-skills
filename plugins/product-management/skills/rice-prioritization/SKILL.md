@@ -28,6 +28,22 @@ the reasoning and what would change it.
 Save `product/definition/prioritization.md` (or a CSV if requested) in the
 user's project. Suggest `roadmap` as the next step.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `requirements`, `use_cases`, `personas` (for reach), `metrics`.
+- **Writes:** `product/definition/prioritization.md`.
+- **Updates in `product.yaml`:** `priorities` (item ID, RICE inputs, score, rank); and adds its output under `artifacts.rice-prioritization`.
+- **Feeds:** `roadmap`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

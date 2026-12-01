@@ -18,6 +18,22 @@ and check its duration, legibility, audio and key moments. Report the output
 path, sources, assumptions and checks not performed. Do not publish without
 explicit approval.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `prototype`, `journeys`, `personas`.
+- **Writes:** `product/launch/demo-<name>.mp4` and storyboard.
+- **Updates in `product.yaml`:** `artifacts` (video path, duration); and adds its output under `artifacts.prototype-to-video`.
+- **Feeds:** `launch-plan`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

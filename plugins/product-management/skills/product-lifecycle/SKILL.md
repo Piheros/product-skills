@@ -11,14 +11,31 @@ the user's language. Do not invent evidence, metrics, links, owners or dates.
 ## Initialize
 
 Collect the product name and any known owner, language and project links.
-Create `product/product.yaml` only if absent, with `product`, `stage`,
-`cycle`, `links`, `gates`, `personas`, `pain_points`, `journeys` and `metrics`
-keys. Initialize the stage to `discovery`, cycle to 1, and unknown values to
-null or empty collections. Never overwrite an existing product context.
+Create `product/product.yaml` only if absent, following
+`references/template.md`, with stage `discovery`, cycle 1, and unknown values
+as null or empty collections. Never overwrite an existing product context.
 
-Use stable IDs (`P1` personas, `PP1` pain points, `J1` journeys, `K1` KPIs).
-Skills update only fields relevant to their deliverable, preserve other
-fields, and do not renumber existing IDs.
+`product.yaml` is the contract that lets the 28 skills feed each other: each
+skill reads the keys it needs, writes its deliverable under `product/`, updates
+only its own keys and records its output under `artifacts.<skill-name>`.
+Stable IDs make the chain traceable:
+
+| ID | Entity | Written by |
+|---|---|---|
+| `I1` | insight | `user-interviews` |
+| `PP1` | pain point | `process-mapping` |
+| `P1` | persona | `personas` |
+| `J1` | journey | `user-journeys` |
+| `UC1` | use case | `brd` |
+| `R1` | requirement | `prd` |
+| `K1` | KPI | `kpi-definition` |
+| `O1` / `KR1.1` | objective / key result | `okr` |
+| `UX1` | UX finding | `ux-heuristic-review` |
+| Jira keys | epics and stories | `jira-epic`, `jira-user-story`, `jira-batch` |
+
+Skills preserve other fields and never renumber existing IDs. In **Status**
+mode, use `artifacts` to list what exists and which link of the chain is
+missing.
 
 ## Stages and evidence
 
@@ -48,6 +65,16 @@ plugins; suggest them only if installed, otherwise mention they exist.
   cycle or gates only after confirmation.
 
 Validate YAML before and after updates. Stop and report parsing or write errors.
+
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** every key, and the files listed under `artifacts`.
+- **Updates in `product.yaml`:** `stage`, `cycle`, `gates`, `decisions` (after confirmation); and adds its output under `artifacts.product-lifecycle`.
+- **Feeds:** the skill suggested for the first open gate.
+
 
 ## References
 

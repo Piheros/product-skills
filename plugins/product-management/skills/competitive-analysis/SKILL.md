@@ -26,6 +26,22 @@ positioning, differentiation and what to watch. Write
 `product/discovery/competitive-analysis.md` in the user's project. Suggest
 `feature-benchmark` for features worth a deeper comparison.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `product`, `personas`.
+- **Writes:** `product/discovery/competitive-analysis.md`.
+- **Updates in `product.yaml`:** `competitors` (name, type, positioning, source date); and adds its output under `artifacts.competitive-analysis`.
+- **Feeds:** `feature-benchmark`, `prd`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

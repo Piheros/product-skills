@@ -51,6 +51,22 @@ the user's project unless another destination is requested. Suggest `prd`
 for the product detail, `kpi-definition` for unclear metrics and
 `rice-prioritization` when several use cases compete.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `pain_points`, `personas`, `insights`, `metrics`, process map.
+- **Writes:** `product/definition/brd-<use-case>.md`.
+- **Updates in `product.yaml`:** `use_cases` (`UC` IDs, priority, status); and adds its output under `artifacts.brd`.
+- **Feeds:** `prd`, `rice-prioritization`, `kpi-definition`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

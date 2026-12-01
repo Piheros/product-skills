@@ -25,6 +25,22 @@ and confidential items unless the user approves.
 Write `product/definition/roadmap.md` in the user's project, with an optional
 Mermaid timeline. Offer to turn it into slides with `presentation-slides`.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `priorities`, `okrs`, `metrics`.
+- **Writes:** `product/definition/roadmap.md`.
+- **Updates in `product.yaml`:** `roadmap` (now / next / later with item IDs); and adds its output under `artifacts.roadmap`.
+- **Feeds:** `okr`, `scoping-deck`, `jira-epic`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

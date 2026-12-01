@@ -27,6 +27,22 @@ resources. Never request tokens in chat or commit them. A client-side
 password is not access control; use hosting authentication for private data.
 Report local paths, tested routes, mocks, failures and any deployment URL.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `designs`, `journeys`, `requirements`.
+- **Writes:** prototype code in the project, `product/design/prototype-mapping.md`.
+- **Updates in `product.yaml`:** `prototype` (routes, local path, URL if deployed), `links.prototype`; and adds its output under `artifacts.figma-to-prototype`.
+- **Feeds:** `ux-heuristic-review`, `prototype-to-video`, `jira-uat-tester`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

@@ -16,6 +16,22 @@ a screen specification, user stories, acceptance criteria and realistic
 validation scenarios. Mark unverified claims and missing sources explicitly.
 Save a report in the user's project when requested.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `personas`, `journeys`, `competitors`.
+- **Writes:** `product/discovery/benchmark-<feature>.md`.
+- **Updates in `product.yaml`:** `benchmarks` (feature, recommendation, file); and adds its output under `artifacts.feature-benchmark`.
+- **Feeds:** `prd`, `jira-user-story`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

@@ -17,6 +17,22 @@ update relevant metric actuals in `product/product.yaml` only with user
 confirmation. Do not reset gates or change lifecycle stage; propose
 `product-lifecycle` loop as the next step.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `metrics`, `journeys`, `okrs`, `launch`, `releases`.
+- **Writes:** `product/iteration/measurement-report.md`.
+- **Updates in `product.yaml`:** `metrics[].actual` (after confirmation); and adds its output under `artifacts.measurement-report`.
+- **Feeds:** `product-lifecycle` (loop).
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

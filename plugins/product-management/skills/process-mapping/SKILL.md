@@ -16,6 +16,22 @@ Mermaid flow. If product context exists, update only relevant `pain_points`
 entries without renumbering. Report assumptions, missing evidence and next
 steps. Stop and report invalid YAML or write errors.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `personas`, `insights`, `pain_points`.
+- **Writes:** `product/discovery/processes.md`.
+- **Updates in `product.yaml`:** `pain_points` (`PP` IDs); and adds its output under `artifacts.process-mapping`.
+- **Feeds:** `personas`, `user-journeys`, `brd`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

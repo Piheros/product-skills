@@ -37,6 +37,22 @@ user's project. If `product/product.yaml` exists, suggest updates to
 `pain_points` or `personas` and apply them only after confirmation. Suggest
 `personas` or `process-mapping` as next steps.
 
+## Product context
+
+This skill is one link in a chain that shares `product/product.yaml` in the
+user's project (see `product-lifecycle`).
+
+- **Reads:** `product`, `personas`, `pain_points`.
+- **Writes:** `product/discovery/interviews/` (guide, notes, synthesis).
+- **Updates in `product.yaml`:** `insights` (`I` IDs); proposed `pain_points` and `personas` changes after confirmation; and adds its output under `artifacts.user-interviews`.
+- **Feeds:** `personas`, `process-mapping`.
+
+If `product/product.yaml` exists, read it first and reuse its IDs instead of
+asking again. Update only the keys above, keep stable IDs, never renumber or
+delete other entries, show the change before writing, and validate the YAML.
+If it does not exist, work standalone and offer to create it with
+`product-lifecycle` at the end.
+
 ## References
 
 - `references/discussion-guide-template.md`: structure of the output

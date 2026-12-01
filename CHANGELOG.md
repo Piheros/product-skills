@@ -4,6 +4,24 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-01
+
+### Added
+- **All 28 skills are now chained through `product/product.yaml`.** Each
+  skill has a "Product context" section listing what it reads, what it
+  writes, the keys it updates and which skills it feeds. New shared keys:
+  `insights`, `competitors`, `benchmarks`, `use_cases`, `requirements`,
+  `priorities`, `roadmap`, `okrs`, `backlog`, `designs`, `prototype`,
+  `ux_findings`, `docs`, `launch`, `releases` and `artifacts`.
+- README: workflow diagram of the chain across the four plugins.
+- Tests that check every skill's structure, references and context keys.
+
+### Changed
+- `product-lifecycle` template now documents the full `product.yaml`
+  schema and the ID conventions (`I`, `PP`, `P`, `J`, `UC`, `R`, `K`, `UX`).
+  Existing `product.yaml` files keep working; new keys are added when a skill
+  first writes them.
+
 ## [0.3.0] - 2026-12-01
 
 ### Changed
@@ -46,6 +64,7 @@ All notable changes to this project are documented here. The format follows
   marketplace.
 - One zip per skill attached to each release for claude.ai.
 
+[0.4.0]: https://github.com/Piheros/product-skills/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/Piheros/product-skills/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/Piheros/product-skills/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/Piheros/product-skills/compare/v0.1.0...v0.1.1

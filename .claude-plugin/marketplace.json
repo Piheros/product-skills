@@ -12,12 +12,13 @@
     {
       "name": "product-management",
       "source": "./plugins/product-management",
-      "description": "Product lifecycle (PDLC), discovery, PRDs, prioritization, roadmaps, OKRs, Jira, Figma, prototyping, decks, docs and competitive research skills for product managers.",
+      "description": "Product lifecycle (PDLC), discovery, BRDs, PRDs, prioritization, roadmaps, OKRs, Jira, Figma, prototyping, decks, docs and competitive research skills for product managers.",
       "version": "0.2.0",
       "category": "productivity",
       "keywords": [
         "product-management",
         "pdlc",
+        "brd",
         "prd",
         "roadmap",
         "okr",

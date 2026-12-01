@@ -25,7 +25,7 @@ fields, and do not renumber existing IDs.
 | Stage | Evidence | Suggested skills |
 |---|---|---|
 | discovery | problem, current processes, evidence-based personas, landscape | `user-interviews`, `process-mapping`, `personas`, `competitive-analysis` |
-| definition | vision, MVP scope, requirements, priorities, north star and KPI definitions | `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`*, `scoping-deck`, `product-docs` |
+| definition | vision, MVP scope, requirements, priorities, north star and KPI definitions | `brd`, `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`*, `scoping-deck`, `product-docs` |
 | design | target journeys, screens, usability and human checks | `user-journeys`, `feature-benchmark`, `figma-screen-builder`, `ux-heuristic-review`* |
 | development | stories, testable prototype | `jira-epic`, `jira-user-story`, `figma-to-prototype` |
 | launch | acceptance results, launch plan and decision | `jira-uat-tester`, `launch-plan`*, `release-notes`, `prototype-to-video` |

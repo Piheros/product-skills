@@ -57,6 +57,7 @@ Four plugins, one per function. Install only the ones you need.
 | `personas` | Evidence-based personas |
 | `competitive-analysis` | Market-level competitor landscape and positioning |
 | `feature-benchmark` | Compare how competitors implement one feature |
+| `brd` | Business requirements document for a use case (incl. AI): processes, data, POC criteria, sign-off |
 | `prd` | Write or review a product requirements document |
 | `rice-prioritization` | Score and rank a backlog with RICE |
 | `roadmap` | Outcome-based Now / Next / Later roadmap |

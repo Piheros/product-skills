@@ -1,7 +1,7 @@
 {
   "name": "product-management",
-  "version": "0.2.0",
-  "description": "Product lifecycle (PDLC), discovery, BRDs, PRDs, prioritization, roadmaps, OKRs, Jira, Figma, prototyping, decks, docs and competitive research skills for product managers.",
+  "version": "0.3.0",
+  "description": "Product lifecycle (PDLC), discovery, BRDs, PRDs, prioritization, roadmaps, OKRs, Jira, decks, docs and competitive research skills for product managers.",
   "author": {
     "name": "Piheros",
     "url": "https://github.com/Piheros"
@@ -16,7 +16,6 @@
     "prd",
     "roadmap",
     "okr",
-    "jira",
-    "figma"
+    "jira"
   ]
 }

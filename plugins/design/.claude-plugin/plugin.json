@@ -1,7 +1,7 @@
 {
   "name": "design",
-  "version": "0.2.0",
-  "description": "UX design skills for product teams, starting with a heuristic UX review.",
+  "version": "0.3.0",
+  "description": "Design and prototyping skills: Figma screens, coded prototypes from Figma, design-system alignment, demo videos and heuristic UX review.",
   "author": {
     "name": "Piheros",
     "url": "https://github.com/Piheros"
@@ -12,7 +12,10 @@
   "keywords": [
     "design",
     "ux",
+    "figma",
+    "prototype",
     "usability",
-    "accessibility"
+    "accessibility",
+    "video"
   ]
 }

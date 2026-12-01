@@ -54,10 +54,10 @@
 | | [`jira-user-story`](plugins/product-management/skills/jira-user-story) | INVEST stories with Gherkin criteria and test data |
 | | [`jira-batch`](plugins/product-management/skills/jira-batch) | Create, update or audit many issues after one approval |
 | | [`product-docs`](plugins/product-management/skills/product-docs) | Product documentation in Confluence |
-| | [`figma-screen-builder`](plugins/product-management/skills/figma-screen-builder) | Create or audit Figma screens |
-| | [`figma-to-prototype`](plugins/product-management/skills/figma-to-prototype) | Interactive coded prototype from Figma frames |
-| | [`prototype-to-design`](plugins/product-management/skills/prototype-to-design) | Align a prototype with your design system |
-| | [`prototype-to-video`](plugins/product-management/skills/prototype-to-video) | Demo video of a prototype |
+| | [`figma-screen-builder`](plugins/design/skills/figma-screen-builder) | Create or audit Figma screens |
+| | [`figma-to-prototype`](plugins/design/skills/figma-to-prototype) | Interactive coded prototype from Figma frames |
+| | [`prototype-to-design`](plugins/design/skills/prototype-to-design) | Align a prototype with your design system |
+| | [`prototype-to-video`](plugins/design/skills/prototype-to-video) | Demo video of a prototype |
 | | [`jira-uat-tester`](plugins/product-management/skills/jira-uat-tester) | Acceptance tests in the browser, with evidence |
 | | [`ux-heuristic-review`](plugins/design/skills/ux-heuristic-review) | Nielsen heuristics review with severity |
 | **Measure** | [`launch-plan`](plugins/marketing/skills/launch-plan) | Go-to-market plan, messaging and readiness |
@@ -65,8 +65,8 @@
 | | [`kpi-definition`](plugins/data/skills/kpi-definition) | North star, KPIs and guardrails with exact formulas |
 | | [`measurement-report`](plugins/product-management/skills/measurement-report) | KPI actuals vs targets and next iteration |
 
-Skills are grouped in four plugins: `product-management` (24), `design`,
-`data` and `marketing`.
+Skills are grouped in four plugins: `product-management` (21), `design` (5),
+`data` (1) and `marketing` (1).
 
 ## See it in action
 
@@ -164,14 +164,29 @@ flagged for confirmation, never invented.
 
 ## Requirements
 
-- Skills are instructions, not applications. What they can do depends on the
-  tools and permissions available to Claude.
-- Jira and Confluence skills need an Atlassian connector or MCP server. Figma
-  skills need the Figma connector or MCP server. UAT and video skills need
-  browser automation (for example Playwright). Deployment needs your own
-  hosting account.
-- Slide skills need Python 3.10+ and `python-pptx`
-  (`pip install -r scripts/requirements.txt` from the skill folder).
+Skills are instructions, not applications: what they can do depends on the
+tools available to Claude. **14 of the 28 skills need nothing beyond Claude**, and 2 more only need web search.
+The others need the connectors below.
+
+| Needs | Skills |
+|---|---|
+| Nothing (works in any Claude) | `product-lifecycle`, `user-interviews`, `personas`, `user-journeys`, `process-mapping`, `brd`, `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`, `launch-plan`, `measurement-report`, `release-notes`¹ |
+| Web search | `competitive-analysis`, `feature-benchmark` |
+| Python 3.10+ and `python-pptx` | `scoping-deck`, `presentation-slides` |
+| Atlassian connector (Jira) | `jira-epic`, `jira-user-story`, `jira-batch` |
+| Atlassian connector (Confluence) | `product-docs` |
+| Atlassian connector + browser automation | `jira-uat-tester` |
+| Figma connector | `figma-screen-builder` |
+| Figma connector + Node.js (+ hosting account to deploy) | `figma-to-prototype` |
+| Figma connector or code access | `prototype-to-design` |
+| Browser automation (e.g. Playwright) + video tool (e.g. Remotion) | `prototype-to-video` |
+| Screenshots, Figma connector or browser automation | `ux-heuristic-review` |
+
+¹ `release-notes` can also read completed issues from Jira or merged pull
+requests from GitHub when those connectors are available.
+
+- Install slide dependencies with `pip install -r scripts/requirements.txt`
+  from the skill folder.
 - No design library, font, logo or template is bundled. Bring your own assets
   and make sure you have the rights to use them.
 - Any write to an external tool (Jira, Confluence, Figma, deployment) asks for
@@ -185,6 +200,7 @@ plugins/
   product-management/               # one plugin per function
     .claude-plugin/plugin.json
     skills/<skill-name>/SKILL.md    # each skill is self-contained
+      references/                   # template, checklist, example, sources
   design/
   data/
   marketing/
@@ -194,6 +210,10 @@ tests/                              # tests for bundled scripts
 More functions (engineering, sales, support...) can be added as new folders
 under `plugins/`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md). Questions and ideas: [Discussions](https://github.com/Piheros/product-skills/discussions).
 
 ## Contributing
 

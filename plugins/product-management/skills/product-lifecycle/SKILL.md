@@ -26,9 +26,9 @@ fields, and do not renumber existing IDs.
 |---|---|---|
 | discovery | problem, current processes, evidence-based personas, landscape | `user-interviews`, `process-mapping`, `personas`, `competitive-analysis` |
 | definition | vision, MVP scope, requirements, priorities, north star and KPI definitions | `brd`, `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`*, `scoping-deck`, `product-docs` |
-| design | target journeys, screens, usability and human checks | `user-journeys`, `feature-benchmark`, `figma-screen-builder`, `ux-heuristic-review`* |
-| development | stories, testable prototype | `jira-epic`, `jira-user-story`, `figma-to-prototype` |
-| launch | acceptance results, launch plan and decision | `jira-uat-tester`, `launch-plan`*, `release-notes`, `prototype-to-video` |
+| design | target journeys, screens, usability and human checks | `user-journeys`, `feature-benchmark`, `figma-screen-builder`*, `ux-heuristic-review`* |
+| development | stories, testable prototype | `jira-epic`, `jira-user-story`, `figma-to-prototype`* |
+| launch | acceptance results, launch plan and decision | `jira-uat-tester`, `launch-plan`*, `release-notes`, `prototype-to-video`* |
 | iteration | KPI actuals, feedback, learnings | `measurement-report` |
 
 Skills marked * belong to the separate `data`, `design` or `marketing`

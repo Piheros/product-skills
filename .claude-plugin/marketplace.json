@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Open-source Claude skills for product teams, organized by function: product management, design, data and marketing.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "product-management",
       "source": "./plugins/product-management",
-      "description": "Product lifecycle (PDLC), discovery, BRDs, PRDs, prioritization, roadmaps, OKRs, Jira, Figma, prototyping, decks, docs and competitive research skills for product managers.",
-      "version": "0.2.0",
+      "description": "Product lifecycle (PDLC), discovery, BRDs, PRDs, prioritization, roadmaps, OKRs, Jira, decks, docs and competitive research skills for product managers.",
+      "version": "0.3.0",
       "category": "productivity",
       "keywords": [
         "product-management",
@@ -22,28 +22,30 @@
         "prd",
         "roadmap",
         "okr",
-        "jira",
-        "figma"
+        "jira"
       ]
     },
     {
       "name": "design",
       "source": "./plugins/design",
-      "description": "UX design skills for product teams, starting with a heuristic UX review.",
-      "version": "0.2.0",
+      "description": "Design and prototyping skills: Figma screens, coded prototypes from Figma, design-system alignment, demo videos and heuristic UX review.",
+      "version": "0.3.0",
       "category": "design",
       "keywords": [
         "design",
         "ux",
+        "figma",
+        "prototype",
         "usability",
-        "accessibility"
+        "accessibility",
+        "video"
       ]
     },
     {
       "name": "data",
       "source": "./plugins/data",
       "description": "Product analytics skills, starting with north star and KPI definition.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "productivity",
       "keywords": [
         "data",
@@ -56,7 +58,7 @@
       "name": "marketing",
       "source": "./plugins/marketing",
       "description": "Go-to-market skills for product launches, starting with a launch plan.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "productivity",
       "keywords": [
         "marketing",

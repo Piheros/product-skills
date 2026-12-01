@@ -1,0 +1,30 @@
+name: Bug report
+description: A skill behaves wrongly, fails, or produces poor output.
+labels: [bug]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: Which skill (e.g. jira-user-story)?
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did you run it?
+      options: [Claude Code, claude.ai, Claude desktop app, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked, what you expected, and what you got. Remove any confidential data.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Connectors and version
+      description: Connectors available (Jira, Figma...), plugin version or release tag.

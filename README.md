@@ -163,6 +163,11 @@ findings, Jira keys) so the next skill picks them up without asking again.
 A Jira story links back to its requirement, the requirement to its journey,
 the journey to its persona and KPI.
 
+<img src="assets/workflow.png" alt="The 28 skills chained through product.yaml across four phases and four plugins" width="100%">
+
+<details>
+<summary>Detailed dependency graph</summary>
+
 ```mermaid
 flowchart LR
   LC([product-lifecycle<br/>stages & gates]):::pm
@@ -212,6 +217,8 @@ flowchart LR
   classDef data fill:#e6fcf5,stroke:#0ca678,color:#1b1b1f
   classDef mkt fill:#fff9db,stroke:#f08c00,color:#1b1b1f
 ```
+
+</details>
 
 **Colors = plugins:** blue `product-management`, orange `design`, green
 `data`, yellow `marketing`. **The full chain needs all four plugins**

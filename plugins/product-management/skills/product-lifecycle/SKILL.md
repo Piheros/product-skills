@@ -15,7 +15,7 @@ Create `product/product.yaml` only if absent, following
 `references/template.md`, with stage `discovery`, cycle 1, and unknown values
 as null or empty collections. Never overwrite an existing product context.
 
-`product.yaml` is the contract that lets the 28 skills feed each other: each
+`product.yaml` is the contract that lets the 30 skills feed each other: each
 skill reads the keys it needs, writes its deliverable under `product/`, updates
 only its own keys and records its output under `artifacts.<skill-name>`.
 Stable IDs make the chain traceable:
@@ -31,7 +31,7 @@ Stable IDs make the chain traceable:
 | `K1` | KPI | `kpi-definition` |
 | `O1` / `KR1.1` | objective / key result | `okr` |
 | `UX1` | UX finding | `ux-heuristic-review` |
-| Jira keys | epics and stories | `jira-epic`, `jira-user-story`, `jira-batch` |
+| Jira keys | epics, stories and bugs | `jira-epic`, `jira-user-story`, `jira-bug`, `jira-batch` |
 
 Skills preserve other fields and never renumber existing IDs. In **Status**
 mode, use `artifacts` to list what exists and which link of the chain is
@@ -44,8 +44,8 @@ missing.
 | discovery | problem, current processes, evidence-based personas, landscape | `user-interviews`, `process-mapping`, `personas`, `competitive-analysis` |
 | definition | vision, MVP scope, requirements, priorities, north star and KPI definitions | `brd`, `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`*, `scoping-deck`, `product-docs` |
 | design | target journeys, screens, usability and human checks | `user-journeys`, `feature-benchmark`, `figma-screen-builder`*, `ux-heuristic-review`* |
-| development | stories, testable prototype | `jira-epic`, `jira-user-story`, `figma-to-prototype`* |
-| launch | acceptance results, launch plan and decision | `jira-uat-tester`, `launch-plan`*, `release-notes`, `prototype-to-video`* |
+| development | stories, testable prototype | `jira-epic`, `jira-user-story`, `jira-story-points-review`, `jira-bug`, `figma-to-prototype`* |
+| launch | acceptance results, launch plan and decision | `jira-uat-tester`, `jira-bug`, `launch-plan`*, `release-notes`, `prototype-to-video`* |
 | iteration | KPI actuals, feedback, learnings | `measurement-report` |
 
 Skills marked * belong to the separate `data`, `design` or `marketing`

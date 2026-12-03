@@ -4,6 +4,40 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.5.0] - 2026-12-03
+
+### Added
+- `jira-bug` skill: bugs titled by the observed symptom and condition (never
+  the fix), Environment / Reproduction / Observed / Expected and impact
+  template, parent epic, priority decided from impact, "discovered while
+  testing" link to the tested ticket.
+- `jira-story-points-review` skill: reviews the estimates of a sprint, epic,
+  person or list of tickets with a three-axis grid (what is known,
+  dependencies, effort), gives a verdict and suggested value per ticket,
+  totals per assignee and split proposals, then applies approved changes.
+- Shared `references/jira-conventions.md` in every Jira skill: ticket type
+  decision tree, `[CODE] Layer - Title` format, story type labels
+  (`SCOPE` / `BUILD` / `RUN`), epic type and phase labels, priority grid with
+  consistency rules, story points grid (1-2-3-5-8, 13 must be split), when to
+  fill each field, link rules. Edit it to apply your own team's rules.
+- `backlog.bugs` key in `product.yaml`.
+
+### Changed
+- `jira-user-story`: duplicate check first, functional and non-functional
+  stories, Context / Need / How / Given-When-Then / validation tests with
+  exact prompts / useful links template, one type label, justified priority,
+  story points from the grid, sub-task rules, interview questions to derive
+  stories from notes, conversion of existing tickets.
+- `jira-epic`: noun-phrase titles, Stake / Goal / Scope / Planned breakdown /
+  Done when template, mandatory initiative, assignee, priority, type and
+  phase labels; no points or dates on epics; mode to bring existing epics
+  into line.
+- `jira-batch`: initiatives and bugs in batches, deadline-based sprint
+  suggestions, new **compliance audit** and **priority review** modes.
+- `jira-uat-tester`: verdict rules (pass, fail, not testable, minor points),
+  structured Jira comment, follow-up bugs linked "discovered while testing".
+- `product-management` now has 23 skills (30 in total).
+
 ## [0.4.0] - 2026-12-01
 
 ### Added

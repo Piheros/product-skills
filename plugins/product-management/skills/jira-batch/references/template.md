@@ -1,15 +1,68 @@
-# Batch plan
+# Batch templates
 
-**Project:** ... **Mode:** create / update / audit · **Source list:** ...
+## Batch recap (create / update / convert)
 
-| # | Action | Key (if existing) | Type | Summary | Parent | Fields changed | Missing values | Depends on |
-|---|---|---|---|---|---|---|---|---|
-| 1 | Create | | Epic | | | | | |
-| 2 | Create | | Story | | #1 | | Story points? | 1 |
+```markdown
+## Summary - <N> tickets to create
 
-**Order of execution:** parents before children.
-**Approval:** the user approves this table before any write.
+**Project:** <KEY> · **Source:** <list, file, notes> · **Duplicate check:** <result>
 
-## Result (after execution)
-| # | Status | Key / link | Error |
-|---|---|---|---|
+### Initiatives (N)
+| Title | Summary |
+|---|---|
+
+### Epics (N)
+| Title | Parent initiative | Assignee | Priority | Type | Phase | Summary |
+|---|---|---|---|---|---|---|
+
+### Stories (N)
+| Title | Kind (F / NF) | Epic | As a | I want | Type label | Priority | SP | Assignee | Sprint | Tests |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+### Bugs (N)
+| Title (symptom) | Epic | Priority | Observed | Assignee | Sprint |
+|---|---|---|---|---|---|
+
+### Sub-tasks (N)
+| Title | Parent | Done when |
+|---|---|---|
+
+**Sprint candidates** (deadline ≤ sprint end + 1 week, end date confirmed: <date>)
+| Ticket | Deadline | Reason |
+|---|---|---|
+
+**Order of execution:** initiatives → epics → stories / bugs → sub-tasks → links → sprint.
+
+**Create these <N> tickets? (yes/no)**
+```
+
+## Result
+
+| Key | Type | Title | Parent | Sprint | Error |
+|---|---|---|---|---|---|
+
+## Compliance audit
+
+```markdown
+## Compliance audit - <N> tickets to fix
+
+| Key | Type | Status | Missing | Proposed fix |
+|---|---|---|---|---|
+
+**Apply these fixes? (yes / edit / no)**
+```
+
+After applying: `Key | Fixed | Still missing (reason)`.
+
+## Priority review
+
+```markdown
+## Priority review - <scope> - <N> tickets
+
+| Key | Title | Status | Sprint | Current | Suggested | Reason |
+|---|---|---|---|---|---|---|
+
+Unchanged: <n> tickets already consistent.
+
+**Apply? (all / pick keys / no)**
+```

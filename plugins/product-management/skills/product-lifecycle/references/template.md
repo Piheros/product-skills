@@ -61,11 +61,13 @@ metrics:       # kpi-definition, measurement-report (actuals)
   guardrails: []
 
 # Deliver
-backlog:       # jira-epic, jira-user-story, jira-batch, jira-uat-tester
+backlog:       # jira-epic, jira-user-story, jira-bug, jira-batch, jira-uat-tester
   epics:
     - {key: null, title: null, requirements: [R1]}
   stories:
     - {key: null, epic: null, requirements: [R1], status: todo, uat: null}
+  bugs:
+    - {key: null, epic: null, tested_story: null, status: todo}
 designs:       # figma-screen-builder
   - {screen: null, frame: null, journey_step: J1-1, status: draft}
 prototype:     # figma-to-prototype, prototype-to-design

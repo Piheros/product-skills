@@ -1,9 +1,24 @@
 # Batch quality checklist
 
-- [ ] Project metadata (types, hierarchy, required fields) discovered first.
-- [ ] Each row shows the exact change; existing data kept unless asked.
-- [ ] Missing required values asked, never invented.
-- [ ] No sprint or estimate derived from a deadline without a user rule.
-- [ ] The whole table approved before writing.
-- [ ] Parents created before children; links verified after.
-- [ ] Failures, skipped items and partial changes reported.
+## Before the recap
+- [ ] Project metadata (types, hierarchy, fields, priorities) read first.
+- [ ] Each item typed with the decision tree; tasks converted and flagged.
+- [ ] Duplicates searched; covered items become comments.
+- [ ] Every ticket has a parent and a chosen priority.
+- [ ] Stories: exactly one type label, at most 8 points, title `[CODE] Layer - Title`.
+- [ ] Epics: initiative, assignee, one type and one phase label, no points or dates.
+- [ ] Bugs: symptom title, parent epic, priority from impact.
+- [ ] Sub-tasks: no points.
+- [ ] Sprint end date confirmed by the user; sprint candidates proposed, not assigned.
+- [ ] Missing values asked in one message, never invented.
+
+## Execution
+- [ ] The whole recap approved before any write.
+- [ ] Parents created before children; links checked for direction.
+- [ ] Each ticket re-read; failures, skipped items and partial changes reported.
+
+## Audit and priority review
+- [ ] Only the user's tickets, or only the keys given.
+- [ ] Canceled tickets untouched; closed ones only if asked.
+- [ ] Proposed values marked `(proposed)` with evidence.
+- [ ] Priority review edits the priority only.

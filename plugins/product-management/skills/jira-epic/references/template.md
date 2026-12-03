@@ -1,23 +1,37 @@
 # Epic template
 
-**Title:** <outcome-oriented name>
+**Title:** `[CODE] <workstream name>` (noun phrase, no verb, 2-5 words), or
+`[CODE] Layer - <name>` if the epic covers a single layer.
 
-## Problem
-Who has it, evidence, link to PRD / discovery.
+```markdown
+## Stake
+[Why this workstream, what value for the users or the team, evidence]
 
-## Outcome
-What changes for users when this epic is done. KPI and target.
+## Goal
+[The end state, in one sentence. KPI and target if known]
 
 ## Scope
-In scope (list of capabilities or stories) · Out of scope
+**In:** [features, components, domains]
+**Out:** [what is explicitly excluded, with links to the tickets that cover it]
 
-## Acceptance criteria (epic level)
-- [ ] Measurable, demoable criteria for "done".
+## Planned breakdown
+- [The first 3 to 6 user stories considered, created afterwards under this epic]
 
-## Dependencies and risks
-## Links
-PRD, designs, journeys, dashboard.
+## Done when
+- [ ] [verifiable criterion]
+- [ ] [verifiable criterion]
 
-## Fields (discover in the target project)
-Issue type, parent / initiative, labels, components, target dates. Ask for
-unknown required values.
+Product: J1, UC1 · KPIs: K1 · Designs: [link]
+```
+
+## Jira fields (all mandatory at creation)
+
+| Field | Rule |
+|---|---|
+| Parent | The initiative (= the product or project) |
+| Assignee | One person |
+| Priority | From the grid, never Low by default, not below its highest open story |
+| Type label | Exactly one of `FUNCTIONAL`, `PROCESS`, `TECHNICAL`, `DATA` |
+| Phase label | Exactly one of `ASSESSMENT`, `SCOPING`, `PROTOTYPE`, `BUILD`, `SCALE`, `RUN` |
+| Story points | None (estimate the stories) |
+| Dates | None |

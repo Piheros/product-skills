@@ -10,7 +10,7 @@ TOP_KEYS = set(re.findall(r"^([a-z_]+):", TEMPLATE, flags=re.M))
 
 class SkillStructureTest(unittest.TestCase):
     def test_skill_count(self):
-        self.assertEqual(len(SKILLS), 28)
+        self.assertEqual(len(SKILLS), 30)
 
     def test_front_matter_name_matches_folder(self):
         for path in SKILLS:

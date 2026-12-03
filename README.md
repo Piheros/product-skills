@@ -4,10 +4,10 @@
 
 # Product Skills for Claude
 
-**28 open-source Claude skills that run the product lifecycle with you: from user interviews to PRDs, Jira stories, Figma prototypes and launch plans.**
+**30 open-source Claude skills that run the product lifecycle with you: from user interviews to PRDs, Jira stories, Figma prototypes and launch plans.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-28-8ea4f5.svg)](#the-28-skills)
+[![Skills](https://img.shields.io/badge/skills-30-8ea4f5.svg)](#the-30-skills)
 [![Latest release](https://img.shields.io/github/v/release/Piheros/product-skills)](https://github.com/Piheros/product-skills/releases/latest)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](#install)
 [![Tests](https://github.com/Piheros/product-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/Piheros/product-skills/actions/workflows/tests.yml)
@@ -32,7 +32,7 @@
 - **Take what you need**: install everything as a Claude Code plugin, or
   copy one folder. Works in Claude Code, claude.ai and the Claude desktop app.
 
-## The 28 skills
+## The 30 skills
 
 | Phase | Skill | What it does |
 |---|---|---|
@@ -50,9 +50,11 @@
 | | [`okr`](plugins/product-management/skills/okr) | Draft, review or score OKRs |
 | | [`scoping-deck`](plugins/product-management/skills/scoping-deck) | Scoping presentation (PPTX) |
 | | [`presentation-slides`](plugins/product-management/skills/presentation-slides) | Any presentation (PPTX) |
-| **Deliver** | [`jira-epic`](plugins/product-management/skills/jira-epic) | Outcome-oriented epics |
-| | [`jira-user-story`](plugins/product-management/skills/jira-user-story) | INVEST stories with Gherkin criteria and test data |
-| | [`jira-batch`](plugins/product-management/skills/jira-batch) | Create, update or audit many issues after one approval |
+| **Deliver** | [`jira-epic`](plugins/product-management/skills/jira-epic) | Epics with initiative, type and phase labels |
+| | [`jira-user-story`](plugins/product-management/skills/jira-user-story) | Stories with Given/When/Then criteria and exact validation tests |
+| | [`jira-bug`](plugins/product-management/skills/jira-bug) | Bugs titled by symptom, with reproduction and impact |
+| | [`jira-story-points-review`](plugins/product-management/skills/jira-story-points-review) | Challenge a sprint's estimates with a three-axis grid |
+| | [`jira-batch`](plugins/product-management/skills/jira-batch) | Bulk create, compliance audit and priority review |
 | | [`product-docs`](plugins/product-management/skills/product-docs) | Product documentation in Confluence |
 | | [`figma-screen-builder`](plugins/design/skills/figma-screen-builder) | Create or audit Figma screens |
 | | [`figma-to-prototype`](plugins/design/skills/figma-to-prototype) | Interactive coded prototype from Figma frames |
@@ -65,7 +67,7 @@
 | | [`kpi-definition`](plugins/data/skills/kpi-definition) | North star, KPIs and guardrails with exact formulas |
 | | [`measurement-report`](plugins/product-management/skills/measurement-report) | KPI actuals vs targets and next iteration |
 
-Skills are grouped in four plugins: `product-management` (21), `design` (5),
+Skills are grouped in four plugins: `product-management` (23), `design` (5),
 `data` (1) and `marketing` (1).
 
 ## See it in action
@@ -155,7 +157,7 @@ Fork the repo and edit these files to apply your own team's standards.
 
 ## How the skills work together
 
-All 28 skills share one file in your project, `product/product.yaml`. Each
+All 30 skills share one file in your project, `product/product.yaml`. Each
 skill reads what earlier skills produced, writes its deliverable under
 `product/`, and records stable IDs (`I` insights, `PP` pain points, `P`
 personas, `J` journeys, `UC` use cases, `R` requirements, `K` KPIs, `UX`
@@ -163,7 +165,7 @@ findings, Jira keys) so the next skill picks them up without asking again.
 A Jira story links back to its requirement, the requirement to its journey,
 the journey to its persona and KPI.
 
-<img src="assets/workflow.png" alt="The 28 skills chained through product.yaml across four phases and four plugins" width="100%">
+<img src="assets/workflow.png" alt="The skills chained through product.yaml across four phases and four plugins" width="100%">
 
 <details>
 <summary>Detailed dependency graph</summary>
@@ -189,7 +191,9 @@ flowchart LR
     EP[jira-epic / jira-batch]:::pm --> US[jira-user-story]:::pm
     FS[figma-screen-builder]:::des --> FP[figma-to-prototype]:::des --> PD[prototype-to-design]:::des
     FP --> UX[ux-heuristic-review]:::des
+    US --> SP[jira-story-points-review]:::pm
     US --> UAT[jira-uat-tester]:::pm
+    UAT --> BUG[jira-bug]:::pm
     FP --> UAT
     DOC[product-docs]:::pm
   end
@@ -233,7 +237,7 @@ confirmation, never invented.
 ## Requirements
 
 Skills are instructions, not applications: what they can do depends on the
-tools available to Claude. **14 of the 28 skills need nothing beyond Claude**, and 2 more only need web search.
+tools available to Claude. **14 of the 30 skills need nothing beyond Claude**, and 2 more only need web search.
 The others need the connectors below.
 
 | Needs | Skills |
@@ -241,7 +245,7 @@ The others need the connectors below.
 | Nothing (works in any Claude) | `product-lifecycle`, `user-interviews`, `personas`, `user-journeys`, `process-mapping`, `brd`, `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi-definition`, `launch-plan`, `measurement-report`, `release-notes`¹ |
 | Web search | `competitive-analysis`, `feature-benchmark` |
 | Python 3.10+ and `python-pptx` | `scoping-deck`, `presentation-slides` |
-| Atlassian connector (Jira) | `jira-epic`, `jira-user-story`, `jira-batch` |
+| Atlassian connector (Jira) | `jira-epic`, `jira-user-story`, `jira-bug`, `jira-story-points-review`, `jira-batch` |
 | Atlassian connector (Confluence) | `product-docs` |
 | Atlassian connector + browser automation | `jira-uat-tester` |
 | Figma connector | `figma-screen-builder` |

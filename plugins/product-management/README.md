@@ -1,10 +1,10 @@
 # product-management
 
-Twenty-one Claude skills for product managers covering the product
+Twenty-three Claude skills for product managers covering the product
 development lifecycle: discovery (user interviews, process mapping, personas,
 journeys, competitive analysis, feature benchmarks), definition (BRDs, PRDs,
 prioritization, roadmaps, OKRs, scoping decks, documentation), delivery (Jira
-epics, stories, batches and acceptance testing), launch (release notes) and
+epics, stories, bugs, estimate reviews, batches and acceptance testing), launch (release notes) and
 iteration (measurement reports). Start with `product-lifecycle`, which keeps a
 shared `product/product.yaml` in your project. Figma, prototype and video
 skills live in the `design` plugin.

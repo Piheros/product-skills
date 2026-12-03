@@ -1,53 +1,53 @@
 # User story template
 
-**Title:** <verb> <object> <context> (max ~70 characters, user-facing words)
+**Title:** `[CODE] Layer - <action as the user sees it>` (functional) or
+`[CODE] Layer - <infinitive verb> <object> <scope>` (non-functional).
+See `jira-conventions.md`.
 
-## Story
-
-As a **<persona>**,
-I want **<capability>**,
-so that **<outcome / benefit>**.
-
+```markdown
 ## Context
+[Where the need comes from, who asked for it (email, chat, service desk,
+refinement…), which epic / workstream it belongs to]
 
-Why this matters, link to the PRD requirement (`R1`), journey (`J1`),
-designs and epic. One short paragraph.
+## Need
+As a [role: a person, or a system / operator for a non-functional story],
+I want [action] so that [benefit].
+
+## How (optional)
+[Technical spec once the scoping is done: flow, service to call, data,
+constraints. What the story deliberately does not cover. Omit otherwise]
 
 ## Acceptance criteria
+- [ ] Given [situation], when [action], then [observable result]
+- [ ] Given [situation], when [action], then [observable result]
 
-Write each criterion as an observable rule or a Gherkin scenario.
+## Validation tests (after dev)
+- [ ] **Test 1 - [what is checked]**
+  - Where: [screen / environment, e.g. test site URL]
+  - Prompt or steps: `[exact text to type, or exact steps]`
+  - Expected: [observable result that proves the criterion]
+- [ ] **Test 2 - [edge or error case]**
+  - Prompt or steps: `[...]`
+  - Expected: [observable result]
 
-```gherkin
-Scenario: <happy path>
-  Given <starting state>
-  When <user action>
-  Then <observable result>
-
-Scenario: <edge or error case>
-  Given ...
-  When ...
-  Then ...
+## Useful links
+- [Mockup, business rules, spec, original conversation, related tickets as
+  clickable links]
 ```
 
-## Validation scenarios
+## Jira fields (not in the description)
 
-| # | Steps | Test data | Expected result |
-|---|---|---|---|
-| 1 | | | |
+| Field | Rule |
+|---|---|
+| Parent | Epic (mandatory) |
+| Type label | Exactly one of `SCOPE`, `BUILD`, `RUN` |
+| Priority | From the grid, justified, never Low by default |
+| Story points | 1, 2, 3, 5 or 8 from the grid, or `to set in sprint planning` |
+| Assignee | The person doing ~80 %, or `to set in sprint planning` |
+| Sprint | Active, next or backlog |
+| Component | The team doing the work (existing values only) |
 
-For AI behavior, add concrete prompts or inputs and the expected or
-forbidden outputs.
+## Sub-task
 
-## Out of scope
-
-What this story does not cover (and which story does).
-
-## Notes for the team
-
-Analytics events, feature flag, accessibility notes, dependencies, open
-questions.
-
-## Fields (discover in the target project)
-
-Issue type, parent epic, priority, labels, components, story points, sprint,
-assignee. Leave unknown values empty and ask.
+Title `[CODE] Layer - <verb> <step>`, parent = story or bug, no story
+points, description = what to do + "Done when: <verifiable state>".

@@ -145,6 +145,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Jira delivery (step 3 of 6). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **If stories must be split or clarified:** `jira-user-story`.
+- **Default, once the stories are developed:** `jira-uat-tester`.
+
 ## References
 
 - `references/jira-conventions.md`: story points grid and team rules (shared by all Jira skills)

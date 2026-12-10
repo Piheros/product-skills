@@ -75,6 +75,15 @@ user's project (see `product-lifecycle`).
 - **Updates in `product.yaml`:** `stage`, `cycle`, `gates`, `decisions` (after confirmation); and adds its output under `artifacts.product-lifecycle`.
 - **Feeds:** the skill suggested for the first open gate.
 
+## Next step
+
+**Workflow:** every workflow (entry and loop). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default:** `using-product-skills` to pick the workflow that closes the first open gate.
 
 ## References
 

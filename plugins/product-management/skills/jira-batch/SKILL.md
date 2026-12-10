@@ -226,6 +226,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Jira delivery (replaces steps 1-2 for many tickets). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default:** `jira-story-points-review` to challenge the estimates of the batch.
+- **Once the batch is developed:** `jira-uat-tester`.
+
 ## References
 
 - `references/jira-conventions.md`: hierarchy, type decision tree, title format, labels, priority and story points grids, links (shared by all Jira skills)

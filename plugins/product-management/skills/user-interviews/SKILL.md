@@ -53,6 +53,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Discovery (step 1 of 4). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default:** `process-mapping` to map the current process and its pain points from the insights.
+- **If the process is already known:** `personas` to group the interviewees into personas.
+
 ## References
 
 - `references/discussion-guide-template.md`: structure of the output

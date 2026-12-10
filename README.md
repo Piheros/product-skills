@@ -23,6 +23,10 @@
 - **Covers the whole lifecycle**, not one task: discovery, definition,
   delivery and measurement, with a shared `product/product.yaml` so each
   skill builds on the previous one.
+- **Chained into workflows**: an entry skill picks the right skill for your
+  request, and every skill ends by suggesting the next one (for example
+  story → estimate review → acceptance test → bug → docs). You approve
+  each step.
 - **Opinionated quality, not just prompts**: every skill ships a template, a
   quality checklist, a worked example and the frameworks it relies on
   (INVEST, Gherkin, RICE, Nielsen's heuristics, HEART, BABOK...).
@@ -34,9 +38,14 @@
 
 ## The 30 skills
 
+**Start here:** you don't need to remember the names. With the plugin
+installed, [`using-product-skills`](plugins/product-management/skills/using-product-skills)
+is loaded when a session starts and routes each product request to the right
+skill. Just describe what you need.
+
 | Phase | Skill | What it does |
 |---|---|---|
-| **Discover** | [`product-lifecycle`](plugins/product-management/skills/product-lifecycle) | Product context, stage gates and next step (start here) |
+| **Discover** | [`product-lifecycle`](plugins/product-management/skills/product-lifecycle) | Product context, stage gates and status |
 | | [`user-interviews`](plugins/product-management/skills/user-interviews) | Interview guide and evidence-based synthesis |
 | | [`personas`](plugins/product-management/skills/personas) | Personas grouped by mission, facts vs hypotheses |
 | | [`user-journeys`](plugins/product-management/skills/user-journeys) | Target journeys, AI moments, human checks, success events |
@@ -67,8 +76,9 @@
 | | [`kpi-definition`](plugins/data/skills/kpi-definition) | North star, KPIs and guardrails with exact formulas |
 | | [`measurement-report`](plugins/product-management/skills/measurement-report) | KPI actuals vs targets and next iteration |
 
-Skills are grouped in four plugins: `product-management` (23), `design` (5),
-`data` (1) and `marketing` (1).
+Skills are grouped in four plugins: `product-management` (23, plus the
+`using-product-skills` entry skill), `design` (5), `data` (1) and
+`marketing` (1).
 
 ## See it in action
 
@@ -156,6 +166,33 @@ Every skill ships a `references/` folder with the standards it applies:
 Fork the repo and edit these files to apply your own team's standards.
 
 ## How the skills work together
+
+### Workflows
+
+Skills chain in six workflows. Every skill ends with a **Next step**
+section: when you approve its output, Claude suggests the next skill in one
+line, reusing what was just produced, and starts it only if you agree.
+
+| Workflow | Chain |
+|---|---|
+| Discovery | `user-interviews` → `process-mapping` → `personas` → `user-journeys` |
+| Market research | `competitive-analysis` → `feature-benchmark` → `prd` |
+| Definition | `brd` → `prd` → `rice-prioritization` → `roadmap` → `okr` → `kpi-definition` |
+| Design and prototype | `figma-screen-builder` → `figma-to-prototype` → `ux-heuristic-review` → `prototype-to-design` → `prototype-to-video` |
+| Jira delivery | `jira-epic` → `jira-user-story` → `jira-story-points-review` → `jira-uat-tester` → `jira-bug` (if a test fails) → `product-docs` |
+| Launch and measure | `launch-plan` → `release-notes` → `measurement-report` → `product-lifecycle` |
+
+Ask for a goal ("from this PRD to a sprint-ready backlog") and Claude
+proposes the steps before running the first one. Details and handoffs:
+[workflows.md](plugins/product-management/skills/using-product-skills/references/workflows.md).
+
+The entry skill is loaded by a `SessionStart` hook in the
+`product-management` plugin, an idea borrowed from
+[Superpowers](https://github.com/obra/superpowers). If you copy skills one
+by one instead, copy `using-product-skills` too: its description makes
+Claude load it for product requests.
+
+### Shared product context
 
 All 30 skills share one file in your project, `product/product.yaml`. Each
 skill reads what earlier skills produced, writes its deliverable under
@@ -271,6 +308,7 @@ requests from GitHub when those connectors are available.
 plugins/
   product-management/               # one plugin per function
     .claude-plugin/plugin.json
+    hooks/                          # SessionStart hook loading the entry skill
     skills/<skill-name>/SKILL.md    # each skill is self-contained
       references/                   # template, checklist, example, sources
   design/

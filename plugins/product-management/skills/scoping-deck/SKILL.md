@@ -34,6 +34,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Definition (side output). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default, once the scope is approved:** `jira-epic` to open the epics.
+- **To publish the scope:** `product-docs`.
+
 ## References
 
 - `references/deck-format.md`: JSON format for the slide generator

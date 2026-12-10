@@ -46,6 +46,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Launch and measure (step 1 of 4). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default:** `release-notes` (`product-management` plugin) to write the user-facing notes.
+- **To present the plan:** `presentation-slides`.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

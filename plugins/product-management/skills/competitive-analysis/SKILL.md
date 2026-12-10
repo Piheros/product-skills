@@ -42,6 +42,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Market research (step 1 of 3). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default:** `feature-benchmark` to see how competitors implement one feature.
+- **If the positioning is enough:** `prd` to write the requirements.
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

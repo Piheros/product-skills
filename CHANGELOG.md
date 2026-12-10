@@ -4,6 +4,29 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.6.0] - 2026-12-10
+
+### Added
+- `using-product-skills` entry skill: checks every product request against a
+  routing table before answering, announces the skill it uses, proposes a
+  workflow when the goal spans several skills, and asks one question when two
+  skills fit. Non-product requests are left alone.
+- Six named workflows in `using-product-skills/references/workflows.md`:
+  Discovery, Market research, Definition, Design and prototype, Jira delivery
+  (`jira-epic` → `jira-user-story` → `jira-story-points-review` →
+  `jira-uat-tester` → `jira-bug` → `product-docs`) and Launch and measure.
+- `SessionStart` hook in the `product-management` plugin: loads the entry
+  skill at the start of each session (startup, clear, compact), so routing
+  works without naming a skill. Bash builtins only, no network.
+- Tests for the hook output, the routing table and every handoff.
+
+### Changed
+- Every skill now ends with a **Next step** section: its place in a workflow,
+  the default next skill and the conditional ones. The next skill is
+  suggested in one line and starts only after the user agrees.
+- `product-management` now has 24 skills: the 30 product skills plus the
+  entry skill.
+
 ## [0.5.0] - 2026-12-03
 
 ### Added

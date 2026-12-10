@@ -15,7 +15,13 @@ Issues and pull requests are welcome.
    product), and point to them from `SKILL.md`.
 4. Never include company names, client names, people, private URLs, internal
    IDs or proprietary assets.
-5. Add the skill to the table in `README.md`.
+5. End `SKILL.md` with a `## Next step` section (before `## References`):
+   the workflow it belongs to, the default next skill and the conditional
+   ones. See any existing skill for the format.
+6. Add the skill to the routing table in
+   `plugins/product-management/skills/using-product-skills/SKILL.md`, and to
+   `references/workflows.md` there if it is a step of a workflow.
+7. Add the skill to the table in `README.md`.
 
 ## Add a new function (engineering, sales, support...)
 

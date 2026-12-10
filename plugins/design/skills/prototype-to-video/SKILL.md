@@ -34,6 +34,17 @@ delete other entries, show the change before writing, and validate the YAML.
 If it does not exist, work standalone and offer to create it with
 `product-lifecycle` at the end.
 
+## Next step
+
+**Workflow:** Design and prototype (step 5 of 5). All workflows: `using-product-skills`.
+
+When the deliverable is approved, suggest the next skill in one line,
+with the IDs, keys or files it will reuse, and start it only after the
+user agrees. If it is not installed, name it and its plugin, then stop.
+
+- **Default:** `launch-plan` (`marketing` plugin) to use the video in the launch.
+- **To embed the demo in a deck:** `presentation-slides` (`product-management` plugin).
+
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail

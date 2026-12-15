@@ -28,6 +28,16 @@ Write `product/definition/kpis.md` in the user's project. If
 `product/product.yaml` exists, update only the `metrics` entries after
 confirmation, preserving existing IDs.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- A formula without numerator, denominator, population or time window.
+- Invented baselines or targets. Mark them as to be confirmed.
+- A vanity metric as north star, or no guardrail metric.
+- Too many KPIs, overlapping each other.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

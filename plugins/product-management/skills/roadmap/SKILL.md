@@ -25,6 +25,16 @@ and confidential items unless the user approves.
 Write `product/definition/roadmap.md` in the user's project, with an optional
 Mermaid timeline. Offer to turn it into slides with `presentation-slides`.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- A feature list instead of outcomes.
+- Dates or commitments the user did not give, especially in Next and Later.
+- Planned work above the team's capacity.
+- Internal estimates or confidential items left in an external version.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

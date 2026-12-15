@@ -31,6 +31,16 @@ Never invent baselines or actuals. Write `product/definition/okrs-<period>.md`
 in the user's project. Link key results to KPI IDs in `product/product.yaml`
 when present, and suggest `kpi-definition` for unclear metrics.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Key results that are tasks or outputs ("launch X") instead of measurable outcomes.
+- Missing data scored as zero instead of unknown.
+- Invented baselines or actuals.
+- Too many objectives or key results to focus on.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

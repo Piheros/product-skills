@@ -4,6 +4,35 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.7.0] - 2026-12-15
+
+Review against community skill-writing practices (description as a trigger,
+Gotchas section, setup stored once, lighter always-on context).
+
+### Added
+- **Gotchas** section in every skill: the places where Claude tends to go
+  wrong with it, to check before presenting a result and to extend with real
+  usage. In the Jira skills it replaces the former **Errors** section, which
+  it now includes ("When a Jira call fails").
+- **Team setup** for the six Jira skills: on first use they ask once for the
+  team's conventions (product codes, title format, labels, estimation scale,
+  ticket language), proposing the defaults of `jira-conventions.md`, and save
+  them in `jira-team.json`, in `${CLAUDE_PLUGIN_DATA}` (kept across plugin
+  updates) or in `product/` in the user's project (wins when both exist).
+  Schema and first-use flow in the new shared `references/team-config.md`.
+- Tests: every skill has Gotchas and a description with a "Use when/to/for"
+  trigger under 400 characters; the Jira skills share identical conventions
+  and setup files; the hook stays under 4 KB.
+
+### Changed
+- Descriptions rewritten as triggers: 12 skills that only said what they do
+  now say when to use them; the six Jira descriptions are shorter, with the
+  rules left in the body.
+- The `SessionStart` hook now loads only the rule and routing table of
+  `using-product-skills` (about 3 KB instead of the whole skill). Workflows
+  and handoffs load with the skill when needed.
+- CONTRIBUTING: descriptions written as triggers, Gotchas section required.
+
 ## [0.6.0] - 2026-12-10
 
 ### Added

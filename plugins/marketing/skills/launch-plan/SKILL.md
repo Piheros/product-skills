@@ -30,6 +30,16 @@ Write `launch-plan.md` in the user's project (or `product/launch/` if a
 `presentation-slides` for a launch deck. Publish or send nothing without
 explicit approval.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Invented customer quotes, figures or dates. Mark them as to be provided.
+- Assets or channels without an owner and a due date.
+- No rollback plan or go / no-go criteria in the readiness checklist.
+- Publishing or sending anything before explicit approval.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

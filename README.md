@@ -186,8 +186,9 @@ Ask for a goal ("from this PRD to a sprint-ready backlog") and Claude
 proposes the steps before running the first one. Details and handoffs:
 [workflows.md](plugins/product-management/skills/using-product-skills/references/workflows.md).
 
-The entry skill is loaded by a `SessionStart` hook in the
-`product-management` plugin, an idea borrowed from
+The routing part of the entry skill (its rule and routing table, about
+3 KB) is loaded by a `SessionStart` hook in the `product-management` plugin;
+the workflows load only when needed. The idea is borrowed from
 [Superpowers](https://github.com/obra/superpowers). If you copy skills one
 by one instead, copy `using-product-skills` too: its description makes
 Claude load it for product requests.
@@ -298,6 +299,11 @@ requests from GitHub when those connectors are available.
   from the skill folder.
 - No design library, font, logo or template is bundled. Bring your own assets
   and make sure you have the rights to use them.
+- The Jira skills ask once for your team's conventions (product codes,
+  labels, estimation scale), proposing the defaults of
+  `references/jira-conventions.md`, and save them in `jira-team.json`: in the
+  plugin's data folder, or in `product/` in your project to share it with the
+  team. See `references/team-config.md` in any Jira skill.
 - Any write to an external tool (Jira, Confluence, Figma, deployment) asks for
   explicit confirmation first. Never paste credentials into a chat.
 
@@ -308,7 +314,7 @@ requests from GitHub when those connectors are available.
 plugins/
   product-management/               # one plugin per function
     .claude-plugin/plugin.json
-    hooks/                          # SessionStart hook loading the entry skill
+    hooks/                          # SessionStart hook loading the entry skill's routing
     skills/<skill-name>/SKILL.md    # each skill is self-contained
       references/                   # template, checklist, example, sources
   design/

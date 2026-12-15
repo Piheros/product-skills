@@ -1,6 +1,6 @@
 ---
 name: jira-batch
-description: Create, update, convert or reorganize many Jira tickets at once (initiatives, epics, stories, bugs, sub-tasks) after one approval, with deadline-based sprint suggestions. Also audits open tickets against the team rules (parent, priority, type and phase labels, story points, assignee, sprint leftovers, blocked links) and reviews priority consistency. Use for bulk creation from a list or file, to audit or clean up Jira tickets, or to review the priorities of an epic, sprint or list of tickets.
+description: Create, update, convert or reorganize many Jira tickets at once after one approval, audit open tickets against the team's conventions, or review priority consistency. Use for bulk creation from a list or file, to audit or clean up Jira tickets, or to review the priorities of an epic, sprint or list of tickets.
 ---
 
 # Jira batch
@@ -12,6 +12,15 @@ convert), **compliance audit** and **priority review**.
 
 **Hard gate:** never create or edit tickets before showing a recap and
 getting an explicit "yes".
+
+## Team setup
+
+Before the first Jira call, load the team's setup from
+`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
+user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If neither file
+exists, run the first-use setup described there (one message, defaults
+proposed), then continue the request.
 
 ## Principles
 
@@ -192,7 +201,16 @@ Read the file (Python `csv`, or `openpyxl` for .xlsx), map the columns
 (type, title, description, parent, priority, deadline), then follow batch
 mode.
 
-## Errors
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Touching tickets outside the agreed scope, including other people's tickets.
+- Assigning a sprint, changing a status or canceling without the user's explicit decision.
+- Comments on sprint names: only sprint membership matters.
+
+When a Jira call fails:
 
 - Project not found → list available projects, propose the closest.
 - Issue type missing → look for localized names; otherwise report it.
@@ -240,6 +258,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 ## References
 
 - `references/jira-conventions.md`: hierarchy, type decision tree, title format, labels, priority and story points grids, links (shared by all Jira skills)
+- `references/team-config.md`: where the team's setup is stored, first-use questions and JSON schema (shared by all Jira skills)
 - `references/template.md`: structure of the batch recap and audit table
 - `references/example.md`: worked batch plan and audit on a fictional product
 - `references/quality-checklist.md`: criteria to check before presenting the recap

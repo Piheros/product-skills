@@ -1,6 +1,6 @@
 ---
 name: scoping-deck
-description: Create a neutral product scoping presentation from a brief, discovery notes and evidence.
+description: Create a product scoping presentation (PPTX) from a brief, discovery notes and evidence. Use when asked for a scoping, framing or kickoff deck that presents a product's problem, MVP scope, KPIs and roadmap to stakeholders.
 ---
 
 # Scoping deck
@@ -17,6 +17,15 @@ this skill's `scripts/build_deck.py` and report its path, assumptions and
 unresolved facts. The neutral generator supports basic layouts, not a branded
 template; do not promise a specific visual identity. Review the rendered
 result when a presentation viewer is available.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Promising a branded or specific visual identity: the bundled generator is neutral.
+- Business facts invented to fill a slide. Mark them as missing evidence.
+- Reporting the deck as done before `scripts/build_deck.py` ran without error and the result was reviewed.
 
 ## Product context
 

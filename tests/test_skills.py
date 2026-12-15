@@ -38,6 +38,28 @@ class SkillStructureTest(unittest.TestCase):
             for key in re.findall(r"`([a-z_]+)(?:[.\[`])", line):
                 self.assertIn(key, TOP_KEYS, f"{path.parent.name}: unknown key {key}")
 
+    def test_every_skill_has_gotchas(self):
+        for path in SKILLS:
+            text = path.read_text()
+            section = re.search(r"## Gotchas\n(.+?)\n## ", text, flags=re.S)
+            self.assertIsNotNone(section, f"{path.parent.name}: missing Gotchas")
+            self.assertRegex(section.group(1), r"(?m)^- ", path.parent.name)
+
+    def test_description_says_when_to_use(self):
+        for path in SKILLS:
+            desc = re.search(r"^description: (.+)$", path.read_text(), flags=re.M).group(1)
+            self.assertRegex(desc, r"\bUse (when|to|for|at|after)\b", path.parent.name)
+            self.assertLessEqual(len(desc), 400, f"{path.parent.name}: description too long")
+
+    def test_jira_skills_share_conventions_and_setup(self):
+        jira = sorted(p.parent for p in SKILLS if p.parent.name.startswith("jira-"))
+        for ref in ("jira-conventions.md", "team-config.md"):
+            first = (jira[0] / "references" / ref).read_text()
+            for skill in jira:
+                self.assertEqual((skill / "references" / ref).read_text(), first, f"{skill.name}: {ref} differs")
+        for skill in jira:
+            self.assertIn("## Team setup", (skill / "SKILL.md").read_text(), skill.name)
+
     def test_every_skill_has_a_next_step(self):
         for path in SKILLS:
             if path.parent.name == ENTRY:
@@ -76,7 +98,10 @@ class EntrySkillTest(unittest.TestCase):
             capture_output=True, text=True, check=True,
         ).stdout
         context = json.loads(out)["hookSpecificOutput"]["additionalContext"]
-        self.assertIn("name: using-product-skills", context)
+        self.assertIn("## Route the request", context)
+        self.assertIn("`jira-user-story`", context)
+        self.assertNotIn("## Workflows", context)
+        self.assertLess(len(context), 4000)
 
 
 if __name__ == "__main__":

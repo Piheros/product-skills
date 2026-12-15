@@ -6,7 +6,8 @@ ships in each of these skills so every folder stays self-contained.
 
 **Adapt before use.** These are opinionated defaults. If the team already has
 its own rules (labels, title format, priority names, estimation scale), follow
-them and edit this file. Always read the values that really exist in the
+them: the Jira skills save them once in `jira-team.json` (see
+`team-config.md`) and those values override this file. Always read the values that really exist in the
 target Jira site (issue types, priorities, labels, components, custom field
 IDs) before proposing one, and never create a value that requires project
 admin rights.

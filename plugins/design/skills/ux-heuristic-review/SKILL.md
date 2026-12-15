@@ -34,6 +34,16 @@ problems from hypotheses that need user testing. Summarize the top issues and
 quick wins. Write `ux-review.md` in the user's project (or
 `product/design/ux-review.md` if a `product/` folder exists).
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Reviewing from assumptions instead of the real screens.
+- Mixing observed problems with hypotheses that need user testing.
+- Claiming WCAG compliance from the basic accessibility checks.
+- Asking for credentials, or changing anything in the product.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

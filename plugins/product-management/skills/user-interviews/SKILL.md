@@ -37,6 +37,16 @@ user's project. If `product/product.yaml` exists, suggest updates to
 `pain_points` or `personas` and apply them only after confirmation. Suggest
 `personas` or `process-mapping` as next steps.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Leading, hypothetical or yes-or-no questions ("Would you use...?"), or pitching the solution in the guide.
+- Quotes or participants that are not in the notes. Every quote comes from the source material.
+- Turning one participant's strong opinion into a theme. Give the evidence count and the contradicting evidence.
+- Personal data left in notes or synthesis.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

@@ -1,6 +1,6 @@
 ---
 name: figma-to-prototype
-description: Build, synchronize or test an interactive prototype from user-provided Figma screens, with optional deployment.
+description: Build, synchronize or test an interactive coded prototype from user-provided Figma screens, with optional deployment. Use when asked to turn Figma frames into a clickable or coded prototype, or to update a prototype after Figma changes.
 ---
 
 # Figma to prototype
@@ -26,6 +26,16 @@ Deploy only on explicit approval after showing destination and cost-impacting
 resources. Never request tokens in chat or commit them. A client-side
 password is not access control; use hosting authentication for private data.
 Report local paths, tested routes, mocks, failures and any deployment URL.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Business behavior that the frames and the user did not specify.
+- Claiming pixel fidelity without a screenshot comparison.
+- Tokens asked for in chat or committed; a client-side password used as access control.
+- Deploying before explicit approval of the destination and cost.
 
 ## Product context
 

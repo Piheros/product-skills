@@ -23,6 +23,16 @@ Never claim performance figures or impacts that are not supplied. Save the
 draft in the user's project and show it before any publishing; publish only
 after explicit approval.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Changes that are not actually shipped.
+- Ticket wording and internal names instead of what the user can now do.
+- Performance figures or impacts that were not supplied.
+- Publishing before explicit approval.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

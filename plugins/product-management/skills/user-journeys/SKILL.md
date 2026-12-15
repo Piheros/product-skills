@@ -1,6 +1,6 @@
 ---
 name: user-journeys
-description: Define target user journeys with AI moments, human checks, exceptions and measurable success events.
+description: Define target user journeys with AI moments, human checks, exceptions and measurable success events. Use when asked for user journeys, user flows, to-be scenarios or an end-to-end experience for a persona.
 ---
 
 # Target journeys
@@ -14,6 +14,15 @@ KPI when possible; flag missing definitions rather than inventing them.
 Write `product/design/journeys.md` with stable `J` IDs. If product context
 exists, update only relevant `journeys` entries, preserving existing IDs.
 Report assumptions, unresolved edge cases and inputs for screens and stories.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Describing only the happy path. Every journey needs failure paths, and a human check wherever the AI acts.
+- A success event that cannot be measured, or a KPI invented to measure it. Link an existing KPI or flag the gap.
+- Steps or personas that no evidence supports.
 
 ## Product context
 

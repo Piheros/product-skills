@@ -1,6 +1,6 @@
 ---
 name: jira-story-points-review
-description: Review the story points of Jira tickets against a three-axis estimation grid (what is known, dependencies, effort; take the higher column when several fit) and the team rules (1, 2, 3, 5, 8 only; 8 is the cap; 13 must be split; no points on epics, sub-tasks or reviews). Gives a verdict and suggested value per ticket, totals per sprint and assignee, split proposals, then applies approved changes. Use to review, challenge or calibrate the estimates of a sprint, epic, backlog, person or list of tickets.
+description: Review Jira story points against the team's estimation grid and give a verdict, a suggested value and split proposals per ticket; changes only after approval. Use to review, challenge or calibrate the estimates of a sprint, epic, backlog, person or list of tickets.
 ---
 
 # Jira story points review
@@ -11,6 +11,15 @@ they follow the estimation grid and the rules in
 
 **Hard gate:** read-only by default. Never edit a ticket (points, split,
 comment) before showing the report and getting an explicit "yes".
+
+## Team setup
+
+Before the first Jira call, load the team's setup from
+`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
+user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If neither file
+exists, run the first-use setup described there (one message, defaults
+proposed), then continue the request.
 
 ## Principles
 
@@ -122,7 +131,17 @@ person well above usual velocity (if the user gives it), many 8s, many
   proposed sibling stories (titles, points, criteria taken from the original).
 - Re-read each edited ticket and show `Key | Before | After | Status`.
 
-## Errors
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Converting points into days.
+- Points on epics, sub-tasks or reviews.
+- Accepting 13 instead of a split, or splitting one story's points 80/20 between two people.
+- Editing a ticket before the report is approved.
+
+When a Jira call fails:
 
 - Story points field not found or refused → read an estimated story to find
   the ID; otherwise list the tickets to update by hand.
@@ -159,6 +178,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 ## References
 
 - `references/jira-conventions.md`: story points grid and team rules (shared by all Jira skills)
+- `references/team-config.md`: where the team's setup is stored, first-use questions and JSON schema (shared by all Jira skills)
 - `references/template.md`: structure of the review report
 - `references/example.md`: worked review of a sprint on a fictional product
 - `references/quality-checklist.md`: criteria to check before presenting the report

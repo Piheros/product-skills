@@ -1,6 +1,6 @@
 ---
 name: presentation-slides
-description: Create a neutral presentation or restyle an existing presentation with user-provided visual guidance.
+description: Create a presentation (PPTX) from a brief, or restyle an existing one with user-provided visual guidance. Use for any deck or slides other than a product scoping deck: reviews, status updates, pitches, workshops, launch decks.
 ---
 
 # Presentation slides
@@ -18,6 +18,15 @@ Use appropriate available tools only if they can satisfy the requested scope;
 otherwise explain the limitation and offer a neutral reconstruction after
 approval. Preserve the source and verify the resulting slides visually when
 possible. Use only fonts, logos and images supplied or authorized by the user.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Claiming the bundled generator restyles an existing file: it only builds new, simple slides.
+- Fonts, logos or images the user did not supply or authorize.
+- Invented figures, quotations or images.
 
 ## Product context
 

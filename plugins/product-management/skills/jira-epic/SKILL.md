@@ -1,6 +1,6 @@
 ---
 name: jira-epic
-description: Create, update or bring into line Jira epics. Noun-phrase title, Stake / Goal / Scope / Planned breakdown / Done when template, parent initiative (the product or project), assignee, justified priority, one type label (FUNCTIONAL, PROCESS, TECHNICAL, DATA) and one phase label (ASSESSMENT to RUN). Use to create an epic or workstream, fix or audit existing epics, or when a story or bug needs a new parent epic.
+description: Create, update or bring into line Jira epics with the team's conventions and approval before writing. Use to create an epic or workstream, fix or audit existing epics, or when a story or bug needs a new parent epic.
 ---
 
 # Jira epic
@@ -12,6 +12,15 @@ stories; it carries a type and a phase.
 
 **Hard gate:** never create or edit an epic before showing a recap and
 getting an explicit "yes".
+
+## Team setup
+
+Before the first Jira call, load the team's setup from
+`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
+user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If neither file
+exists, run the first-use setup described there (one message, defaults
+proposed), then continue the request.
 
 ## Principles
 
@@ -134,7 +143,17 @@ and offer to create the stories under it with `jira-user-story`.
    without overwriting existing ones.
 6. Re-read and confirm each epic meets the rules.
 
-## Errors
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- A title with a verb: an epic is a noun phrase.
+- Story points or dates on an epic.
+- `SCOPING` (epic phase) confused with `SCOPE` (story label), or two type or phase labels.
+- An epic without a parent initiative.
+
+When a Jira call fails:
 
 - Project not found → list available projects, propose the closest.
 - Epic type missing → look for the localized name; otherwise ask the user to
@@ -178,6 +197,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 ## References
 
 - `references/jira-conventions.md`: hierarchy, title format, epic type and phase labels, priority grid (shared by all Jira skills)
+- `references/team-config.md`: where the team's setup is stored, first-use questions and JSON schema (shared by all Jira skills)
 - `references/template.md`: structure of the epic description
 - `references/example.md`: worked example on a fictional product
 - `references/quality-checklist.md`: criteria to check before presenting the recap

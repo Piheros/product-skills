@@ -1,6 +1,6 @@
 ---
 name: figma-screen-builder
-description: Create, edit or audit Figma screens using user-provided design guidance or a neutral visual style.
+description: Create, edit or audit Figma screens using user-provided design guidance or a neutral visual style. Use when asked to design, mock up or draw screens in Figma, or to check existing Figma frames against a spec or design system.
 ---
 
 # Figma screen builder
@@ -21,6 +21,16 @@ Create or update only approved frames. For audit, compare against explicit
 criteria and report evidence, unknowns and deviations without making changes.
 Inspect rendered screens, report links and limitations; do not claim visual
 fidelity or compliance if not verified.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Editing the supplied library or frames outside the approved scope.
+- Claiming design-system compliance while using the neutral style.
+- Invented content instead of marked placeholders.
+- Claiming visual fidelity without inspecting the rendered screens.
 
 ## Product context
 

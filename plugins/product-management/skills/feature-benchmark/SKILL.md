@@ -1,6 +1,6 @@
 ---
 name: feature-benchmark
-description: Benchmark a product feature against public competitors and UX guidance, then recommend an implementation.
+description: Benchmark one product feature against public competitors and UX guidance, then recommend how to build it. Use when asked how other products implement a feature or for feature-level UX patterns; for market-level research use competitive-analysis.
 ---
 
 # Feature benchmark
@@ -15,6 +15,15 @@ Recommend keep, adapt, replace or defer, with trade-offs and evidence. Provide
 a screen specification, user stories, acceptance criteria and realistic
 validation scenarios. Mark unverified claims and missing sources explicitly.
 Save a report in the user's project when requested.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Describing competitors' features from memory. Use current sources with links and access dates, and mark what is unverified.
+- Drifting into a market-level analysis: that is `competitive-analysis`.
+- Pasting confidential material into external tools.
 
 ## Product context
 

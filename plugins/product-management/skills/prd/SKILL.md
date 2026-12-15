@@ -31,6 +31,16 @@ than rewriting silently. Write `product/definition/prd-<feature>.md` in the
 user's project unless another destination is requested. Report open
 questions and suggest `jira-epic` or `jira-user-story` as the next step.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Invented metrics, owners or dates. Label them as hypotheses or leave them open.
+- Requirements without testable acceptance criteria.
+- No non-goals: the scope then grows silently.
+- In review mode, rewriting the document instead of proposing edits.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

@@ -51,6 +51,16 @@ the user's project unless another destination is requested. Suggest `prd`
 for the product detail, `kpi-definition` for unclear metrics and
 `rice-prioritization` when several use cases compete.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Plausible figures, volumes, owners or systems. Anything not supplied is "TBC".
+- An AI step without a human control point, a confidence threshold or a fallback.
+- Drifting into PRD-level feature detail.
+- Legal advice on personal data, instead of flagging the privacy or legal review.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

@@ -1,6 +1,6 @@
 ---
 name: process-mapping
-description: Map an existing business process as it is today, including actors, handoffs, data, tools and pain points.
+description: Map an existing business process as it is today: actors, steps, handoffs, data, tools and pain points. Use when asked to map, document or diagnose a current (as-is) process or workflow before designing a solution.
 ---
 
 # Current process mapping
@@ -15,6 +15,15 @@ Write `product/discovery/processes.md`, with stable `PP` IDs and an optional
 Mermaid flow. If product context exists, update only relevant `pain_points`
 entries without renumbering. Report assumptions, missing evidence and next
 steps. Stop and report invalid YAML or write errors.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Drifting into the target process or an AI solution while mapping the current one.
+- Filling gaps with plausible steps. An unknown step goes to open questions, not into the map.
+- Overwriting or renumbering existing `pain_points` entries.
 
 ## Product context
 

@@ -1,6 +1,6 @@
 ---
 name: prototype-to-design
-description: Align an existing prototype with user-provided design guidance in code or Figma without bundling a design system.
+description: Align an existing prototype with user-provided design guidance (Figma library, tokens, styles) in code or Figma, without bundling a design system. Use when asked to apply a design system, restyle a prototype or bring it in line with brand guidelines.
 ---
 
 # Prototype to design
@@ -17,6 +17,16 @@ the source library. Preserve content, information architecture and behavior
 unless the user approves changes. Test build, interactions, accessibility and
 responsive layouts as available. Report deviations, missing assets and
 unverified checks; never claim compliance without evidence.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Assuming a design library or inventing tokens.
+- Changing content, information architecture or behavior while restyling.
+- Editing the source library.
+- Claiming compliance without evidence.
 
 ## Product context
 

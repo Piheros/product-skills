@@ -1,6 +1,6 @@
 ---
 name: jira-bug
-description: Create, update or rewrite Jira bugs. Checks for duplicates, titles the bug as the observed symptom plus condition (never the fix), fills Environment / Reproduction / Observed / Expected and impact / Useful links, sets a parent epic and a priority decided from impact, and links it to the tested ticket ("discovered while testing"). Use to log, report or clean up a bug, defect, regression, incident ticket or anything found during UAT.
+description: Create, update or rewrite Jira bugs with the team's conventions, a duplicate check and approval before writing. Use to log, report or clean up a bug, defect, regression, incident ticket or anything found during UAT.
 ---
 
 # Jira bug
@@ -10,6 +10,15 @@ conventions in `references/jira-conventions.md`.
 
 **Hard gate:** never create or edit a ticket before showing a recap and
 getting an explicit "yes".
+
+## Team setup
+
+Before the first Jira call, load the team's setup from
+`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
+user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If neither file
+exists, run the first-use setup described there (one message, defaults
+proposed), then continue the request.
 
 ## Principles
 
@@ -121,7 +130,16 @@ observation and the description to the template, propose the epic and
 priority if missing or Low by default, keep existing information. Before /
 after recap, "yes", then edit.
 
-## Errors
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- A title that describes the fix or a guessed cause instead of the observed symptom.
+- Priority Highest or Low by default instead of decided from impact.
+- The "discovered while testing" link forgotten when the bug comes from UAT.
+
+When a Jira call fails:
 
 - Bug type missing → look for the localized name, otherwise report it.
 - Parent or link refused → create without it, link after, otherwise give the
@@ -164,6 +182,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 ## References
 
 - `references/jira-conventions.md`: hierarchy, title format, priority grid, links (shared by all Jira skills)
+- `references/team-config.md`: where the team's setup is stored, first-use questions and JSON schema (shared by all Jira skills)
 - `references/template.md`: structure of the bug description
 - `references/example.md`: worked example on a fictional product
 - `references/quality-checklist.md`: criteria to check before presenting the recap

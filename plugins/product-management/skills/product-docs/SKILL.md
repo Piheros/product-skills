@@ -1,6 +1,6 @@
 ---
 name: product-docs
-description: Create or update product documentation in Confluence using product context, delivery evidence and optional design links.
+description: Create or update product documentation in Confluence from product context, delivery evidence and design links. Use when asked to document a product or feature in Confluence, write a feature page or publish release documentation.
 ---
 
 # Product documentation
@@ -19,6 +19,16 @@ reveal restricted content in a more public destination without approval.
 Show the exact page operations and get explicit confirmation. Create or
 update only approved pages, preserving unrelated content. Verify page links
 and report permission errors and partial results.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Assuming the Confluence site, space or parent page.
+- Writing pages before showing the exact page operations and getting a yes.
+- Release pages that list issues not verified as done.
+- Restricted content moved to a more public space.
 
 ## Product context
 

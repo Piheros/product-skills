@@ -1,6 +1,6 @@
 ---
 name: personas
-description: Create or challenge evidence-based product personas from interviews, workshops and discovery notes.
+description: Create or challenge evidence-based product personas from interviews, workshops and discovery notes. Use when asked for personas, user segments or archetypes, or to check existing personas against research.
 ---
 
 # Personas
@@ -16,6 +16,16 @@ details. Identify secondary personas separately.
 Write `product/discovery/personas.md`; if `product/product.yaml` exists, update
 only `personas`, preserving IDs and other fields. Report open questions and
 the next discovery or definition step.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Grouping users by demographics or job title instead of mission and needs.
+- Inventing names, ages or quotes to make a persona vivid. Keep IDs and roles, and label every claim as sourced fact or hypothesis.
+- Writing every persona before the user agreed on the MVP groups.
+- Renumbering existing `P` IDs when updating `product.yaml`.
 
 ## Product context
 

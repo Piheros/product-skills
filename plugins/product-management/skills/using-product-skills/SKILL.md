@@ -91,6 +91,16 @@ before the first one.
   keeps its own approval gate, even inside a workflow.
 - Stop the chain as soon as the user wants. Never run two skills ahead.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Routing a non-product request (code, email, general question) to a product skill.
+- Starting the next skill without the user's agreement, or running two steps ahead.
+- Forcing a workflow when the user asked for a quick draft.
+- Asking again for what the previous skill already produced.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

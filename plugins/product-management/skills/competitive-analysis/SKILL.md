@@ -26,6 +26,15 @@ positioning, differentiation and what to watch. Write
 `product/discovery/competitive-analysis.md` in the user's project. Suggest
 `feature-benchmark` for features worth a deeper comparison.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Relying on remembered pricing and features: they change. Use current public sources, dated, and mark anything older than 12 months.
+- Forgetting indirect alternatives and the "do nothing" option.
+- Mixing verified facts and assumptions in the same column.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

@@ -1,6 +1,6 @@
 ---
 name: prototype-to-video
-description: Produce a short demo video from an interactive web prototype using browser recording and video tools.
+description: Produce a short demo video from an interactive web prototype using browser recording and video tools. Use when asked for a demo video, screen recording, walkthrough or teaser of a prototype or web app.
 ---
 
 # Prototype demo video
@@ -17,6 +17,16 @@ no recording or editing template is bundled. Verify the rendered video plays
 and check its duration, legibility, audio and key moments. Report the output
 path, sources, assumptions and checks not performed. Do not publish without
 explicit approval.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Secrets or personal data visible in the recording.
+- Music or assets without a license.
+- Reporting done before checking that the rendered file plays, with the right duration, legibility and audio.
+- Publishing before explicit approval.
 
 ## Product context
 

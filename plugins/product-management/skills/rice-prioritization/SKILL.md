@@ -28,6 +28,15 @@ the reasoning and what would change it.
 Save `product/definition/prioritization.md` (or a CSV if requested) in the
 user's project. Suggest `roadmap` as the next step.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Scoring before the rules are agreed: Reach period and unit, the goal Impact is measured against, the Effort unit.
+- Invented reach or effort figures. Ask, or use a labeled estimate with low confidence.
+- Presenting the score as the decision. Must-dos, dependencies and strategic bets sit outside RICE.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

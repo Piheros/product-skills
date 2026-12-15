@@ -1,6 +1,6 @@
 ---
 name: jira-uat-tester
-description: Run user acceptance tests (UAT) on Jira stories directly in the web application under test, with browser automation, then post the verdict in Jira (comment with screenshots, close when it passes, status unchanged when it fails) and give a recap table. Use to test, validate or accept a Jira ticket or a board filter of tickets on a test site, to explain how to test a ticket by hand, or to create follow-up bugs and stories from UAT findings.
+description: Run user acceptance tests (UAT) on Jira stories in the web application under test with browser automation, then post the verdict in Jira after approval. Use to test, validate or accept a Jira ticket or a board filter of tickets on a test site, to explain how to test a ticket by hand, or to create follow-up bugs and stories from UAT findings.
 ---
 
 # Jira acceptance testing
@@ -20,6 +20,15 @@ screenshots posted in Jira as evidence. Uses the validation tests written by
   or when the user explicitly decides so.
 - Avoid production-changing actions unless explicitly approved; keep
   sensitive data out of screenshots.
+
+## Team setup
+
+Before the first Jira call, load the team's setup from
+`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
+user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If neither file
+exists, run the first-use setup described there (one message, defaults
+proposed), then continue the request.
 
 ## Verdict rules
 
@@ -108,6 +117,17 @@ the test browser window.
   reproduce.
 - No personal data in comments beyond the assignee mention.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Asking for or typing credentials. The user signs in personally, then says "ok".
+- Screenshots, scripts or JSON written in the user's project or a synced folder instead of a temporary work folder.
+- "Validated" for a criterion that was not actually tested: list it under "Not covered".
+- Closing a ticket on a fail or a partial result without the user's decision. Pick the Closed transition from the allowed ones.
+- Fixing the issue found during the test instead of logging it with `jira-bug` or `jira-user-story`.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the
@@ -139,6 +159,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 ## References
 
 - `references/jira-conventions.md`: links, priority grid and ticket hygiene (shared by all Jira skills)
+- `references/team-config.md`: where the team's setup is stored, first-use questions and JSON schema (shared by all Jira skills)
 - `references/template.md`: structure of the UAT report and Jira comment
 - `references/example.md`: worked UAT on a fictional product
 - `references/quality-checklist.md`: criteria to check before posting

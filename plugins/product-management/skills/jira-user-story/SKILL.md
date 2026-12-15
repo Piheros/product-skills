@@ -1,6 +1,6 @@
 ---
 name: jira-user-story
-description: Create, update or convert Jira user stories (functional or non-functional) and their sub-tasks. Checks for duplicates, picks the right ticket type, applies title rules, writes Context / Need / How / Given-When-Then criteria / validation tests with exact prompts, and sets parent epic, one SCOPE/BUILD/RUN label, a justified priority and story points from an estimation grid. Use to write, convert or derive stories from notes, a conversation or a file. For a bug use jira-bug, for an epic jira-epic.
+description: Create, update or convert Jira user stories (functional or non-functional) and their sub-tasks with the team's conventions, a duplicate check and approval before writing. Use to write stories or derive them from notes, a conversation, a PRD or a file. For a bug use jira-bug, for an epic jira-epic, for many tickets at once jira-batch.
 ---
 
 # Jira user story
@@ -11,6 +11,15 @@ exchange, following the team conventions in
 
 **Hard gate:** never create or edit a ticket before showing a recap and
 getting an explicit "yes".
+
+## Team setup
+
+Before the first Jira call, load the team's setup from
+`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
+user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If neither file
+exists, run the first-use setup described there (one message, defaults
+proposed), then continue the request.
 
 ## Principles
 
@@ -200,7 +209,18 @@ assignee, sprint), list missing mandatory values and ask for them at once,
 apply step 0 to each row, group by epic, show the full mapping, then create
 epics first (`jira-epic`) and stories after approval.
 
-## Errors
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Custom field IDs (Sprint, Story points) guessed instead of read from the edit metadata.
+- Priority left at Low by default.
+- Sub-tasks used to make an oversized story fit. Above 8 points, split into sibling stories.
+- Validation tests that paraphrase the prompt ("ask about sales") instead of giving the exact text.
+- Reversed links: with the REST API, for "A blocks B", `inwardIssue` = A and `outwardIssue` = B. Re-read the links after creation.
+
+When a Jira call fails:
 
 - Priority rejected → check the exact name on an existing ticket and retry;
   otherwise tell the user to set it in Jira.
@@ -250,6 +270,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 ## References
 
 - `references/jira-conventions.md`: hierarchy, type decision tree, title format, labels, priority and story points grids, links (shared by all Jira skills)
+- `references/team-config.md`: where the team's setup is stored, first-use questions and JSON schema (shared by all Jira skills)
 - `references/template.md`: structure of the story description
 - `references/example.md`: worked functional and non-functional stories on a fictional product
 - `references/quality-checklist.md`: criteria to check before presenting the recap

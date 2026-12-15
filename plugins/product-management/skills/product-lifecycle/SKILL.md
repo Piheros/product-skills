@@ -66,6 +66,16 @@ plugins; suggest them only if installed, otherwise mention they exist.
 
 Validate YAML before and after updates. Stop and report parsing or write errors.
 
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Writing `product/` inside the plugin directory instead of the user's project.
+- Overwriting an existing `product.yaml` when initializing.
+- Marking a gate done without evidence.
+- Leaving invalid YAML after an update: validate before and after.
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the

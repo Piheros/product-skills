@@ -1,6 +1,6 @@
 ---
 name: measurement-report
-description: Compare product KPI actuals with baselines and targets, summarize feedback and recommend the next iteration.
+description: Compare product KPI actuals with baselines and targets, summarize feedback and recommend the next iteration. Use after a launch or pilot, for a results review or post-launch report, or to decide whether to continue, fix, extend or retire a feature.
 ---
 
 # Measurement report
@@ -16,6 +16,15 @@ evidence and trade-offs. Write `product/iteration/measurement-report.md`;
 update relevant metric actuals in `product/product.yaml` only with user
 confirmation. Do not reset gates or change lifecycle stage; propose
 `product-lifecycle` loop as the next step.
+
+## Gotchas
+
+Known failure points for this skill. Check them before presenting the
+result, and add a line here whenever a new one shows up.
+
+- Missing data reported as zero.
+- Significance claimed on small samples or short periods.
+- Changing the lifecycle stage or gates: propose it to `product-lifecycle` instead.
 
 ## Product context
 

@@ -25,11 +25,22 @@ the expected level of detail, and check the result against
 8. **Risks, dependencies and open questions**, each with an owner if known.
 9. **Release plan**: phases, rollout, launch criteria.
 
+**Build last.** Before writing a requirement, stop at the first "yes":
+
+1. **Drop:** does nobody lose anything without it?
+2. **Reuse:** does the product already do it, or almost?
+3. **Configure:** does a setting, a process change or an existing tool cover it?
+4. **Build:** otherwise, write the smallest version that reaches the goal.
+
+List what was dropped, reused or configured in the non-goals, with the
+reason, so the choice can be challenged. Never use this check to remove
+security, privacy, accessibility or data-loss protection.
+
 Label every statement as sourced or hypothesis. In review mode, assess
 clarity, testability, evidence and gaps, and propose concrete edits rather
 than rewriting silently. Write `product/definition/prd-<feature>.md` in the
 user's project unless another destination is requested. Report open
-questions and suggest `jira-epic` or `jira-user-story` as the next step.
+questions and suggest `jira-ticket` as the next step.
 
 ## Gotchas
 
@@ -41,6 +52,17 @@ result, and add a line here whenever a new one shows up.
 - No non-goals: the scope then grows silently.
 - In review mode, rewriting the document instead of proposing edits.
 
+## Excuses to refuse
+
+Reasons that sound sensible for skipping a step, and the answer to give.
+
+| Excuse | Answer |
+|---|---|
+| "It's obvious, no need for evidence." | Then it takes one line to cite it. Otherwise label it as a hypothesis. |
+| "We'll define the success metric after launch." | Without a baseline, the result cannot be measured. Add the metric, or an open question with an owner. |
+| "Let's add it while we're at it." | Run the four questions above. If it is not needed for the goal, it goes to the non-goals. |
+| "Edge cases are for the developers." | They change the scope and the estimate. List error, empty and offline states now. |
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the
@@ -49,7 +71,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `personas`, `pain_points`, `journeys`, `use_cases`, `metrics`, `competitors`.
 - **Writes:** `product/definition/prd-<feature>.md`.
 - **Updates in `product.yaml`:** `requirements` (`R` IDs, feature, priority, status); and adds its output under `artifacts.prd`.
-- **Feeds:** `rice-prioritization`, `jira-epic`, `figma-screen-builder`.
+- **Feeds:** `rice-prioritization`, `jira-ticket`, `figma-screen-builder`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -65,7 +87,8 @@ When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
-- **Default:** `jira-epic` to turn the requirements into an epic, then stories.
+- **If the need itself is in doubt:** `brd` in challenge mode.
+- **Default:** `jira-ticket` to turn the requirements into an epic, then stories.
 - **If several features must be ranked:** `rice-prioritization`.
 - **If screens are needed:** `figma-screen-builder` (`design` plugin).
 

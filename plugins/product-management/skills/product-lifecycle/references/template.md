@@ -36,7 +36,7 @@ personas:      # personas
   - {id: P1, name: <role-based name>, share_of_users: null}
 competitors:   # competitive-analysis
   - {name: null, type: direct, positioning: null, source_date: null}
-benchmarks:    # feature-benchmark
+benchmarks:    # competitive-analysis (feature mode)
   - {feature: null, recommendation: null, file: null}
 journeys:      # user-journeys
   - {id: J1, persona: P1, name: null, success_event: null, kpi: K1}
@@ -54,14 +54,14 @@ roadmap:       # roadmap
   later: []
 okrs:          # okr
   - {id: O1, objective: null, key_results: [{id: KR1.1, kpi: K1, target: null}]}
-metrics:       # kpi-definition, measurement-report (actuals)
+metrics:       # kpi (actuals in report mode)
   north_star: {id: K0, name: null, definition: null, baseline: null, target: null, actual: null}
   kpis:
     - {id: K1, name: null, definition: null, baseline: null, target: null, actual: null, source: null}
   guardrails: []
 
 # Deliver
-backlog:       # jira-epic, jira-user-story, jira-bug, jira-batch, jira-uat-tester
+backlog:       # jira-ticket, jira-uat-tester
   epics:
     - {key: null, title: null, requirements: [R1]}
   stories:
@@ -70,7 +70,7 @@ backlog:       # jira-epic, jira-user-story, jira-bug, jira-batch, jira-uat-test
     - {key: null, epic: null, tested_story: null, status: todo}
 designs:       # figma-screen-builder
   - {screen: null, frame: null, journey_step: J1-1, status: draft}
-prototype:     # figma-to-prototype, prototype-to-design
+prototype:     # prototype
   path: null
   url: null
   routes: []

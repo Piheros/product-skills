@@ -1,10 +1,9 @@
 # design
 
-Five design and prototyping skills for product teams:
+Four design and prototyping skills for product teams:
 
 - `figma-screen-builder`: create, edit or audit Figma screens with your design library or a neutral style.
-- `figma-to-prototype`: build and test an interactive coded prototype from Figma frames, with optional deployment.
-- `prototype-to-design`: align an existing prototype with your design system (code or Figma).
+- `prototype`: build and test an interactive coded prototype from Figma frames (with optional deployment), or align an existing prototype with your design system.
 - `prototype-to-video`: produce a short demo video from a web prototype.
 - `ux-heuristic-review`: audit screens, a prototype or a live product against Nielsen's ten heuristics plus basic accessibility checks.
 

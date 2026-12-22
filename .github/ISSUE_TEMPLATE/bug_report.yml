@@ -6,7 +6,7 @@ body:
     id: skill
     attributes:
       label: Skill
-      description: Which skill (e.g. jira-user-story)?
+      description: Which skill (e.g. jira-ticket)?
     validations:
       required: true
   - type: dropdown

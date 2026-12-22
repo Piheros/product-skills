@@ -11,3 +11,4 @@ start hook.
 | Design Council, *The Double Diamond* (2005) | Discover and define before developing and delivering: the order of the workflows. |
 | Marty Cagan, *Inspired* (2nd ed., 2017) | Product discovery feeding delivery, and the PM's role between them. |
 | Ken Schwaber and Jeff Sutherland, *The Scrum Guide* (2020) | Backlog refinement, estimation and definition of done in the Jira delivery workflow. |
+| Addy Osmani, *Agent Skills*, addyosmani.com/blog/agent-skills | Writing down the excuses for skipping a step with their answers: the "Excuses to refuse" sections. |

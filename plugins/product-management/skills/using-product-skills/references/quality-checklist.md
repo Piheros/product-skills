@@ -5,7 +5,7 @@ Check before suggesting a skill, a workflow or a next step.
 ## Routing
 - [ ] The request was checked against the routing table before answering.
 - [ ] The chosen skill matches the user's goal, not only a keyword
-      (a bug report goes to `jira-bug`, not `jira-user-story`).
+      ("check our tickets" goes to `jira-review`, not `jira-ticket`).
 - [ ] When two skills fit, the user got one question with a recommendation.
 - [ ] Non-product requests were answered normally, without routing.
 - [ ] An explicit user instruction ("quick draft", "no workflow") was followed.

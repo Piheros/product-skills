@@ -4,6 +4,48 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.8.0] - 2026-12-22
+
+Fewer skills to choose from: skills that shared rules, sources or tools are
+now one skill with modes. **30 skills become 23, with no feature removed.**
+
+### Changed (breaking: skill names)
+
+| Former skill | Now |
+|---|---|
+| `jira-epic`, `jira-user-story`, `jira-bug` | `jira-ticket` |
+| `jira-batch` (create, update, convert) | `jira-ticket` |
+| `jira-batch` (compliance audit, priority review) | `jira-review` |
+| `jira-story-points-review` | `jira-review` |
+| `scoping-deck` | `presentation-slides` |
+| `feature-benchmark` | `competitive-analysis` (feature mode) |
+| `figma-to-prototype` | `prototype` (build mode) |
+| `prototype-to-design` | `prototype` (align mode) |
+| `kpi-definition` | `kpi` (define mode) |
+| `measurement-report` | `kpi` (report mode), now in the `data` plugin |
+
+- After updating, use the new names. If you copied skill folders by hand,
+  delete the old ones. To keep measurement reports, install the `data` plugin.
+- Existing `product.yaml` and `jira-team.json` files keep working.
+- `jira-ticket` and `jira-review` load only the rules of the ticket type or
+  review requested.
+
+### Added
+- **Challenge mode** in `brd`: six questions on the need, the premises
+  without evidence, options that include "do nothing", and one
+  recommendation (go, narrow, learn first or drop).
+- **Drop, reuse, configure, build** check in `prd` and `jira-ticket`, before
+  anything new is specified.
+- **Excuses to refuse** in `brd`, `prd`, `rice-prioritization`,
+  `jira-ticket`, `jira-uat-tester` and `kpi`: the usual reasons for skipping
+  a step, each with its answer.
+- Ideas credited in each skill's `sources.md`: gstack, Ponytail and Addy
+  Osmani's Agent Skills.
+
+### Fixed
+- Descriptions containing a colon are now quoted: the front matter of five
+  skills was not valid YAML for strict parsers.
+
 ## [0.7.0] - 2026-12-15
 
 Review against community skill-writing practices (description as a trigger,

@@ -1,8 +1,8 @@
 # Jira conventions (shared by the Jira skills)
 
-Default team conventions used by `jira-epic`, `jira-user-story`, `jira-bug`,
-`jira-batch`, `jira-story-points-review` and `jira-uat-tester`. The same file
-ships in each of these skills so every folder stays self-contained.
+Default team conventions used by `jira-ticket`, `jira-review` and
+`jira-uat-tester`. The same file ships in each of these skills so every
+folder stays self-contained.
 
 **Adapt before use.** These are opinionated defaults. If the team already has
 its own rules (labels, title format, priority names, estimation scale), follow
@@ -37,14 +37,14 @@ never replace the parent.
 
 Ask in this order and stop at the first "yes".
 
-| # | Question | Type | Skill |
-|---|---|---|---|
-| 0 | A new product or project? | Initiative | `jira-batch` (or by hand) |
-| 1 | A defect on something that worked, or should have worked? | Bug | `jira-bug` |
-| 2 | A workstream of several weeks that will group several tickets? | Epic (announced in the daily) | `jira-epic` |
-| 3 | A result an end user can see or use? | Functional user story | `jira-user-story` |
-| 4 | Technical, operational or study work? | Non-functional user story | `jira-user-story` |
-| 5 | An execution step of an existing ticket? | Sub-task | `jira-user-story` |
+| # | Question | Type |
+|---|---|---|
+| 0 | A new product or project? | Initiative |
+| 1 | A defect on something that worked, or should have worked? | Bug |
+| 2 | A workstream of several weeks that will group several tickets? | Epic (announced in the daily) |
+| 3 | A result an end user can see or use? | Functional user story |
+| 4 | Technical, operational or study work? | Non-functional user story |
+| 5 | An execution step of an existing ticket? | Sub-task |
 
 Before creating anything, search for a duplicate (JQL text search on open
 tickets). If one exists, comment on it or complete it instead of creating a
@@ -83,7 +83,7 @@ their type. Use a plain hyphen ` - ` and write titles in English.
 
 Reject and rephrase: a title without a code or with a layer outside the list,
 a title that starts with "As a", a vague title ("Update", "Work on…"), a
-story title that describes a bug (use `jira-bug`). Project-specific labels
+story title that describes a bug (use `jira-ticket`). Project-specific labels
 that only repeat the product name are replaced by the code: do not add them,
 and offer to remove them when renaming a ticket.
 

@@ -1,7 +1,7 @@
 {
   "name": "data",
-  "version": "0.7.0",
-  "description": "Product analytics skills, starting with north star and KPI definition.",
+  "version": "0.8.0",
+  "description": "Product analytics skills: north star and KPI definition, and measurement reports.",
   "author": {
     "name": "Piheros",
     "url": "https://github.com/Piheros"

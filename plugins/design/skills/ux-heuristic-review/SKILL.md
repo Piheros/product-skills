@@ -52,7 +52,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `journeys`, `designs`, `prototype`, `personas`.
 - **Writes:** `product/design/ux-review.md`.
 - **Updates in `product.yaml`:** `ux_findings` (`UX` IDs, severity, status); and adds its output under `artifacts.ux-heuristic-review`.
-- **Feeds:** `figma-screen-builder`, `jira-user-story` (to fix findings).
+- **Feeds:** `figma-screen-builder`, `jira-ticket` (to fix findings).
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -68,9 +68,9 @@ When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
-- **Default:** `prototype-to-design` to align the prototype with the design system.
+- **Default:** `prototype` (align mode) to align the prototype with the design system.
 - **If major findings need new screens:** `figma-screen-builder`.
-- **To turn findings into stories:** `jira-user-story` (`product-management` plugin).
+- **To turn findings into stories:** `jira-ticket` (`product-management` plugin).
 
 ## References
 

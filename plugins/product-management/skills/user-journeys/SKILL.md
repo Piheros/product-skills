@@ -32,7 +32,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `personas`, `pain_points`, `metrics`.
 - **Writes:** `product/design/journeys.md`.
 - **Updates in `product.yaml`:** `journeys` (`J` IDs, success event, KPI ID); and adds its output under `artifacts.user-journeys`.
-- **Feeds:** `kpi-definition`, `prd`, `figma-screen-builder`.
+- **Feeds:** `kpi`, `prd`, `figma-screen-builder`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -50,7 +50,7 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 
 - **Default:** `brd` to frame the use case and its business value.
 - **If the use case is already agreed:** `prd` to write the requirements.
-- **To measure the success events:** `kpi-definition` (`data` plugin).
+- **To measure the success events:** `kpi` (`data` plugin).
 
 ## References
 

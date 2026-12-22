@@ -7,7 +7,7 @@ description: Run user acceptance tests (UAT) on Jira stories in the web applicat
 
 Functional acceptance of Jira stories on a running web application, with
 screenshots posted in Jira as evidence. Uses the validation tests written by
-`jira-user-story` and the conventions in `references/jira-conventions.md`.
+`jira-ticket` and the conventions in `references/jira-conventions.md`.
 
 **Hard gates:**
 - Never request, type, record or expose credentials. The user signs in
@@ -96,9 +96,9 @@ never "validated".
 ### 6. Follow-ups
 
 - A problem outside the ticket's scope: propose a dedicated ticket and a
-  comment mentioning the developer with links to it. A defect goes to
-  `jira-bug`, linked "discovered while testing" to the tested ticket; missing
-  work or an evolution goes to `jira-user-story`. Never fix it inside the
+  comment mentioning the developer with links to it. Use
+  `jira-ticket`: a bug for a defect, linked "discovered while testing" to the
+  tested ticket, or a story for missing work or an evolution. Never fix it inside the
   ticket under test.
 - "How do I test this ticket?": give a short list of manual tests (prompt or
   steps, expected result) and the evidence to request from the developer for
@@ -126,7 +126,18 @@ result, and add a line here whenever a new one shows up.
 - Screenshots, scripts or JSON written in the user's project or a synced folder instead of a temporary work folder.
 - "Validated" for a criterion that was not actually tested: list it under "Not covered".
 - Closing a ticket on a fail or a partial result without the user's decision. Pick the Closed transition from the allowed ones.
-- Fixing the issue found during the test instead of logging it with `jira-bug` or `jira-user-story`.
+- Fixing the issue found during the test instead of logging it with `jira-ticket`.
+
+## Excuses to refuse
+
+Reasons that sound sensible for skipping a step, and the answer to give.
+
+| Excuse | Answer |
+|---|---|
+| "The code was reviewed, so it passes." | A verdict needs the behavior seen on the test site, with a screenshot. |
+| "The happy path works, that's enough." | Run every validation test, including the edge case. Mark what was not run as not tested. |
+| "It's a small gap, I'll pass it." | Report it as a minor point in the comment, so the team decides. |
+| "The test data is missing, I'll assume it works." | The verdict is "not testable", with what is missing. |
 
 ## Product context
 
@@ -136,7 +147,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `backlog.stories`, `prototype`.
 - **Writes:** `product/launch/uat-<issue-key>.md`; Jira comments, attachments and transitions (after approval).
 - **Updates in `product.yaml`:** `backlog.stories[].uat` (pass / fail / blocked, date); and adds its output under `artifacts.jira-uat-tester`.
-- **Feeds:** `jira-bug`, `jira-user-story` (follow-ups), `launch-plan`, `release-notes`.
+- **Feeds:** `jira-ticket` (follow-ups), `launch-plan`, `release-notes`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -146,13 +157,13 @@ If it does not exist, work standalone and offer to create it with
 
 ## Next step
 
-**Workflow:** Jira delivery (step 4 of 6). All workflows: `using-product-skills`.
+**Workflow:** Jira delivery (step 3 of 5). All workflows: `using-product-skills`.
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
-- **If a test fails:** `jira-bug` for each failure, linked to the tested story.
+- **If a test fails:** `jira-ticket` to log a bug for each failure, linked to the tested story.
 - **Default, when every story passes:** `product-docs` to document the feature.
 - **If the feature is ready to launch:** `launch-plan` (`marketing` plugin).
 

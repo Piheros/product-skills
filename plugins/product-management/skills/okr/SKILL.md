@@ -29,7 +29,7 @@ not zero. Summarize learnings and what to carry over.
 
 Never invent baselines or actuals. Write `product/definition/okrs-<period>.md`
 in the user's project. Link key results to KPI IDs in `product/product.yaml`
-when present, and suggest `kpi-definition` for unclear metrics.
+when present, and suggest `kpi` for unclear metrics.
 
 ## Gotchas
 
@@ -49,7 +49,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `metrics`, `roadmap`.
 - **Writes:** `product/definition/okrs-<period>.md`.
 - **Updates in `product.yaml`:** `okrs` (`O` / `KR` IDs linked to `K` IDs); and adds its output under `artifacts.okr`.
-- **Feeds:** `kpi-definition`, `roadmap`.
+- **Feeds:** `kpi`, `roadmap`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -65,7 +65,7 @@ When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
-- **Default:** `kpi-definition` (`data` plugin) to give each key result an exact formula and data source.
+- **Default:** `kpi` (`data` plugin) to give each key result an exact formula and data source.
 - **If the OKRs change what is Now:** `roadmap`.
 
 ## References

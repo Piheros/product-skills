@@ -1,5 +1,11 @@
 # BRD quality checklist
 
+## Challenge mode
+- [ ] The pain rests on one real, recent case, or is marked as a hypothesis.
+- [ ] The options include "do nothing" and one without development.
+- [ ] The stop signal is a result that can be observed.
+- [ ] One recommendation, with its reason and the cheapest next step.
+
 ## Business case
 - [ ] The problem is quantified (frequency, time, cost) with sources.
 - [ ] The primary KPI has a baseline, target, date and data source.

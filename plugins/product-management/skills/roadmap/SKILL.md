@@ -43,7 +43,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `priorities`, `okrs`, `metrics`.
 - **Writes:** `product/definition/roadmap.md`.
 - **Updates in `product.yaml`:** `roadmap` (now / next / later with item IDs); and adds its output under `artifacts.roadmap`.
-- **Feeds:** `okr`, `scoping-deck`, `jira-epic`.
+- **Feeds:** `okr`, `presentation-slides`, `jira-ticket`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -60,8 +60,8 @@ with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
 - **Default:** `okr` to set objectives and key results for the Now horizon.
-- **To present it:** `scoping-deck`.
-- **To start delivery:** `jira-epic` for the Now items.
+- **To present it:** `presentation-slides`.
+- **To start delivery:** `jira-ticket` for the Now items.
 
 ## References
 

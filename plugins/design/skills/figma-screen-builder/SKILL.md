@@ -40,7 +40,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `journeys`, `requirements`, `backlog.stories`, `links.designs`.
 - **Writes:** Figma frames (after approval).
 - **Updates in `product.yaml`:** `designs` (screen, frame link, journey step, status); and adds its output under `artifacts.figma-screen-builder`.
-- **Feeds:** `figma-to-prototype`, `ux-heuristic-review`.
+- **Feeds:** `prototype`, `ux-heuristic-review`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -56,7 +56,7 @@ When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
-- **Default:** `figma-to-prototype` to turn the frames into a clickable prototype.
+- **Default:** `prototype` to turn the frames into a clickable prototype.
 - **To review the screens first:** `ux-heuristic-review`.
 
 ## References

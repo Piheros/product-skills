@@ -41,7 +41,7 @@ user's project (see `product-lifecycle`).
 - **Reads:** `backlog.stories` (done), `requirements`, `launch`.
 - **Writes:** `product/launch/release-notes-<version>.md`.
 - **Updates in `product.yaml`:** `releases` (version, date, story keys, file); and adds its output under `artifacts.release-notes`.
-- **Feeds:** `measurement-report`.
+- **Feeds:** `kpi`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -57,7 +57,7 @@ When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
-- **Default, once data is available:** `measurement-report` to compare KPIs with targets.
+- **Default, once data is available:** `kpi` (`data` plugin, report mode) to compare KPIs with targets.
 
 ## References
 

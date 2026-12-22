@@ -1,6 +1,6 @@
 ---
 name: brd
-description: Write or review a business requirements document (BRD) for a business use case, including AI use cases: context, use cases, as-is and to-be processes, human control points, data requirements, architecture, proof-of-concept success criteria, risks, milestones and sign-off. Use when asked for a BRD, a business case for a use case, or a use case submission.
+description: "Challenge a product idea before building it, or write or review a business requirements document (BRD): use cases, as-is and to-be processes, human control points, data needs, proof-of-concept criteria, risks and sign-off. Use when asked whether an idea is worth building, for a BRD, a business case for a use case (including AI), or a use case submission."
 ---
 
 # Business requirements document
@@ -8,6 +8,36 @@ description: Write or review a business requirements document (BRD) for a busine
 A BRD answers "should we do this, and what must be true for the business?"
 before the PRD details the product. Use it to submit or approve a use case,
 especially one involving AI, automation or several systems.
+
+## Challenge mode
+
+Use it when the user has an idea or a solution but the need is not proven,
+or asks "is this worth building?". Also offer it, in one line, before a BRD
+whose problem has no evidence. If the user declines, write the BRD.
+
+Read the context first, then ask **in one message** only the questions it
+does not answer:
+
+1. **Pain:** who had this problem recently, and what happened? One real
+   case, not a typical user.
+2. **Today:** how do they cope now, and what does it cost them?
+3. **Stakes:** who loses what if nothing is done for six months?
+4. **Why still open:** why has nobody solved it yet, here or elsewhere?
+5. **Smallest proof:** what is the smallest version, or a test without
+   building, that would show the idea works?
+6. **Stop signal:** which result would make you drop it?
+
+Push back once on a vague answer ("everyone", "it would be useful"), then
+record it as a hypothesis. State the premises that carry the idea, and which
+have evidence. Compare two or three options, always including "do nothing"
+and a version without development. Follow `references/challenge-template.md`
+and end with one recommendation: **go**, **narrow**, **learn first** or
+**drop**, with the reason and the cheapest next step. The user decides.
+
+Write `product/definition/challenge-<idea>.md`. After a "go" or "narrow",
+the answers fill sections 2, 3 and 9 of the BRD.
+
+## Write or review a BRD
 
 Read the brief and existing context (`product/product.yaml`, process maps,
 personas, KPIs, interviews). Ask for the decision the BRD supports, the
@@ -48,7 +78,7 @@ data and the need for a privacy or legal review; do not give legal advice.
 In review mode, check the document against `references/quality-checklist.md`
 and propose concrete edits. Write `product/definition/brd-<use-case>.md` in
 the user's project unless another destination is requested. Suggest `prd`
-for the product detail, `kpi-definition` for unclear metrics and
+for the product detail, `kpi` for unclear metrics and
 `rice-prioritization` when several use cases compete.
 
 ## Gotchas
@@ -61,15 +91,26 @@ result, and add a line here whenever a new one shows up.
 - Drifting into PRD-level feature detail.
 - Legal advice on personal data, instead of flagging the privacy or legal review.
 
+## Excuses to refuse
+
+Reasons that sound sensible for skipping a step, and the answer to give.
+
+| Excuse | Answer |
+|---|---|
+| "The sponsor has already decided." | Then the challenge serves the scope: note the decision, and still name the premises without evidence. |
+| "Everyone needs this." | Ask for one person and one recent case. No case means it is a hypothesis. |
+| "The figures will come during the experiment." | Write "TBC" with who provides them and when, and set the success threshold before the experiment starts. |
+| "The AI is reliable enough, no human check is needed." | Name the person who validates and the confidence threshold, or have an approver accept the risk in writing. |
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the
 user's project (see `product-lifecycle`).
 
 - **Reads:** `pain_points`, `personas`, `insights`, `metrics`, process map.
-- **Writes:** `product/definition/brd-<use-case>.md`.
+- **Writes:** `product/definition/brd-<use-case>.md`, or `product/definition/challenge-<idea>.md`.
 - **Updates in `product.yaml`:** `use_cases` (`UC` IDs, priority, status); and adds its output under `artifacts.brd`.
-- **Feeds:** `prd`, `rice-prioritization`, `kpi-definition`.
+- **Feeds:** `prd`, `rice-prioritization`, `kpi`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of
 asking again. Update only the keys above, keep stable IDs, never renumber or
@@ -87,13 +128,15 @@ user agrees. If it is not installed, name it and its plugin, then stop.
 
 - **Default:** `prd` to write the product requirements of the use case.
 - **If several use cases compete:** `rice-prioritization` to rank them first.
-- **To measure the business value:** `kpi-definition` (`data` plugin).
+- **After a challenge that ends in "learn first":** `user-interviews` to get the missing evidence.
+- **To measure the business value:** `kpi` (`data` plugin).
 
 ## References
 
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail
 - `references/quality-checklist.md`: criteria to check the output against before presenting it
 - `references/sources.md`: established frameworks and public references behind this skill
+- `references/challenge-template.md`: structure of the challenge note, with a short example
 - `references/template.md`: structure of the output
 
 Follow the template, match the example's level of detail, and run the

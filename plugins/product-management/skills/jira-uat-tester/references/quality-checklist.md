@@ -10,5 +10,5 @@
 - [ ] No production-changing action without approval.
 - [ ] Comment, transition and follow-ups shown and approved before writing to Jira.
 - [ ] Closed only on pass (or explicit user decision); transition name discovered, not assumed.
-- [ ] Out-of-scope defects go to `jira-bug` with "discovered while testing".
+- [ ] Out-of-scope defects go to `jira-ticket` with "discovered while testing".
 - [ ] Temporary files cleaned up; recap table given in the user's language.

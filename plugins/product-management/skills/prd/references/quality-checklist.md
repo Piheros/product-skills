@@ -15,6 +15,7 @@ Use before sharing a PRD. Every "no" becomes an open question or an edit.
 ## Requirements
 - [ ] Requirements have stable IDs and a priority (Must / Should / Could).
 - [ ] Each Must has testable acceptance criteria (Given / When / Then).
+- [ ] Each requirement passed the drop / reuse / configure / build check.
 - [ ] Requirements describe behavior, not implementation.
 - [ ] Error, empty and edge cases are covered.
 - [ ] Non-functional needs are covered: performance, accessibility, privacy,

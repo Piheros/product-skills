@@ -1,6 +1,6 @@
 ---
 name: process-mapping
-description: Map an existing business process as it is today: actors, steps, handoffs, data, tools and pain points. Use when asked to map, document or diagnose a current (as-is) process or workflow before designing a solution.
+description: "Map an existing business process as it is today: actors, steps, handoffs, data, tools and pain points. Use when asked to map, document or diagnose a current (as-is) process or workflow before designing a solution."
 ---
 
 # Current process mapping

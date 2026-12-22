@@ -9,8 +9,7 @@ from pptx import Presentation
 
 
 SKILLS = Path(__file__).resolve().parents[1] / "plugins" / "product-management" / "skills"
-COPIES = [SKILLS / name / "scripts" / "build_deck.py" for name in ("scoping-deck", "presentation-slides")]
-SCRIPT = COPIES[0]
+SCRIPT = SKILLS / "presentation-slides" / "scripts" / "build_deck.py"
 
 
 class DeckTest(unittest.TestCase):
@@ -54,10 +53,6 @@ class DeckTest(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("one to five items", result.stderr)
             self.assertFalse(target.exists())
-
-    def test_bundled_copies_are_identical(self):
-        contents = {path.read_bytes() for path in COPIES}
-        self.assertEqual(len(contents), 1, "build_deck.py copies have diverged")
 
 
 if __name__ == "__main__":

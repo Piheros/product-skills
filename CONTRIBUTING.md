@@ -2,13 +2,22 @@
 
 Issues and pull requests are welcome.
 
+## First, a mode or a new skill?
+
+Prefer a mode in an existing skill when it shares the same rules, sources or
+tool (for example market and feature modes in `competitive-analysis`). Create
+a new skill only when the deliverable and its method are different. In a skill
+with modes, keep `SKILL.md` short and put each mode's template and example in
+its own file in `references/`, read only when needed.
+
 ## Add a skill to an existing plugin
 
 1. Create `plugins/<plugin>/skills/<skill-name>/SKILL.md` with `name` and
    `description` front matter. Claude picks a skill from its description
    alone, so write it as a trigger: one sentence on what the skill does,
    then `Use when...` (or `Use to...`) with the words a user would type.
-   Keep it under 400 characters; rules belong in the body.
+   Keep it under 400 characters; rules belong in the body. Put it in double
+   quotes if it contains a colon, or the front matter is not valid YAML.
 2. Keep the folder self-contained: put scripts in `scripts/` and reference
    material in `references/` inside the skill folder, and refer to them with
    relative paths. Someone must be able to copy just this folder.
@@ -19,7 +28,8 @@ Issues and pull requests are welcome.
    IDs or proprietary assets.
 5. Add a `## Gotchas` section before `## Product context`: the places where
    Claude goes wrong with this skill. Start with the traps you know and add
-   a line each time a new one shows up in real use.
+   a line each time a new one shows up in real use. If Claude tends to skip
+   a step, add an `## Excuses to refuse` table: the excuse, and its answer.
 6. End `SKILL.md` with a `## Next step` section (before `## References`):
    the workflow it belongs to, the default next skill and the conditional
    ones. See any existing skill for the format.

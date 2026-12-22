@@ -48,7 +48,7 @@ If it does not exist, work standalone and offer to create it with
 
 ## Next step
 
-**Workflow:** Jira delivery (step 6 of 6), then Launch and measure. All workflows: `using-product-skills`.
+**Workflow:** Jira delivery (step 5 of 5), then Launch and measure. All workflows: `using-product-skills`.
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the

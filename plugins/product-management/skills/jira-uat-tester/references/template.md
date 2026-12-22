@@ -15,8 +15,8 @@
 **Proposed transition:** Closed (resolution Done) only if all required
 criteria pass; otherwise none.
 
-**Follow-ups:** bugs (`jira-bug`, "discovered while testing") and stories
-(`jira-user-story`) to create.
+**Follow-ups:** bugs (`jira-ticket`, "discovered while testing") and stories
+(`jira-ticket`) to create.
 
 ## Jira comment (after approval)
 

@@ -11,3 +11,4 @@ Use them to go deeper or to justify a method to stakeholders.
 | NIST, *AI Risk Management Framework (AI RMF 1.0)* (2023), nist.gov | Mapping, measuring and managing AI risks. |
 | Microsoft, *Guidelines for Human-AI Interaction* (Amershi et al., CHI 2019) | Human control points, error handling and confidence display. |
 | Eric Ries, *The Lean Startup* (2011) | Falsifiable hypotheses and experiment success criteria. |
+| Garry Tan, *gstack* (`/office-hours`), github.com/garrytan/gstack | Questioning the need before any solution is designed, which inspired the challenge mode. |

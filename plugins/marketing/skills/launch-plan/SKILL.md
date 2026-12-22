@@ -1,6 +1,6 @@
 ---
 name: launch-plan
-description: Build a go-to-market launch plan for a product or feature: launch tier, audience, positioning, messaging, channels, timeline, readiness checklist and success metrics. Use for launches, GTM plans or release communication plans.
+description: "Build a go-to-market launch plan for a product or feature: launch tier, audience, positioning, messaging, channels, timeline, readiness checklist and success metrics. Use for launches, GTM plans or release communication plans."
 ---
 
 # Launch plan

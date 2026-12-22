@@ -8,23 +8,22 @@
 **User:** Technicians lose their visit notes when there is no network in
 basements. Write the story for saving a report offline.
 
-**Claude:** Using `jira-user-story` to write the offline-save story.
+**Claude:** Using `jira-ticket` to write the offline-save story.
 
 *(The skill runs: duplicate search, parent epic "Offline mode", recap,
 creation after the user's yes: FN-142.)*
 
-**Claude, at the end:** Next step (Jira delivery, step 3 of 6):
-`jira-story-points-review` to challenge FN-142's 5 points against the other
+**Claude, at the end:** Next step (Jira delivery, step 2 of 5):
+`jira-review` to challenge FN-142's 5 points against the other
 stories of the epic. Go?
 
-## 2. Two skills fit
+## 2. One skill, two modes
 
 **User:** Can you look at how other field-service apps handle offline mode?
 
-**Claude:** This could be `competitive-analysis` (the whole market and
-Fieldnote's positioning) or `feature-benchmark` (how 4-6 competitors
-implement offline mode, screen by screen). I recommend `feature-benchmark`
-because you asked about one feature. Which one?
+**Claude:** Using `competitive-analysis` in feature mode, because you asked
+about one feature: how 4-6 competitors implement offline mode, screen by
+screen.
 
 ## 3. A workflow fits
 
@@ -34,9 +33,9 @@ backlog.
 **Claude:** Plan (Jira delivery), one step at a time, with your OK between
 steps:
 
-1. `jira-epic`: epic "Offline mode" with scope and planned breakdown
-2. `jira-user-story`: one story per Must requirement (R1-R4)
-3. `jira-story-points-review`: estimates challenged before sprint planning
+1. `jira-ticket`: epic "Offline mode" with scope and planned breakdown
+2. `jira-ticket`: one story per Must requirement (R1-R4)
+3. `jira-review`: estimates challenged before sprint planning
 
 Already available: `prd-offline-reports.md` (R1-R6), personas P1-P2.
 Start with step 1?
@@ -55,3 +54,11 @@ designer. Want that list?
 **User:** Rename the `sync.ts` helpers to camelCase.
 
 **Claude:** *(Does the refactor. No skill is mentioned.)*
+
+## 6. Two skills fit
+
+**User:** The boss wants a chatbot for technicians. Can you write it up?
+
+**Claude:** This could be `brd` in challenge mode (six questions to check the
+need first) or `prd` (the requirements straight away). I recommend `brd`
+because nothing shows the need yet. Which one?

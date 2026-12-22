@@ -37,6 +37,16 @@ result, and add a line here whenever a new one shows up.
 - Invented reach or effort figures. Ask, or use a labeled estimate with low confidence.
 - Presenting the score as the decision. Must-dos, dependencies and strategic bets sit outside RICE.
 
+## Excuses to refuse
+
+Reasons that sound sensible for skipping a step, and the answer to give.
+
+| Excuse | Answer |
+|---|---|
+| "Nobody knows the reach, so I'll put 1,000." | Ask, or show a range with 50% confidence and how the rank changes across it. |
+| "This one is strategic, give it impact 3." | Impact is measured against the agreed goal. Show strategic bets apart, without touching the score. |
+| "The ranking looks wrong, let's adjust the scores." | Change an input only with new evidence. Otherwise keep the score and explain the exception. |
+
 ## Product context
 
 This skill is one link in a chain that shares `product/product.yaml` in the
@@ -62,7 +72,7 @@ with the IDs, keys or files it will reuse, and start it only after the
 user agrees. If it is not installed, name it and its plugin, then stop.
 
 - **Default:** `roadmap` to place the ranked features in Now / Next / Later.
-- **If the top item is ready to deliver:** `jira-epic`.
+- **If the top item is ready to deliver:** `jira-ticket`.
 
 ## References
 

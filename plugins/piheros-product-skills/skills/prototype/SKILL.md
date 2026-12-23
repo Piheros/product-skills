@@ -84,7 +84,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **Default, after a build:** `ux-heuristic-review` to review the prototype's usability.
 - **After an alignment:** `prototype-to-video` to record a demo.

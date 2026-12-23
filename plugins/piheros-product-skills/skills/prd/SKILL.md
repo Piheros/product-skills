@@ -85,7 +85,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **If the need itself is in doubt:** `brd` in challenge mode.
 - **Default:** `jira-ticket` to turn the requirements into an epic, then stories.

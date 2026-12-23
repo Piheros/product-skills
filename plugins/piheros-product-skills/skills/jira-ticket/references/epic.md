@@ -98,7 +98,7 @@ story points. Re-read each epic and check the five fields; fix any that was
 not taken. Then show:
 
 ```
-Epic created: [FN-12](https://<site>.atlassian.net/browse/FN-12) "[FN] Offline reporting" · Initiative FN-1 · FUNCTIONAL / BUILD · Sam Lee
+Epic created: [FN-12](link-to-FN-12) "[FN] Offline reporting" · Initiative FN-1 · FUNCTIONAL / BUILD · Sam Lee
 ```
 
 and offer to create the stories under it with `references/story.md`.

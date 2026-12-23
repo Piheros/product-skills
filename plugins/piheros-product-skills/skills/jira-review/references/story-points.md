@@ -85,7 +85,7 @@ by epic or person by person.
 
 | Key | Title | Assignee | Current | Suggested | Verdict | Known · Deps · Effort | Reason |
 |---|---|---|---|---|---|---|---|
-| [FN-44](https://<site>.atlassian.net/browse/FN-44) | Sync pending reports… | Alex Martin | 2 | 3 | Under-estimated | some · a few · ~2 days | retry and conflict rules, sibling FN-43 (similar) is 3 |
+| [FN-44](link-to-FN-44) | Sync pending reports… | Alex Martin | 2 | 3 | Under-estimated | some · a few · ~2 days | retry and conflict rules, sibling FN-43 (similar) is 3 |
 
 ### Totals
 | Scope | Current | Suggested |

@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.7] - 2026-12-23
+
+### Changed
+- Removed install steps, tool names, variables and web addresses from the
+  plugin text, as the plugin directory requires. Installation steps stay in
+  the repository README.
+- The Jira skills now save the team setup only in `product/jira-team.json`, in
+  your project. If your setup was in the plugin data folder, copy the file
+  there or answer the setup question again.
+
 ## [0.9.6] - 2026-12-23
 
 ### Changed

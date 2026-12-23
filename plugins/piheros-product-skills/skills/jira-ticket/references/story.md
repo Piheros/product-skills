@@ -63,7 +63,7 @@ what the story deliberately does not cover.
 - **Exact prompts:** the text to type word for word, in backticks, in the
   users' real language; never a paraphrase like "ask about sales".
 - For a story without chat (screen, API, data, infra): exact steps (clicks,
-  values, request, command).
+  values, request).
 - Observable expected result (text shown, chart, figure, HTTP code, error
   message), never "it works".
 - Checklist format, so the tester can tick it during UAT; these tests feed
@@ -160,7 +160,7 @@ To set in sprint planning: FN-44 (story points, assignee, sprint).
 
 ## Import from a file
 
-Read the CSV or Excel file (Python `csv` or `openpyxl`), map the columns
+Read the CSV or Excel file, map the columns
 (epic, title, context, story, criteria, priority, type label, points,
 assignee, sprint), list missing mandatory values and ask for them at once,
 apply step 0 to each row, group by epic, show the full mapping, then create

@@ -8,7 +8,7 @@
 | Prototype element | Target | Match | Change |
 |---|---|---|---|
 | `#2563eb` buttons | `color.action.primary` | Partial | Replace hard-coded color |
-| 14 px body text | `font.body.md` (16 px) | No | Increase, check layouts |
+| 14 px body text | `font-body-medium` (16 px) | No | Increase, check layouts |
 | Custom status pill | `Badge` component | Yes | Swap component |
 | Offline banner | none | Missing | Ask designer; keep neutral |
 

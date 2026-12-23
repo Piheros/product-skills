@@ -26,7 +26,7 @@ Plan (<workflow name>), one step at a time, with your OK between steps:
 2. <skill>: <deliverable>
 3. <skill>: <deliverable>
 Already available: <files, IDs or keys found in the context>.
-Missing: <skill>, skipped unless you install it.
+Missing: <skill>, skipped unless you add it.
 Start with step 1?
 ```
 

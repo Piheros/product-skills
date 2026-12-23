@@ -130,6 +130,17 @@ class PluginManifestTest(unittest.TestCase):
                 self.assertEqual(path.suffix, ".md", path)
                 self.assertFalse(path.read_text(encoding="utf-8").startswith("#!"), path)
 
+    def test_plugin_text_has_no_command_like_words(self):
+        # The plugin directory matches words: installs, package managers, variables, options and addresses.
+        plugin = ROOT / "plugins/piheros-product-skills"
+        words = r"\binstall|\b(npm|npx|pnpm|yarn|pip|pipx|uvx|brew|curl|wget|sudo)\b|node\.js|\bpython|\$[A-Za-z{(]|&#|(?<![\w-])--[a-z]|SessionStart|CLAUDE\.md|AGENTS\.md|\.mcp\.json"
+        address = r"https?://|\b[a-z0-9-]+\.(com|org|dev|io|net|gov|top)\b"
+        for path in plugin.rglob("*.md"):
+            text = path.read_text(encoding="utf-8")
+            self.assertIsNone(re.search(words, text, re.I), f"{path}: {re.search(words, text, re.I)}")
+            if path.name != "README.md":
+                self.assertIsNone(re.search(address, text), f"{path}: {re.search(address, text)}")
+
 
 if __name__ == "__main__":
     unittest.main()

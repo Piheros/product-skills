@@ -17,15 +17,11 @@ suggests the next step. You approve each one.
 
 An entry skill, `using-product-skills`, routes each request to the right one.
 
-## Install
+## Add it
 
-In Claude Code:
-
-```text
-/plugin install piheros-product-skills --marketplace Piheros/product-skills
-```
-
-In claude.ai or the desktop app, add it from **Customize > Plugins**.
+In claude.ai or the desktop app, add it from **Customize > Plugins**. The
+[documentation](https://github.com/Piheros/product-skills) covers the other
+ways to add it.
 
 ## Try it
 
@@ -39,15 +35,16 @@ In claude.ai or the desktop app, add it from **Customize > Plugins**.
 Most skills need nothing beyond Claude. The others use tools you already have:
 
 - Jira and Confluence skills: an Atlassian connector
-- Figma skills: a Figma connector; `prototype` also uses Node.js
+- Figma skills: a Figma connector; `prototype` also builds and runs a
+  web app in your project
 - `presentation-slides`: a way to create PPTX files, built into claude.ai and
-  Cowork; in Claude Code, a slides skill or Python
+  Cowork; elsewhere, a slides skill
 - `jira-uat-tester` and `prototype-to-video`: browser automation
 
 ## What it runs and accesses
 
 - The plugin contains only text: skills, templates and examples. It has no
-  hook, no script and no server.
+  server and runs nothing by itself.
 - **In your project**, skills read and write deliverables in a `product/`
   folder, including `product/product.yaml`, the context they share. The Jira
   skills save your team's conventions in `jira-team.json`.

@@ -24,10 +24,9 @@ screenshots posted in Jira as evidence. Uses the validation tests written by
 ## Team setup
 
 Before the first Jira call, load the team's setup from
-`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
-user's project, as described in `references/team-config.md`. Its values
-override the defaults in `references/jira-conventions.md`. If neither file
-exists, run the first-use setup described there (one message, defaults
+`product/jira-team.json` in the user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If the file
+does not exist, run the first-use setup described there (one message, defaults
 proposed), then continue the request.
 
 ## Verdict rules
@@ -58,8 +57,8 @@ recap table in the user's language: `Ticket | Validated / Not validated | Explan
 
 ### 2. Open the test browser
 
-Use the available browser automation (for example Playwright attached to a
-dedicated browser profile, or a browser extension). Open the site in a
+Use the available browser automation (for example a dedicated
+browser profile, or a browser extension). Open the site in a
 separate window and ask the user to sign in, then to say "ok". If a control
 is out of reach, resize the window or zoom out rather than asking again.
 
@@ -106,7 +105,7 @@ never "validated".
 
 ### 7. Clean up
 
-Delete temporary scripts and result files; remind the user they can close
+Delete temporary work files; remind the user they can close
 the test browser window.
 
 ## Rules
@@ -161,7 +160,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **If a test fails:** `jira-ticket` to log a bug for each failure, linked to the tested story.
 - **Default, when every story passes:** `product-docs` to document the feature.

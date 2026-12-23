@@ -92,7 +92,7 @@ user's project (see `product-lifecycle`).
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **Default:** `using-product-skills` to pick the workflow that closes the first open gate.
 

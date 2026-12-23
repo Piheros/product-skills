@@ -292,9 +292,8 @@ requests from GitHub when those connectors are available.
   and make sure you have the rights to use them.
 - The Jira skills ask once for your team's conventions (product codes,
   labels, estimation scale), proposing the defaults of
-  `references/jira-conventions.md`, and save them in `jira-team.json`: in the
-  plugin's data folder, or in `product/` in your project to share it with the
-  team. See `references/team-config.md` in any Jira skill.
+  `references/jira-conventions.md`, and save them in
+  `product/jira-team.json` in your project, shared with the team. See `references/team-config.md` in any Jira skill.
 - Any write to an external tool (Jira, Confluence, Figma, deployment) asks for
   explicit confirmation first. Never paste credentials into a chat.
 

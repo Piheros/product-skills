@@ -92,7 +92,7 @@ available, cite the ticket in Useful links and ask for a manual link.
 Re-read the ticket and fix any field that was not taken. Then show:
 
 ```
-Bug created: [FN-81](https://<site>.atlassian.net/browse/FN-81) Sync returns a 504 after 30 s with more than 20 photos (prod) · Epic FN-30 · Highest
+Bug created: [FN-81](link-to-FN-81) Sync returns a 504 after 30 s with more than 20 photos (prod) · Epic FN-30 · Highest
 ```
 
 If the priority is Urgent, remind the user to alert the team directly too.

@@ -78,7 +78,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **After a market analysis:** `competitive-analysis` in feature mode, for one feature worth a closer look.
 - **Default:** `prd` to write the requirements with the patterns to reuse or avoid.

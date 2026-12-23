@@ -6,7 +6,7 @@
 - **Title:** `[FN] Back - Sync returns a 504 after 30 s with more than 20 photos (prod)`
 - **Parent:** FN-30 `[FN] Run & maintenance` · **Priority:** Highest -
   technicians hit it daily, partial workaround · **Link:** discovered while
-  testing → [FN-44](https://<site>.atlassian.net/browse/FN-44) "Sync pending
+  testing → [FN-44](link-to-FN-44) "Sync pending
   reports automatically" · **SP / label (optional):** 3 · `RUN`
 
 ```markdown
@@ -31,5 +31,5 @@ splits the visit history.
 
 ## Useful links
 - Gateway logs 12/03 3:02 pm · test report with 25 photos attached
-- Discovered while testing [FN-44](https://<site>.atlassian.net/browse/FN-44)
+- Discovered while testing [FN-44](link-to-FN-44)
 ```

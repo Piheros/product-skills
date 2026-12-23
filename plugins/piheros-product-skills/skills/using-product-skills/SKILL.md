@@ -53,7 +53,7 @@ workflow", do that.
 | Plan a launch | `launch-plan` |
 | Write release notes | `release-notes` |
 
-If a skill is not installed (skills can be copied one by one), name it and
+If a skill is not available (skills can be copied one by one), name it and
 continue without it.
 
 When two skills fit, ask one question with both options and your

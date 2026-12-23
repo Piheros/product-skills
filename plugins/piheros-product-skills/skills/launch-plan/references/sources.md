@@ -7,4 +7,4 @@ Use them to go deeper or to justify a method to stakeholders.
 |---|---|
 | April Dunford, *Obviously Awesome* (2019) | Positioning before messaging. |
 | Geoffrey A. Moore, *Crossing the Chasm* (1991) | Positioning statement and target segment focus. |
-| Pragmatic Institute, *Pragmatic Framework*, pragmaticinstitute.com | Launch, enablement and go-to-market activities. |
+| Pragmatic Institute, *Pragmatic Framework* | Launch, enablement and go-to-market activities. |

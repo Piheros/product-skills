@@ -21,7 +21,7 @@ example by replacing participants with codes like U1.
 - Deliverables and shared context are saved in your own project, in a
   `product/` folder.
 - Your team's Jira conventions are saved in a `jira-team.json` file, in the
-  plugin's data folder on your side or in `product/`.
+  same folder.
 
 These files stay until you delete them. The author has no access to them and
 keeps no copy.

@@ -14,10 +14,9 @@ getting an explicit "yes".
 ## Team setup
 
 Before the first Jira call, load the team's setup from
-`${CLAUDE_PLUGIN_DATA}/jira-team.json` or `product/jira-team.json` in the
-user's project, as described in `references/team-config.md`. Its values
-override the defaults in `references/jira-conventions.md`. If neither file
-exists, run the first-use setup described there (one message, defaults
+`product/jira-team.json` in the user's project, as described in `references/team-config.md`. Its values
+override the defaults in `references/jira-conventions.md`. If the file
+does not exist, run the first-use setup described there (one message, defaults
 proposed), then continue the request.
 
 ## Step 1: which type?
@@ -157,7 +156,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **After an epic:** `jira-ticket` again, to write the stories of the planned breakdown.
 - **Default, after stories:** `jira-review` to challenge the estimates before sprint planning.

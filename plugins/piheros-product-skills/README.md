@@ -40,23 +40,20 @@ Most skills need nothing beyond Claude. The others use tools you already have:
 
 - Jira and Confluence skills: an Atlassian connector
 - Figma skills: a Figma connector; `prototype` also uses Node.js
-- `presentation-slides`: Python 3.10+ with `python-pptx`
+- `presentation-slides`: a way to create PPTX files, built into claude.ai and
+  Cowork; in Claude Code, a slides skill or Python
 - `jira-uat-tester` and `prototype-to-video`: browser automation
 
 ## What it runs and accesses
 
-- **At session start** (Claude Code and Cowork), a hook prints one text file
-  bundled with the plugin, `hooks/session-start.json`, so Claude knows which
-  skill fits which request. It runs no script and uses no network.
+- The plugin contains only text: skills, templates and examples. It has no
+  hook, no script and no server.
 - **In your project**, skills read and write deliverables in a `product/`
   folder, including `product/product.yaml`, the context they share. The Jira
   skills save your team's conventions in `jira-team.json`.
-- **With `presentation-slides`**, Claude runs the bundled Python script
-  `build_deck.py` to create the PPTX file locally.
 - **With your connectors**, Claude reads Jira, Confluence or Figma, and writes
   there only after you approve the exact change.
-- The plugin has no server, no analytics and no tracking. It sends nothing to
-  its author.
+- No analytics and no tracking. The plugin sends nothing to its author.
 
 ## Links
 

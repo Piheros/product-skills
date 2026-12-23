@@ -6,10 +6,12 @@ description: "Create a presentation (PPTX) from a brief, or restyle an existing 
 # Presentation slides
 
 For a new deck, identify audience, objective, sources and language. Propose a
-story and create a JSON specification following `references/deck-format.md`
-in this skill's folder. Generate a neutral PPTX with this skill's
-`scripts/build_deck.py`; report
-the result and unresolved facts. Do not invent figures, quotations or images.
+story as a slide-by-slide outline following `references/deck-format.md`, and
+get the user's OK on it. Then build the PPTX with the presentation tools
+available in the session (a slides skill or connector, or code you write for
+this deck), and check the rendered slides. If nothing can create a PPTX,
+deliver the outline in Markdown and say so. Report unresolved facts. Do not
+invent figures, quotations or images.
 
 ## Scoping deck
 
@@ -18,15 +20,13 @@ context. By default cover: objective, current workflow, pain points, vision,
 personas, use cases, MVP scope, architecture, data, business rules, KPIs,
 roadmap, decisions, next steps and closing. Adapt the sequence to the
 request, mark assumptions and missing evidence, and never invent business
-facts. `references/example-deck.json` is a scoping deck.
+facts. `references/example.md` is a scoping deck.
 
 ## Restyling
 
 For restyling, inspect the source file and ask for the target visual guidance.
-The bundled generator creates new simple slides and does not restyle existing
-files or preserve their geometry, animations, charts or embedded objects.
-Use appropriate available tools only if they can satisfy the requested scope;
-otherwise explain the limitation and offer a neutral reconstruction after
+Use the available tools only if they can keep what must not change (geometry,
+animations, charts, embedded objects); otherwise explain the limitation and offer a neutral reconstruction after
 approval. Preserve the source and verify the resulting slides visually when
 possible. Use only fonts, logos and images supplied or authorized by the user.
 
@@ -35,11 +35,11 @@ possible. Use only fonts, logos and images supplied or authorized by the user.
 Known failure points for this skill. Check them before presenting the
 result, and add a line here whenever a new one shows up.
 
-- Claiming the bundled generator restyles an existing file: it only builds new, simple slides.
+- Restyling with a tool that drops animations, charts or embedded objects, without saying so.
 - Fonts, logos or images the user did not supply or authorize.
 - Invented figures, quotations, images or business facts. Mark them as missing evidence.
-- Promising a branded visual identity: the bundled generator is neutral.
-- Reporting the deck as done before `scripts/build_deck.py` ran without error and the result was reviewed.
+- Promising a branded visual identity without visual guidance: the default layout is neutral.
+- Reporting the deck as done before the file opens without error and the slides were checked visually.
 
 ## Product context
 
@@ -47,7 +47,7 @@ This skill is one link in a chain that shares `product/product.yaml` in the
 user's project (see `product-lifecycle`).
 
 - **Reads:** any key relevant to the deck's topic; for a scoping deck, `product`, `pain_points`, `personas`, `use_cases`, `requirements`, `metrics` and `roadmap`.
-- **Writes:** `product/presentations/<name>.pptx` and its JSON (`product/definition/scoping-deck.pptx` for a scoping deck).
+- **Writes:** `product/presentations/<name>.pptx` (`product/definition/scoping-deck.pptx` for a scoping deck).
 - **Updates in `product.yaml`:** `artifacts`; and adds its output under `artifacts.presentation-slides`.
 - **Feeds:** `product-docs`, `jira-ticket` (scoping deck).
 
@@ -71,8 +71,7 @@ user agrees. If it is not installed, name it, then stop.
 
 ## References
 
-- `references/deck-format.md`: JSON format for the slide generator
-- `references/example-deck.json`: example input for the slide generator
+- `references/deck-format.md`: slide types, limits and neutral layout
 - `references/example.md`: worked example on a fictional product, showing the expected level of detail
 - `references/quality-checklist.md`: criteria to check the output against before presenting it
 - `references/sources.md`: established frameworks and public references behind this skill

@@ -1,8 +1,5 @@
 import json
-import os
 import re
-import runpy
-import subprocess
 import unittest
 from pathlib import Path
 
@@ -113,24 +110,6 @@ class EntrySkillTest(unittest.TestCase):
         for name in set(re.findall(r"`([a-z]+(?:-[a-z]+)+)`", text)):
             self.assertIn(name, SKILL_NAMES, f"workflows.md: unknown skill {name}")
 
-    def test_session_start_hook_outputs_valid_json(self):
-        plugin = ROOT / "plugins/piheros-product-skills"
-        command = json.loads((plugin / "hooks/hooks.json").read_text())["hooks"]["SessionStart"][0]["hooks"][0]["command"]
-        out = subprocess.run(
-            ["bash", "-c", command], env={**os.environ, "CLAUDE_PLUGIN_ROOT": str(plugin)},
-            capture_output=True, text=True, check=True,
-        ).stdout
-        context = json.loads(out)["hookSpecificOutput"]["additionalContext"]
-        self.assertIn("## Route the request", context)
-        self.assertIn("`jira-ticket`", context)
-        self.assertNotIn("## Workflows", context)
-        self.assertLess(len(context), 4000)
-
-    def test_session_start_context_is_up_to_date(self):
-        built = runpy.run_path(str(ROOT / "scripts/build_hook_context.py"))["build"]()
-        current = (ROOT / "plugins/piheros-product-skills/hooks/session-start.json").read_text(encoding="utf-8")
-        self.assertEqual(current, built, "run: python scripts/build_hook_context.py")
-
 
 class PluginManifestTest(unittest.TestCase):
     def test_marketplace_and_plugin_versions_match(self):
@@ -141,6 +120,15 @@ class PluginManifestTest(unittest.TestCase):
             self.assertEqual(manifest["name"], entry["name"])
             versions |= {entry["version"], manifest["version"]}
         self.assertEqual(len(versions), 1, versions)
+
+    def test_plugin_ships_only_text_and_its_icon(self):
+        # The plugin directory refuses hooks, scripts and package lists from community plugins.
+        plugin = ROOT / "plugins/piheros-product-skills"
+        allowed = {".claude-plugin/plugin.json", ".claude-plugin/icon.png"}
+        for path in plugin.rglob("*"):
+            if path.is_file() and str(path.relative_to(plugin)) not in allowed:
+                self.assertEqual(path.suffix, ".md", path)
+                self.assertFalse(path.read_text(encoding="utf-8").startswith("#!"), path)
 
 
 if __name__ == "__main__":

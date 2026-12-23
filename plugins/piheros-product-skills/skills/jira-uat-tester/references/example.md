@@ -21,7 +21,7 @@ validated. **Transition:** none, status unchanged.
 **Proposed comment:**
 
 ```
-@Alex Martin Not validated on staging.
+`@Alex Martin` Not validated on staging.
 
 Scenarios tested
 - Offline save of TEST-001 → "Waiting to sync", listed first in My reports (OK)

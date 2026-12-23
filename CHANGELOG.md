@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.3] - 2026-12-23
+
+### Changed
+- The plugin is now displayed as "Product Lifecycle Skills". Its technical name,
+  `piheros-product-skills`, and the install command stay the same.
+
 ## [0.9.2] - 2026-12-23
 
 ### Changed

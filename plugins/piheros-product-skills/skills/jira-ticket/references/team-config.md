@@ -7,15 +7,9 @@ same file ships in each Jira skill so every folder stays self-contained.
 
 ## Where the setup lives
 
-Look for `jira-team.json` in this order and use the first one found:
-
-1. The path given in `SKILL.md` under **Team setup** (the plugin's data
-   folder, kept across plugin updates). If that path still reads
-   `${CLAUDE_PLUGIN_DATA}` literally, the skill runs outside the plugin
-   (copied folder, claude.ai zip): skip it.
-2. `product/jira-team.json` in the user's project, next to `product.yaml`.
-
-If both exist, the project file wins: it is the team's shared version.
+Look for `product/jira-team.json` in the user's project, next to
+`product.yaml`. It is the team's shared version. To reuse the setup in
+another project, copy the file there.
 
 ## First use (no file found)
 
@@ -27,8 +21,8 @@ Do not stop the user's request for a long questionnaire.
    default from `jira-conventions.md` as the proposed answer: product code(s),
    title format, story type labels, epic type and phase labels, estimation
    scale and cap, ticket language.
-3. Show the resulting JSON and save it only after the user agrees, at the
-   first location that works. If nothing can be written (claude.ai), show
+3. Show the resulting JSON and save it only after the user agrees, in
+   the `product/` folder. If nothing can be written (claude.ai), show
    the JSON so the user can keep it, and apply it for this conversation.
 4. Then continue the original request.
 
@@ -50,7 +44,7 @@ each value.
 ```json
 {
   "version": 1,
-  "site": "<site>.atlassian.net",
+  "site": "<your Jira site>",
   "projects": ["FN"],
   "products": { "FN": "Fieldnote" },
   "ticket_language": "English",

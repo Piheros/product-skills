@@ -21,7 +21,7 @@ network: late report rate under 1% (K2) by the end of Q2.
 ## Scope
 **In:** offline save, automatic sync, offline photos, sync conflict message.
 **Out:** offline customer history; editing submitted reports
-([FN-51](https://<site>.atlassian.net/browse/FN-51)).
+([FN-51](link-to-FN-51)).
 
 ## Planned breakdown
 - [FN] Front - Save a visit report without network

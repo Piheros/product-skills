@@ -14,7 +14,7 @@ Check before suggesting a skill, a workflow or a next step.
 - [ ] The planned steps come from `references/workflows.md`.
 - [ ] Steps already covered by existing files, IDs or Jira keys are skipped
       and named.
-- [ ] Skills that are not installed are named, not silently dropped.
+- [ ] Skills that are not available are named, not silently dropped.
 
 ## Handoffs
 - [ ] The next step is suggested in one line, with what it will reuse.

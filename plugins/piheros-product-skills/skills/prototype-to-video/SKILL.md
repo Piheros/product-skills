@@ -12,7 +12,7 @@ interaction steps. Never record secrets or personal data.
 
 With available tools, record reproducible browser interactions and assemble
 the clips, titles and optional music in the user's project. The agent may
-use Playwright and a video editor such as Remotion when installed or approved;
+use the browser automation and video editing tools already available;
 no recording or editing template is bundled. Verify the rendered video plays
 and check its duration, legibility, audio and key moments. Report the output
 path, sources, assumptions and checks not performed. Do not publish without
@@ -50,7 +50,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **Default:** `launch-plan` to use the video in the launch.
 - **To embed the demo in a deck:** `presentation-slides`.

@@ -69,7 +69,7 @@ If it does not exist, work standalone and offer to create it with
 
 When the deliverable is approved, suggest the next skill in one line,
 with the IDs, keys or files it will reuse, and start it only after the
-user agrees. If it is not installed, name it, then stop.
+user agrees. If it is not available, name it, then stop.
 
 - **Default:** `process-mapping` to map the current process and its pain points from the insights.
 - **If the process is already known:** `personas` to group the interviewees into personas.

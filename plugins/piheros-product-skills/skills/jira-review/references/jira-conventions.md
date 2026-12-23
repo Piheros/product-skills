@@ -229,6 +229,6 @@ Hold.
 - Any scope added to or removed from the current sprint is announced in the
   daily.
 - Ticket references in descriptions are clickable links
-  (`[FN-42](https://<site>.atlassian.net/browse/FN-42)`), never bare keys.
+  (`[FN-42](link-to-FN-42)`), never bare keys.
 - Write descriptions in Markdown, ticket content in English (or the team's
   agreed language), and never create or edit without an explicit "yes".

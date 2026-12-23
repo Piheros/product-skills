@@ -53,7 +53,7 @@ reports").
   - Expected: all 50 listed; the 51st shows the storage warning
 
 ## Useful links
-- Mockup "Report - offline states" · PRD R1 · [FN-9](https://<site>.atlassian.net/browse/FN-9) local storage encryption
+- Mockup "Report - offline states" · PRD R1 · [FN-9](link-to-FN-9) local storage encryption
 ```
 
 ## 2. Non-functional story (`RUN`)

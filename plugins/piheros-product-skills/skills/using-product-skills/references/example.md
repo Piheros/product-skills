@@ -44,7 +44,7 @@ Start with step 1?
 
 **User:** Turn the PRD into screens.
 
-**Claude:** That is `figma-screen-builder`, which is not installed here. Without
+**Claude:** That is `figma-screen-builder`, which is not available here. Without
 it, I can list the screens and states each requirement needs, as input for your
 designer. Want that list?
 

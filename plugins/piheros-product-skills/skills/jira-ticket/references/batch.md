@@ -94,7 +94,7 @@ partial failure, list created vs failed and offer to retry the failures.
 
 ## Import from a file
 
-Read the file (Python `csv`, or `openpyxl` for .xlsx), map the columns
+Read the file (CSV or Excel), map the columns
 (type, title, description, parent, priority, deadline), then follow the
 steps above.
 

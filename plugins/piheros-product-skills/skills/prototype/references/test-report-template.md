@@ -1,6 +1,6 @@
 # Prototype test report
 
-**Build:** command, result, warnings.
+**Build:** result, warnings.
 **Date:** YYYY-MM-DD
 
 | Route | Loads | Interactions tested | Visual check vs frame | Accessibility | Result |

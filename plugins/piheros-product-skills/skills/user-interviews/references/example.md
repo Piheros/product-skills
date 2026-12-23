@@ -3,7 +3,7 @@
 > Fictional example for "Fieldnote", an invented app for field technicians.
 
 **Research goal:** decide whether offline reporting is the top priority for
-Q1. **Participants:** 8 field technicians (`U1`-`U8`), 3 regions, 2-15 years
+Q1. **Participants:** 8 field technicians (`U1` to `U8`), 3 regions, 2-15 years
 of experience, interviewed 3-14 November 2026.
 
 | ID | Insight | Evidence | Contradicting | Confidence |

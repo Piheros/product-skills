@@ -25,7 +25,7 @@ from 9% to under 1% of visits within one quarter of launch.
   - *Sourced:* 9.2% of reports created in October were submitted more than
     4 hours after the visit (product analytics, 2026-11-05).
   - *Sourced:* 7 of 8 interviewed technicians cited "no signal on site" as
-    their top frustration (interviews `U1`-`U8`, November 2026).
+    their top frustration (interviews `U1` to `U8`, November 2026).
   - *Hypothesis:* late reports delay customer invoicing by about one day.
 
 ## 3. Goals and non-goals

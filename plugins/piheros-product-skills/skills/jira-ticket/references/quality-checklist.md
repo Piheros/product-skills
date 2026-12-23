@@ -32,7 +32,7 @@ Run the section of the ticket type; for a batch, run "Batch" plus each type.
 - [ ] **Valuable:** the "so that" names a real user, business or operational benefit.
 - [ ] **Estimable:** the team has enough information to size it.
 - [ ] **Small:** one person, at most 8 points; otherwise split into sibling stories.
-- [ ] **Testable:** every acceptance criterion is observable and pass/fail.
+- [ ] **Testable:** every acceptance criterion is observable, with a clear pass or fail.
 
 ### Acceptance criteria and tests
 - [ ] Given / When / Then, one checkbox per criterion, describing a state reached.

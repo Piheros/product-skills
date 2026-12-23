@@ -1,7 +1,7 @@
 {
   "name": "piheros-product-skills",
   "displayName": "Product Lifecycle Skills",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "description": "23 skills that run the product lifecycle with you: user interviews, personas, BRDs, PRDs, prioritization, roadmaps, OKRs, KPIs, Jira tickets, Figma prototypes, UX reviews, slides and launch plans. Each skill hands its work to the next.",
   "author": {
     "name": "Pierre Pavlovic",
@@ -9,6 +9,7 @@
   },
   "homepage": "https://github.com/Piheros/product-skills",
   "repository": "https://github.com/Piheros/product-skills",
+  "privacyPolicyUrl": "https://github.com/Piheros/product-skills/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "product-management",

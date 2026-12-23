@@ -146,7 +146,7 @@ user's project (see `product-lifecycle`).
 
 - **Reads:** `backlog.stories`, `prototype`.
 - **Writes:** `product/launch/uat-<issue-key>.md`; Jira comments, attachments and transitions (after approval).
-- **Updates in `product.yaml`:** `backlog.stories[].uat` (pass / fail / blocked, date); and adds its output under `artifacts.jira-uat-tester`.
+- **Updates in `product.yaml`:** `backlog.stories[].uat` (result: pass, fail or blocked; with the date); and adds its output under `artifacts.jira-uat-tester`.
 - **Feeds:** `jira-ticket` (follow-ups), `launch-plan`, `release-notes`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of

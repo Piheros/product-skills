@@ -1,7 +1,7 @@
 # Interview synthesis: <research topic>
 
 **Research goal:** ...
-**Participants:** `U1`-`Un` (profiles, no names), dates, interviewer(s).
+**Participants:** `U1` to `Un` (profiles, no names), dates, interviewer(s).
 
 ## Key insights
 

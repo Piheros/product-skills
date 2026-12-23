@@ -6,7 +6,7 @@
 
 | # | Acceptance criterion | Prompt or steps | Expected | Observed (with figures) | Evidence | Result |
 |---|---|---|---|---|---|---|
-| AC1 | | | | | screenshot ref | Pass / Fail / Not testable |
+| AC1 | | | | | screenshot ref | Pass, fail or not testable |
 
 **Summary:** X passed, Y failed, Z not testable.
 

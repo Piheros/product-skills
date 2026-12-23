@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.2] - 2026-12-23
+
+### Changed
+- Reworded result labels and ID ranges in a few files that the plugin
+  directory's checks misread as shell commands. No change in behavior.
+
 ## [0.9.1] - 2026-12-23
 
 The plugin now contains only text files, as Anthropic's plugin directory

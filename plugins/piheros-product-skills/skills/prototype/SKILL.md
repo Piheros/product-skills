@@ -16,23 +16,24 @@ Identify the target Figma page or frames, project folder and desired
 behaviors. Read Figma without modifying the source. Inventory screens, links,
 styles and supplied assets, and create a mapping from frames to routes with
 `references/frame-mapping-template.md` (see `references/build-example.md`).
-Generate an accessible interactive app in the user's project using its
-existing stack, or a suitable React and TypeScript setup if requested. No
-template is bundled. Use only authorized assets and mark mock data.
+Write an accessible interactive web app in the user's project, with the
+technology the project already uses or the one the user chooses. No template
+is bundled. Use only authorized assets and mark mock data.
 
 Implement navigation, relevant interactions, a frame gallery and guided
 journeys when requested. Do not invent business behavior. For sync or
 modification, preserve unrelated code and identify changed frames.
-Test builds and representative interactions; compare screenshots with source
+Test the app and representative interactions; compare screenshots with source
 frames where tooling permits and report measurements, skipped frames and
 differences. Do not claim pixel fidelity without visual comparison. Write results with
 `references/test-report-template.md` and check
 `references/quality-checklist.md` before reporting.
 
-Deploy only on explicit approval after showing destination and cost-impacting
-resources. Never request tokens in chat or commit them. A client-side
-password is not access control; use hosting authentication for private data.
-Report local paths, tested routes, mocks, failures and any deployment URL.
+Put the prototype online only on explicit approval, after showing the
+destination and the resources that cost money. Never ask for access keys in
+chat or save them in the code. A password checked in the page is not access
+control; private data needs a real sign-in on the host. Report local paths,
+tested routes, mocks, failures and the online address, if any.
 
 ## Align
 
@@ -59,8 +60,8 @@ result, and add a line here whenever a new one shows up.
 - Claiming pixel fidelity without a screenshot comparison, or design-system compliance without evidence.
 - Assuming a design library, inventing tokens, or editing the source library.
 - Changing content, information architecture or behavior while restyling.
-- Tokens asked for in chat or committed; a client-side password used as access control.
-- Deploying before explicit approval of the destination and cost.
+- Access keys asked for in chat or saved in the code; a password checked in the page used as access control.
+- Putting the prototype online before explicit approval of the destination and cost.
 
 ## Product context
 
@@ -69,7 +70,7 @@ user's project (see `product-lifecycle`).
 
 - **Reads:** `designs`, `journeys`, `requirements`, `prototype`, `links.designs`.
 - **Writes:** prototype code in the project, `product/design/prototype-mapping.md` (build) or `product/design/design-alignment.md` (align).
-- **Updates in `product.yaml`:** `prototype` (routes, local path, URL if deployed, and `prototype.alignment`: status, open gaps), `links.prototype`; and adds its output under `artifacts.prototype`.
+- **Updates in `product.yaml`:** `prototype` (routes, local path, URL if online, and `prototype.alignment`: status, open gaps), `links.prototype`; and adds its output under `artifacts.prototype`.
 - **Feeds:** `ux-heuristic-review`, `prototype-to-video`, `jira-uat-tester`.
 
 If `product/product.yaml` exists, read it first and reuse its IDs instead of

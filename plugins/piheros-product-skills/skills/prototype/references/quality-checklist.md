@@ -18,7 +18,7 @@
 - [ ] Build passes without errors.
 - [ ] Keyboard navigation, focus, labels and contrast are checked.
 - [ ] Works on the target viewport(s) (mobile / desktop).
-- [ ] No secrets, tokens or real personal data in code or commits.
+- [ ] No secrets, tokens or real personal data in the code.
 
 ### Delivery
 - [ ] Mapping and test report are written.

@@ -1,7 +1,7 @@
 # Frame-to-route mapping
 
 **Figma file / page:** <name and link>
-**Target stack:** <existing stack, or React + TypeScript + Vite>
+**Technology:** <the one the project uses, or the one the user chose>
 **Prototype folder:** <path in the user's project>
 
 | # | Figma frame | Node ID | Route | Component(s) | Interactions | Mock data | Status |

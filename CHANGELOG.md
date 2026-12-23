@@ -7,7 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [0.9.3] - 2026-12-23
 
 ### Changed
-- The plugin is now displayed as "Product Skills". Its technical name,
+- The plugin is now displayed as "Product Lifecycle Skills". Its technical name,
   `piheros-product-skills`, and the install command stay the same.
 
 ## [0.9.2] - 2026-12-23

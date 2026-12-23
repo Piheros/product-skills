@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.5] - 2026-12-23
+
+### Added
+- A [privacy policy](PRIVACY.md), linked from the plugin and its README. The
+  README also lists web research, browser use and prototype deployment.
+
 ## [0.9.4] - 2026-12-23
 
 ### Changed

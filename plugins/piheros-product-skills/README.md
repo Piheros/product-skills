@@ -53,7 +53,15 @@ Most skills need nothing beyond Claude. The others use tools you already have:
   skills save your team's conventions in `jira-team.json`.
 - **With your connectors**, Claude reads Jira, Confluence or Figma, and writes
   there only after you approve the exact change.
+- **On the web**, `competitive-analysis` looks up public sources, and the
+  browser skills open the site you choose. `prototype` deploys only if you
+  approve the destination.
 - No analytics and no tracking. The plugin sends nothing to its author.
+
+## Privacy
+
+The author receives none of your data. Read the
+[Privacy policy](https://github.com/Piheros/product-skills/blob/main/PRIVACY.md).
 
 ## Links
 

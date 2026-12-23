@@ -13,7 +13,7 @@ body:
     id: plugin
     attributes:
       label: Function
-      options: [product-management, design, data, marketing, new function]
+      options: [product management, design, data, marketing, other]
   - type: textarea
     id: problem
     attributes:

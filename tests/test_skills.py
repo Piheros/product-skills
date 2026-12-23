@@ -1,6 +1,7 @@
 import json
+import os
 import re
-import shutil
+import runpy
 import subprocess
 import unittest
 from pathlib import Path
@@ -9,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = sorted(ROOT.glob("plugins/*/skills/*/SKILL.md"))
 SKILL_NAMES = {p.parent.name for p in SKILLS}
 ENTRY = "using-product-skills"
-TEMPLATE = (ROOT / "plugins/product-management/skills/product-lifecycle/references/template.md").read_text()
+TEMPLATE = (ROOT / "plugins/piheros-product-skills/skills/product-lifecycle/references/template.md").read_text()
 TOP_KEYS = set(re.findall(r"^([a-z_]+):", TEMPLATE, flags=re.M))
 
 
@@ -97,30 +98,26 @@ class SkillStructureTest(unittest.TestCase):
             self.assertRegex(body, r"(?m)^- \*\*", path.parent.name)
             for line in re.findall(r"^- .+$", body, flags=re.M):
                 for skill in re.findall(r"`([a-z-]+)`", line):
-                    if skill.endswith("plugin") or skill in {"product-management", "design", "data", "marketing"}:
-                        continue
                     self.assertIn(skill, SKILL_NAMES, f"{path.parent.name}: unknown next skill {skill}")
 
 
 class EntrySkillTest(unittest.TestCase):
     def test_entry_skill_routes_to_every_skill(self):
-        text = (ROOT / "plugins/product-management/skills" / ENTRY / "SKILL.md").read_text()
+        text = (ROOT / "plugins/piheros-product-skills/skills" / ENTRY / "SKILL.md").read_text()
         routed = set(re.findall(r"`([a-z-]+)`", text))
         for name in SKILL_NAMES - {ENTRY}:
             self.assertIn(name, routed, f"{ENTRY} does not route to {name}")
 
     def test_workflows_only_name_existing_skills(self):
-        text = (ROOT / "plugins/product-management/skills" / ENTRY / "references/workflows.md").read_text()
+        text = (ROOT / "plugins/piheros-product-skills/skills" / ENTRY / "references/workflows.md").read_text()
         for name in set(re.findall(r"`([a-z]+(?:-[a-z]+)+)`", text)):
             self.assertIn(name, SKILL_NAMES, f"workflows.md: unknown skill {name}")
 
     def test_session_start_hook_outputs_valid_json(self):
-        plugin = ROOT / "plugins/product-management"
-        hooks = json.loads((plugin / "hooks/hooks.json").read_text())
-        self.assertIn("SessionStart", hooks["hooks"])
+        plugin = ROOT / "plugins/piheros-product-skills"
+        command = json.loads((plugin / "hooks/hooks.json").read_text())["hooks"]["SessionStart"][0]["hooks"][0]["command"]
         out = subprocess.run(
-            [shutil.which("bash"), str(plugin / "hooks/session-start.sh")],
-            env={"CLAUDE_PLUGIN_ROOT": str(plugin), "PATH": ""},
+            ["bash", "-c", command], env={**os.environ, "CLAUDE_PLUGIN_ROOT": str(plugin)},
             capture_output=True, text=True, check=True,
         ).stdout
         context = json.loads(out)["hookSpecificOutput"]["additionalContext"]
@@ -128,6 +125,22 @@ class EntrySkillTest(unittest.TestCase):
         self.assertIn("`jira-ticket`", context)
         self.assertNotIn("## Workflows", context)
         self.assertLess(len(context), 4000)
+
+    def test_session_start_context_is_up_to_date(self):
+        built = runpy.run_path(str(ROOT / "scripts/build_hook_context.py"))["build"]()
+        current = (ROOT / "plugins/piheros-product-skills/hooks/session-start.json").read_text(encoding="utf-8")
+        self.assertEqual(current, built, "run: python scripts/build_hook_context.py")
+
+
+class PluginManifestTest(unittest.TestCase):
+    def test_marketplace_and_plugin_versions_match(self):
+        market = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())
+        versions = {market["metadata"]["version"]}
+        for entry in market["plugins"]:
+            manifest = json.loads((ROOT / entry["source"] / ".claude-plugin/plugin.json").read_text())
+            self.assertEqual(manifest["name"], entry["name"])
+            versions |= {entry["version"], manifest["version"]}
+        self.assertEqual(len(versions), 1, versions)
 
 
 if __name__ == "__main__":

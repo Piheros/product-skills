@@ -10,9 +10,9 @@ a new skill only when the deliverable and its method are different. In a skill
 with modes, keep `SKILL.md` short and put each mode's template and example in
 its own file in `references/`, read only when needed.
 
-## Add a skill to an existing plugin
+## Add a skill
 
-1. Create `plugins/<plugin>/skills/<skill-name>/SKILL.md` with `name` and
+1. Create `plugins/piheros-product-skills/skills/<skill-name>/SKILL.md` with `name` and
    `description` front matter. Claude picks a skill from its description
    alone, so write it as a trigger: one sentence on what the skill does,
    then `Use when...` (or `Use to...`) with the words a user would type.
@@ -34,17 +34,10 @@ its own file in `references/`, read only when needed.
    the workflow it belongs to, the default next skill and the conditional
    ones. See any existing skill for the format.
 7. Add the skill to the routing table in
-   `plugins/product-management/skills/using-product-skills/SKILL.md`, and to
-   `references/workflows.md` there if it is a step of a workflow.
+   `plugins/piheros-product-skills/skills/using-product-skills/SKILL.md`, and to
+   `references/workflows.md` there if it is a step of a workflow. Then run
+   `python scripts/build_hook_context.py` to refresh what the hook loads.
 8. Add the skill to the table in `README.md`.
-
-## Add a new function (engineering, sales, support...)
-
-1. Create `plugins/<function>/.claude-plugin/plugin.json` (copy the
-   product-management one and adapt it).
-2. Add skills under `plugins/<function>/skills/`.
-3. Register the plugin in `.claude-plugin/marketplace.json`.
-4. Add a section to `README.md`.
 
 ## Tests
 

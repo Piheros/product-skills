@@ -4,6 +4,24 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.0] - 2026-12-23
+
+One plugin instead of four. **Same 23 skills, same skill names.**
+
+### Changed (breaking: plugin name)
+- `product-management`, `design`, `data` and `marketing` are now one plugin,
+  `piheros-product-skills`. The marketplace declares the rename, so recent versions
+  of Claude Code can move an existing install. If yours does not, run
+  `/plugin install piheros-product-skills@product-skills`.
+- Commands take the new prefix, for example `/piheros-product-skills:prd`.
+- The Jira team setup saved in the plugin's data folder may be asked again
+  once. A `product/jira-team.json` in your project keeps working.
+- The `SessionStart` hook prints a ready-made file instead of running a
+  script. The context it adds is the same.
+
+### Added
+- Plugin icon and a README that lists what the plugin runs and accesses.
+
 ## [0.8.0] - 2026-12-22
 
 Fewer skills to choose from: skills that shared rules, sources or tools are

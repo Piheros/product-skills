@@ -53,7 +53,7 @@ From requirements to a tested, presentable prototype.
 | Step | Skill | Hands on |
 |---|---|---|
 | 1 | `figma-screen-builder` | Screens for each requirement and state |
-| 2 | `prototype` (build mode) | Coded, clickable prototype and its URL |
+| 2 | `prototype` (create mode) | Coded, clickable prototype and its URL |
 | 3 | `ux-heuristic-review` | Findings `UX1...` with severity |
 | 4 | `prototype` (align mode) | Prototype aligned with the design system |
 | 5 | `prototype-to-video` | Demo video for stakeholders or the launch |

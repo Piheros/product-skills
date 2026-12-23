@@ -26,7 +26,7 @@ screenshots posted in Jira as evidence. Uses the validation tests written by
 Before the first Jira call, load the team's setup from
 `product/jira-team.json` in the user's project, as described in `references/team-config.md`. Its values
 override the defaults in `references/jira-conventions.md`. If the file
-does not exist, run the first-use setup described there (one message, defaults
+does not exist, ask the first-use questions described there (one message, defaults
 proposed), then continue the request.
 
 ## Verdict rules

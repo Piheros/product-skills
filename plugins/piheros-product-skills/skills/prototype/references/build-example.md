@@ -2,7 +2,7 @@
 
 > Fictional example for "Fieldnote", an invented app for field technicians.
 
-**Figma page:** "Offline reports, v3". **Stack:** React + TypeScript + Vite.
+**Figma page:** "Offline reports, v3". **Technology:** React, already used by the project.
 
 | # | Figma frame | Route | Interactions | Mock data | Status |
 |---|---|---|---|---|---|
@@ -17,4 +17,4 @@
 
 **Test report extract:** build OK; 4/5 frames implemented; frame 3 compared
 with screenshot, button radius 8px vs 12px in Figma (fixed); keyboard
-navigation OK; deployment not requested.
+navigation OK; not put online (not requested).

@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.8] - 2026-12-23
+
+### Changed
+- `prototype` describes the technology choice and going online in plain words,
+  because the plugin directory read the previous text as an install step. The
+  skill works the same way.
+
 ## [0.9.7] - 2026-12-23
 
 ### Changed

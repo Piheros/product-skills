@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.1] - 2026-12-23
+
+The plugin now contains only text files, as Anthropic's plugin directory
+requires for community plugins.
+
+### Removed
+- The `SessionStart` hook. Claude still finds the right skill from the skill
+  descriptions, and `using-product-skills` still routes product requests.
+- The Python slide generator and its JSON format. `presentation-slides` now
+  agrees on an outline with you, then builds the PPTX with the tools available
+  in your session.
+
 ## [0.9.0] - 2026-12-23
 
 One plugin instead of four. **Same 23 skills, same skill names.**

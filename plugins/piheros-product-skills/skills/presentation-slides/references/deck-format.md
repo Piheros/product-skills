@@ -1,35 +1,33 @@
-# Neutral slide generator
+# Deck format
 
-Requires Python 3.10+ and `python-pptx`. Install once, ideally in a virtual
-environment:
+Agree on the outline first, then build the file. One entry per slide.
 
-```sh
-python -m pip install -r scripts/requirements.txt
-```
+## Slide types
 
-Run from the user's project, pointing at this skill's script:
+| Type | Content | Use for |
+|---|---|---|
+| Cover | Title, subtitle | Opening |
+| Section | Title | Start of a part, in decks over ten slides |
+| Bullets | Title, 1 to 5 points | One message and its evidence |
+| Two columns | Title, 1 to 5 points on each side | In / out of scope, before / after, options |
 
-```sh
-python "<path-to-this-skill>/scripts/build_deck.py" deck.json output.pptx
-```
+## Limits
 
-The JSON must be an object with a non-empty `slides` array. Every slide has a
-`type` and a `title`. Supported types:
+- Title: a full-sentence takeaway, 100 characters at most.
+- Subtitle: 150 characters at most. Bullet: 120 characters at most.
+- More than five points: split the slide.
 
-```json
-{
-  "slides": [
-    {"type": "cover", "title": "Product brief", "subtitle": "A neutral example"},
-    {"type": "section", "title": "Discovery"},
-    {"type": "bullets", "title": "Findings", "items": ["First point", "Second point"]},
-    {"type": "two-column", "title": "Scope", "left": ["In scope"], "right": ["Out of scope"]}
-  ]
-}
-```
+## Neutral layout
 
-Titles are limited to 100 characters; subtitles to 150. Each list must contain
-one to five non-empty strings of at most 120 characters. Split dense material
-into multiple slides. The generator rejects invalid input and will not
-overwrite an existing output file. Keep input and output in the user's
-project; never write generated files inside the skill folder. Shapes and
-colors are intentionally neutral; no logos, fonts or images are bundled.
+Use it when the user gives no visual guidance.
+
+- Size: 16:9 (13.33 x 7.5 in), with margins of about 0.8 in.
+- Text: one common font such as Arial, dark gray on white. Title 32 pt, body
+  18 to 20 pt.
+- No logo, image or decoration that the user did not supply.
+
+## File rules
+
+- Save the deck in the user's project, never in the skill folder.
+- Never overwrite an existing file: choose a new name or ask.
+- Leave the author field empty unless the user gives a name.

@@ -18,9 +18,9 @@ its own file in `references/`, read only when needed.
    then `Use when...` (or `Use to...`) with the words a user would type.
    Keep it under 400 characters; rules belong in the body. Put it in double
    quotes if it contains a colon, or the front matter is not valid YAML.
-2. Keep the folder self-contained: put scripts in `scripts/` and reference
-   material in `references/` inside the skill folder, and refer to them with
-   relative paths. Someone must be able to copy just this folder.
+2. Keep the folder self-contained: put reference material in `references/`
+   inside the skill folder, and refer to it with relative paths. Text files
+   only: the plugin directory refuses scripts and hooks. Someone must be able to copy just this folder.
 3. Add `references/template.md` and `references/quality-checklist.md`
    (and ideally `references/example.md`, using the fictional "Fieldnote"
    product), and point to them from `SKILL.md`.
@@ -35,13 +35,11 @@ its own file in `references/`, read only when needed.
    ones. See any existing skill for the format.
 7. Add the skill to the routing table in
    `plugins/piheros-product-skills/skills/using-product-skills/SKILL.md`, and to
-   `references/workflows.md` there if it is a step of a workflow. Then run
-   `python scripts/build_hook_context.py` to refresh what the hook loads.
+   `references/workflows.md` there if it is a step of a workflow.
 8. Add the skill to the table in `README.md`.
 
 ## Tests
 
 ```sh
-pip install "python-pptx>=1.0,<2"
 python -m unittest discover -s tests -v
 ```

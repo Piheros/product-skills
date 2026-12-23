@@ -42,9 +42,8 @@
 ## The 23 skills
 
 **Start here:** you don't need to remember the names. With the plugin
-installed, [`using-product-skills`](plugins/piheros-product-skills/skills/using-product-skills)
-is loaded when a session starts and routes each product request to the right
-skill. Just describe what you need.
+installed, the entry skill [`using-product-skills`](plugins/piheros-product-skills/skills/using-product-skills) routes
+each product request to the right skill. Just describe what you need.
 
 | Phase | Skill | What it does |
 |---|---|---|
@@ -185,12 +184,10 @@ Ask for a goal ("from this PRD to a sprint-ready backlog") and Claude
 proposes the steps before running the first one. Details and handoffs:
 [workflows.md](plugins/piheros-product-skills/skills/using-product-skills/references/workflows.md).
 
-The routing part of the entry skill (its rule and routing table, about
-3 KB) is loaded by a `SessionStart` hook;
-the workflows load only when needed. The idea is borrowed from
-[Superpowers](https://github.com/obra/superpowers). If you copy skills one
-by one instead, copy `using-product-skills` too: its description makes
-Claude load it for product requests.
+The entry skill's description makes Claude load it for product requests, and
+its workflows load only when needed. The idea is borrowed from
+[Superpowers](https://github.com/obra/superpowers). If you copy skills one by
+one, copy `using-product-skills` too.
 
 ### Shared product context
 
@@ -279,7 +276,7 @@ The others need the connectors below.
 |---|---|
 | Nothing (works in any Claude) | `product-lifecycle`, `user-interviews`, `personas`, `user-journeys`, `process-mapping`, `brd`, `prd`, `rice-prioritization`, `roadmap`, `okr`, `kpi`, `launch-plan`, `release-notes`¹ |
 | Web search | `competitive-analysis` |
-| Python 3.10+ and `python-pptx` | `presentation-slides` |
+| A way to create PPTX files (built into claude.ai and Cowork; a slides skill or Python in Claude Code) | `presentation-slides` |
 | Atlassian connector (Jira) | `jira-ticket`, `jira-review` |
 | Atlassian connector (Confluence) | `product-docs` |
 | Atlassian connector + browser automation | `jira-uat-tester` |
@@ -291,8 +288,6 @@ The others need the connectors below.
 ¹ `release-notes` can also read completed issues from Jira or merged pull
 requests from GitHub when those connectors are available.
 
-- Install slide dependencies with `pip install -r scripts/requirements.txt`
-  from the skill folder.
 - No design library, font, logo or template is bundled. Bring your own assets
   and make sure you have the rights to use them.
 - The Jira skills ask once for your team's conventions (product codes,
@@ -310,11 +305,9 @@ requests from GitHub when those connectors are available.
 plugins/
   piheros-product-skills/           # the plugin
     .claude-plugin/plugin.json
-    hooks/                          # SessionStart hook loading the entry skill's routing
     skills/<skill-name>/SKILL.md    # each skill is self-contained
       references/                   # template, checklist, example, sources
-scripts/                            # generates the hook's context file
-tests/                              # tests for bundled scripts and the skill chain
+tests/                              # tests for the skill chain and the plugin files
 ```
 
 ## Changelog

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-v0.8.png" alt="Product Skills for Claude: my product process in four phases, with the Claude skill used at each step" width="100%">
+<img src="assets/hero-v0.9.png" alt="Product Skills for Claude: my product process in four phases, with the Claude skill used at each step" width="100%">
 
 # Product Skills for Claude
 
@@ -42,42 +42,41 @@
 ## The 23 skills
 
 **Start here:** you don't need to remember the names. With the plugin
-installed, [`using-product-skills`](plugins/product-management/skills/using-product-skills)
+installed, [`using-product-skills`](plugins/piheros-product-skills/skills/using-product-skills)
 is loaded when a session starts and routes each product request to the right
 skill. Just describe what you need.
 
 | Phase | Skill | What it does |
 |---|---|---|
-| **Discover** | [`product-lifecycle`](plugins/product-management/skills/product-lifecycle) | Product context, stage gates and status |
-| | [`user-interviews`](plugins/product-management/skills/user-interviews) | Interview guide and evidence-based synthesis |
-| | [`personas`](plugins/product-management/skills/personas) | Personas grouped by mission, facts vs hypotheses |
-| | [`user-journeys`](plugins/product-management/skills/user-journeys) | Target journeys, AI moments, human checks, success events |
-| | [`process-mapping`](plugins/product-management/skills/process-mapping) | As-is process and pain points |
-| | [`competitive-analysis`](plugins/product-management/skills/competitive-analysis) | Market landscape and positioning, or how competitors build one feature |
-| **Define** | [`brd`](plugins/product-management/skills/brd) | Challenge an idea, then business requirements for a use case (incl. AI) |
-| | [`prd`](plugins/product-management/skills/prd) | Product requirements document |
-| | [`rice-prioritization`](plugins/product-management/skills/rice-prioritization) | RICE scoring with sources and sensitivity |
-| | [`roadmap`](plugins/product-management/skills/roadmap) | Outcome-based Now / Next / Later roadmap |
-| | [`okr`](plugins/product-management/skills/okr) | Draft, review or score OKRs |
-| | [`presentation-slides`](plugins/product-management/skills/presentation-slides) | Scoping deck or any presentation (PPTX) |
-| **Deliver** | [`jira-ticket`](plugins/product-management/skills/jira-ticket) | Epics, stories with Given/When/Then criteria, and bugs, one by one or in bulk |
-| | [`jira-review`](plugins/product-management/skills/jira-review) | Challenge estimates, audit tickets, review priorities |
-| | [`product-docs`](plugins/product-management/skills/product-docs) | Product documentation in Confluence |
-| | [`figma-screen-builder`](plugins/design/skills/figma-screen-builder) | Create or audit Figma screens |
-| | [`prototype`](plugins/design/skills/prototype) | Coded prototype from Figma, or alignment with your design system |
-| | [`prototype-to-video`](plugins/design/skills/prototype-to-video) | Demo video of a prototype |
-| | [`jira-uat-tester`](plugins/product-management/skills/jira-uat-tester) | Acceptance tests in the browser, with evidence |
-| | [`ux-heuristic-review`](plugins/design/skills/ux-heuristic-review) | Nielsen heuristics review with severity |
-| **Measure** | [`launch-plan`](plugins/marketing/skills/launch-plan) | Go-to-market plan, messaging and readiness |
-| | [`release-notes`](plugins/product-management/skills/release-notes) | User-facing release notes and changelogs |
-| | [`kpi`](plugins/data/skills/kpi) | North star and KPIs with exact formulas, then actuals vs targets |
+| **Discover** | [`product-lifecycle`](plugins/piheros-product-skills/skills/product-lifecycle) | Product context, stage gates and status |
+| | [`user-interviews`](plugins/piheros-product-skills/skills/user-interviews) | Interview guide and evidence-based synthesis |
+| | [`personas`](plugins/piheros-product-skills/skills/personas) | Personas grouped by mission, facts vs hypotheses |
+| | [`user-journeys`](plugins/piheros-product-skills/skills/user-journeys) | Target journeys, AI moments, human checks, success events |
+| | [`process-mapping`](plugins/piheros-product-skills/skills/process-mapping) | As-is process and pain points |
+| | [`competitive-analysis`](plugins/piheros-product-skills/skills/competitive-analysis) | Market landscape and positioning, or how competitors build one feature |
+| **Define** | [`brd`](plugins/piheros-product-skills/skills/brd) | Challenge an idea, then business requirements for a use case (incl. AI) |
+| | [`prd`](plugins/piheros-product-skills/skills/prd) | Product requirements document |
+| | [`rice-prioritization`](plugins/piheros-product-skills/skills/rice-prioritization) | RICE scoring with sources and sensitivity |
+| | [`roadmap`](plugins/piheros-product-skills/skills/roadmap) | Outcome-based Now / Next / Later roadmap |
+| | [`okr`](plugins/piheros-product-skills/skills/okr) | Draft, review or score OKRs |
+| | [`presentation-slides`](plugins/piheros-product-skills/skills/presentation-slides) | Scoping deck or any presentation (PPTX) |
+| **Deliver** | [`jira-ticket`](plugins/piheros-product-skills/skills/jira-ticket) | Epics, stories with Given/When/Then criteria, and bugs, one by one or in bulk |
+| | [`jira-review`](plugins/piheros-product-skills/skills/jira-review) | Challenge estimates, audit tickets, review priorities |
+| | [`product-docs`](plugins/piheros-product-skills/skills/product-docs) | Product documentation in Confluence |
+| | [`figma-screen-builder`](plugins/piheros-product-skills/skills/figma-screen-builder) | Create or audit Figma screens |
+| | [`prototype`](plugins/piheros-product-skills/skills/prototype) | Coded prototype from Figma, or alignment with your design system |
+| | [`prototype-to-video`](plugins/piheros-product-skills/skills/prototype-to-video) | Demo video of a prototype |
+| | [`jira-uat-tester`](plugins/piheros-product-skills/skills/jira-uat-tester) | Acceptance tests in the browser, with evidence |
+| | [`ux-heuristic-review`](plugins/piheros-product-skills/skills/ux-heuristic-review) | Nielsen heuristics review with severity |
+| **Measure** | [`launch-plan`](plugins/piheros-product-skills/skills/launch-plan) | Go-to-market plan, messaging and readiness |
+| | [`release-notes`](plugins/piheros-product-skills/skills/release-notes) | User-facing release notes and changelogs |
+| | [`kpi`](plugins/piheros-product-skills/skills/kpi) | North star and KPIs with exact formulas, then actuals vs targets |
 
-Skills are grouped in four plugins: `product-management` (17, plus the
-`using-product-skills` entry skill), `design` (4), `data` (1) and
-`marketing` (1). Several skills have modes: ask for a bug, an epic or a whole
-backlog, and `jira-ticket` loads only the rules it needs.
+All of them, plus the `using-product-skills` entry skill, come in one plugin:
+`piheros-product-skills`. Several skills have modes: ask for a bug, an epic or
+a whole backlog, and `jira-ticket` loads only the rules it needs.
 
-Coming from v0.7 or earlier? See [the renamed skills](CHANGELOG.md#080---2026-12-22).
+Coming from v0.8 or earlier? See [what changed](CHANGELOG.md#090---2026-12-23).
 
 ## See it in action
 
@@ -109,7 +108,7 @@ Scenario: Mandatory fields missing
 
 Plus validation scenarios with test data, out-of-scope items, analytics
 events, and an INVEST check. Open questions (story points, sprint) are asked,
-not guessed. Full output: [worked example](plugins/product-management/skills/jira-ticket/references/story-example.md).
+not guessed. Full output: [worked example](plugins/piheros-product-skills/skills/jira-ticket/references/story-example.md).
 
 ## Install
 
@@ -117,10 +116,7 @@ not guessed. Full output: [worked example](plugins/product-management/skills/jir
 
 ```text
 /plugin marketplace add Piheros/product-skills
-/plugin install product-management@product-skills
-/plugin install design@product-skills
-/plugin install data@product-skills
-/plugin install marketing@product-skills
+/plugin install piheros-product-skills@product-skills
 ```
 
 Update later with `/plugin marketplace update product-skills`.
@@ -137,12 +133,16 @@ Every skill folder works on its own. Copy it into one of these places:
 Example with [degit](https://github.com/Rich-Harris/degit), no clone needed:
 
 ```sh
-npx degit Piheros/product-skills/plugins/product-management/skills/jira-ticket ~/.claude/skills/jira-ticket
+npx degit Piheros/product-skills/plugins/piheros-product-skills/skills/jira-ticket ~/.claude/skills/jira-ticket
 ```
 
 ### Option 3: claude.ai or the Claude desktop app
 
-Download a skill's zip from the [latest release](https://github.com/Piheros/product-skills/releases/latest)
+In **Customize > Plugins**, select **Add > Add marketplace**, enter
+`Piheros/product-skills` and add the plugin. Turn on **Sync automatically** in
+the marketplace's menu to receive new versions.
+
+To add a single skill instead, download its zip from the [latest release](https://github.com/Piheros/product-skills/releases/latest)
 (or zip the skill folder yourself), then upload it in the Skills section of
 your Claude settings.
 
@@ -183,10 +183,10 @@ line, reusing what was just produced, and starts it only if you agree.
 
 Ask for a goal ("from this PRD to a sprint-ready backlog") and Claude
 proposes the steps before running the first one. Details and handoffs:
-[workflows.md](plugins/product-management/skills/using-product-skills/references/workflows.md).
+[workflows.md](plugins/piheros-product-skills/skills/using-product-skills/references/workflows.md).
 
 The routing part of the entry skill (its rule and routing table, about
-3 KB) is loaded by a `SessionStart` hook in the `product-management` plugin;
+3 KB) is loaded by a `SessionStart` hook;
 the workflows load only when needed. The idea is borrowed from
 [Superpowers](https://github.com/obra/superpowers). If you copy skills one
 by one instead, copy `using-product-skills` too: its description makes
@@ -202,7 +202,7 @@ findings, Jira keys) so the next skill picks them up without asking again.
 A Jira story links back to its requirement, the requirement to its journey,
 the journey to its persona and KPI.
 
-<img src="assets/workflow-v0.8.png" alt="The 23 skills chained through product.yaml across four phases and four plugins" width="100%">
+<img src="assets/workflow-v0.9.png" alt="The 23 skills chained through product.yaml across four phases" width="100%">
 
 <details>
 <summary>Detailed dependency graph</summary>
@@ -261,11 +261,9 @@ flowchart LR
 
 </details>
 
-**Colors = plugins:** blue `product-management`, orange `design`, green
-`data`, yellow `marketing`. **The full chain needs all four plugins**
-(`kpi` is in `data`, `launch-plan` in `marketing`, Figma and
-prototype skills in `design`). With fewer plugins installed, the chain skips
-the missing links and the skills tell you which one would come next.
+**Colors = functions:** blue product management, orange design, green data,
+yellow marketing. If you copied only some skills, the chain skips the missing
+links and the skills tell you which one would come next.
 
 Every skill also works on its own: without `product.yaml` it runs standalone
 and offers to create the file at the end. Missing information is flagged for
@@ -308,22 +306,16 @@ requests from GitHub when those connectors are available.
 ## Repository layout
 
 ```text
-.claude-plugin/marketplace.json     # lists every plugin in this repo
+.claude-plugin/marketplace.json     # makes this repo installable
 plugins/
-  product-management/               # one plugin per function
+  piheros-product-skills/           # the plugin
     .claude-plugin/plugin.json
     hooks/                          # SessionStart hook loading the entry skill's routing
     skills/<skill-name>/SKILL.md    # each skill is self-contained
       references/                   # template, checklist, example, sources
-  design/
-  data/
-  marketing/
+scripts/                            # generates the hook's context file
 tests/                              # tests for bundled scripts and the skill chain
 ```
-
-More functions (engineering, sales, support...) can be added as new folders
-under `plugins/`. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
 
 ## Changelog
 

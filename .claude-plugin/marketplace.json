@@ -5,15 +5,15 @@
     "url": "https://github.com/Piheros"
   },
   "metadata": {
-    "description": "Open-source Claude skills for product teams, organized by function: product management, design, data and marketing.",
-    "version": "0.8.0"
+    "description": "Open-source Claude skills for product teams, from discovery to launch, in one plugin.",
+    "version": "0.9.0"
   },
   "plugins": [
     {
-      "name": "product-management",
-      "source": "./plugins/product-management",
-      "description": "Product lifecycle (PDLC), discovery, BRDs, PRDs, prioritization, roadmaps, OKRs, Jira, decks, docs and competitive research skills for product managers.",
-      "version": "0.8.0",
+      "name": "piheros-product-skills",
+      "source": "./plugins/piheros-product-skills",
+      "description": "23 skills that run the product lifecycle with you: user interviews, personas, BRDs, PRDs, prioritization, roadmaps, OKRs, KPIs, Jira tickets, Figma prototypes, UX reviews, slides and launch plans. Each skill hands its work to the next.",
+      "version": "0.9.0",
       "category": "productivity",
       "keywords": [
         "product-management",
@@ -22,50 +22,19 @@
         "prd",
         "roadmap",
         "okr",
-        "jira"
-      ]
-    },
-    {
-      "name": "design",
-      "source": "./plugins/design",
-      "description": "Design and prototyping skills: Figma screens, coded prototypes from Figma, design-system alignment, demo videos and heuristic UX review.",
-      "version": "0.8.0",
-      "category": "design",
-      "keywords": [
-        "design",
-        "ux",
+        "jira",
         "figma",
         "prototype",
-        "usability",
-        "accessibility",
-        "video"
-      ]
-    },
-    {
-      "name": "data",
-      "source": "./plugins/data",
-      "description": "Product analytics skills: north star and KPI definition, and measurement reports.",
-      "version": "0.8.0",
-      "category": "productivity",
-      "keywords": [
-        "data",
-        "analytics",
+        "ux",
         "kpi",
-        "metrics"
-      ]
-    },
-    {
-      "name": "marketing",
-      "source": "./plugins/marketing",
-      "description": "Go-to-market skills for product launches, starting with a launch plan.",
-      "version": "0.8.0",
-      "category": "productivity",
-      "keywords": [
-        "marketing",
-        "gtm",
-        "launch",
-        "positioning"
+        "launch"
       ]
     }
-  ]
+  ],
+  "renames": {
+    "product-management": "piheros-product-skills",
+    "design": "piheros-product-skills",
+    "data": "piheros-product-skills",
+    "marketing": "piheros-product-skills"
+  }
 }

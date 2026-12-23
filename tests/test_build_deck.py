@@ -8,7 +8,7 @@ from pathlib import Path
 from pptx import Presentation
 
 
-SKILLS = Path(__file__).resolve().parents[1] / "plugins" / "product-management" / "skills"
+SKILLS = Path(__file__).resolve().parents[1] / "plugins" / "piheros-product-skills" / "skills"
 SCRIPT = SKILLS / "presentation-slides" / "scripts" / "build_deck.py"
 
 

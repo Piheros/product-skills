@@ -1,4 +1,4 @@
-# Piheros Product Skills
+# Product Skills
 
 23 skills that run the product lifecycle with you, from the first user
 interview to the launch report. Describe what you need in plain words: Claude

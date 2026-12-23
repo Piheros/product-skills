@@ -1,6 +1,6 @@
 # Prototype quality checklist
 
-## Build
+## Create
 
 ### Fidelity
 - [ ] Every frame in scope is mapped to a route or state, or listed as skipped.
@@ -22,7 +22,7 @@
 
 ### Delivery
 - [ ] Mapping and test report are written.
-- [ ] Deployment only after explicit approval; client-side passwords are not
+- [ ] Online only after explicit approval; passwords checked by the page are not
       presented as security.
 
 ## Align with a design system

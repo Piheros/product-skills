@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.9.9] - 2026-12-23
+
+### Changed
+- Rewrote the `prototype` skill in plainer words. Its Build mode is now called
+  Create. The approval, access and accessibility rules stay the same.
+
 ## [0.9.8] - 2026-12-23
 
 ### Changed
